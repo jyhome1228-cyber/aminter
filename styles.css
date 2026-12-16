@@ -32,3 +32,14 @@ nav{display:flex;align-items:center;gap:clamp(21px,2.45vw,38px)}nav a{color:#c5c
 @media(max-width:480px){:root{--edge:18px}.hero-main{gap:20px}.hero-copy h1{font-size:37px;line-height:1.1}.hero-copy>.eyebrow{font-size:11px;margin-bottom:16px}.hero-korean{font-size:16px}.button-row{gap:8px;margin-top:24px}.button{font-size:13px;min-height:46px;padding:12px 14px;gap:17px}.hero-visual{aspect-ratio:1.22}.brand-home-grid,.product-grid,.product-grid.related{grid-template-columns:1fr}.brand-tile{min-height:0;aspect-ratio:1.55}.product-art{aspect-ratio:1.3;padding:25px 30px}.product-info h3{min-height:0;font-size:23px}.product-info{padding:20px}.product-info .product-desc{margin-bottom:14px}.business-grid{grid-template-columns:1fr}.business-card{min-height:0;padding:24px}.business-card span{padding-top:18px}.business-card h3{font-size:23px}.company-table>div{grid-template-columns:100px 1fr;gap:12px}.company-table dt,.company-table dd{font-size:14px}.form-grid{grid-template-columns:1fr}.field.full{grid-column:auto}.search,.search input{width:100%}.filter-tabs{gap:6px}.filter-tabs button{padding:9px 12px;font-size:13px}.breadcrumb{font-size:12px}.gallery-main{aspect-ratio:1;background:#242424;padding:30px}.spec-table>div{grid-template-columns:89px 1fr;gap:10px}.inquiry-form{padding:20px 15px}.footer-nav{grid-template-columns:repeat(2,1fr)}.contact-side h2{font-size:25px}.section{padding-block:58px}.section-head h2{font-size:32px}.lead{font-size:18px}.footer-bottom p{white-space:normal}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important;animation:none!important}}
 .brand-aming .brand-type,.aming-profile .brand-type{font-family:Pretendard,sans-serif;background:radial-gradient(ellipse at 30% 20%,#3a3d3d,#151717 65%,#0f1010);color:#f4f4f1;letter-spacing:-.05em}.aming-profile{position:relative}.aming-profile>img,.brand-aming>img{z-index:0;position:absolute;inset:0}.aming-profile .brand-type{padding-bottom:0}.brand-tile>div.brand-type{z-index:0}.brand-tile>div:not(.brand-type){z-index:2}.brand-tile::after{z-index:1}img.is-unavailable{display:none!important}
+/* Final layout refinement after deployed desktop review. */
+:root{--muted:#c0c0bd}
+@media(min-width:1051px){.hero-copy h1{font-size:clamp(43px,3.65vw,58px);line-height:1.10}.hero-korean{margin-top:24px}}
+.page-intro{padding-block:clamp(54px,5.8vw,86px) clamp(32px,3.6vw,54px)}
+.page-intro h1{font-size:clamp(36px,4vw,58px);line-height:1.13}
+.intro-copy{margin-top:18px}
+.catalog-section{padding-top:24px}
+.contact-layout{padding-top:48px}
+.gallery-thumbs button{display:flex;align-items:center;justify-content:center;overflow:hidden;position:relative}
+.gallery-thumbs img{width:100%;height:100%;max-width:100%;max-height:100%;object-fit:contain}
+@media(max-width:480px){.page-intro{padding-block:39px 32px}.page-intro h1{font-size:34px}.contact-layout{padding-top:34px}.gallery-thumbs button{width:78px;height:69px}}
