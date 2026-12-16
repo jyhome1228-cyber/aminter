@@ -193,3 +193,16 @@ nav{display:flex;align-items:center;gap:clamp(21px,2.45vw,38px)}nav a{color:#c5c
 .individual-brand .brand-switch .text-link{font-size:14px}
 @media(max-width:1000px){.home-full-hero{height:clamp(480px,63vw,650px)}.business-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.business-card h3{min-height:0}.business-card{min-height:230px}.brand-story{padding-block:48px}.brand-full-hero{height:clamp(340px,45vw,520px)}}
 @media(max-width:600px){.home-full-hero{height:570px;min-height:0}.home-full-hero .full-hero-image{object-position:center 57%}.home-full-hero .full-hero-content{align-items:end;padding-bottom:36px}.home-full-hero .full-hero-shade{background:linear-gradient(0deg,rgba(0,0,0,.82) 0%,rgba(0,0,0,.42) 31%,transparent 68%)}.home-full-hero .hero-copy h1{font-size:clamp(32px,8vw,45px)}.home-full-hero .hero-korean{font-size:16px;margin-top:15px}.home-full-hero .button-row{margin-top:21px}.brand-full-hero{height:clamp(275px,75vw,405px)}.brand-full-hero h1{font-size:40px}.brand-full-hero .full-hero-content{padding-bottom:25px}.brand-story{grid-template-columns:1fr;gap:18px;padding-block:38px}.brand-story h2{font-size:29px}.brand-story .lead{font-size:16px;line-height:1.65}.brand-directory-grid{grid-template-columns:1fr;gap:30px}.directory-visual{aspect-ratio:1.5}.directory-label{padding:17px 0 20px}.directory-label .text-link{font-size:12px}.business-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.business-card{min-height:240px;padding:18px 14px}.business-card h3{font-size:20px;min-height:44px}.business-card strong{font-size:14px}.business-card p{font-size:13px;line-height:1.65}.business-card>span{font-size:11px;padding-top:15px}.brand-product-section{padding-top:30px}.brand-product-section .brand-section-head h2{font-size:28px}.brand-switch{padding-bottom:35px}}
+
+/* Keep the text in the negative space rather than across packaging. */
+@media(min-width:601px){
+ .home-full-hero .full-hero-content{align-items:flex-start;padding-top:clamp(32px,4vw,76px)}
+ .home-full-hero .hero-copy h1{font-size:clamp(36px,3.55vw,56px)}
+ .home-full-hero .hero-copy{max-width:510px}
+ .home-full-hero .hero-korean{margin-top:19px}
+ .home-full-hero .button-row{margin-top:24px}
+ .brand-full-hero .full-hero-content{align-items:flex-start;padding-top:clamp(28px,3.1vw,58px);padding-bottom:0}
+ .brand-full-hero h1{font-size:clamp(38px,4.2vw,65px)}
+ .brand-hero-shade{background:linear-gradient(135deg,rgba(0,0,0,.40) 0%,rgba(0,0,0,.12) 20%,transparent 47%)}
+}
+@media(max-width:600px){.brand-full-hero .full-hero-content{align-items:flex-start;padding-top:22px;padding-bottom:0}.brand-hero-shade{background:linear-gradient(155deg,rgba(0,0,0,.50),transparent 49%)}.brand-full-hero h1{font-size:35px}}
