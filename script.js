@@ -63,13 +63,14 @@
     const filters = [...document.querySelectorAll('[data-filter]')];
     const input = document.querySelector('#product-search');
     const products = [...catalog.querySelectorAll('.product-card')];
-    let category = 'all';
+    let category = new URLSearchParams(location.search).get('brand') || 'all';
+    if (!filters.some(b => b.dataset.filter === category)) category = 'all';
     const normalize = s => (s || '').toLowerCase().replace(/\s+/g, '');
     const apply = () => {
       const q = normalize(input.value);
       let count = 0;
       products.forEach(p => {
-        const visible = (category === 'all' || p.dataset.category === category) && normalize(p.dataset.name + ' ' + p.dataset.category).includes(q);
+        const visible = (category === 'all' || p.dataset.brand === category || p.dataset.category === category) && normalize(p.dataset.name + ' ' + p.dataset.category + ' ' + p.dataset.brand).includes(q);
         p.hidden = !visible;
         if (visible) count++;
       });
@@ -82,6 +83,8 @@
       apply();
     }));
     input.addEventListener('input', apply);
+    filters.forEach(b => b.setAttribute('aria-pressed', String(b.dataset.filter === category)));
+    apply();
   }
   const gallery = document.querySelector('#gallery-main');
   if (gallery) {
