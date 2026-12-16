@@ -3,16 +3,59 @@
   const nav = document.getElementById('navigation');
   const toggle = document.querySelector('.menu-toggle');
   if (nav && toggle) {
-    const close = () => { nav.classList.remove('is-open'); toggle.setAttribute('aria-expanded','false'); toggle.setAttribute('aria-label','메뉴 열기'); };
+    const header = nav.closest('.site-header');
+    const desktop = window.matchMedia('(min-width: 1001px)');
+    const items = [...nav.querySelectorAll('.nav-item')];
+    const closeGroups = () => items.forEach(item => {
+      item.classList.remove('is-expanded');
+      item.querySelector('.sub-toggle').setAttribute('aria-expanded', 'false');
+    });
+    const close = () => {
+      nav.classList.remove('is-open');
+      header.classList.remove('mega-open');
+      toggle.setAttribute('aria-expanded','false');
+      toggle.setAttribute('aria-label','메뉴 열기');
+      closeGroups();
+    };
+    const openMega = () => { if (desktop.matches) header.classList.add('mega-open'); };
     toggle.addEventListener('click', () => {
-      const open = toggle.getAttribute('aria-expanded') !== 'true';
-      nav.classList.toggle('is-open', open);
-      toggle.setAttribute('aria-expanded', String(open));
-      toggle.setAttribute('aria-label', open ? '메뉴 닫기' : '메뉴 열기');
+      if (toggle.getAttribute('aria-expanded') === 'true') return close();
+      nav.classList.add('is-open');
+      toggle.setAttribute('aria-expanded', 'true');
+      toggle.setAttribute('aria-label', '메뉴 닫기');
+    });
+    items.forEach(item => {
+      const button = item.querySelector('.sub-toggle');
+      button.addEventListener('click', () => {
+        const open = !item.classList.contains('is-expanded');
+        closeGroups();
+        if (open) {
+          item.classList.add('is-expanded');
+          button.setAttribute('aria-expanded','true');
+        }
+      });
+    });
+    nav.addEventListener('pointerenter', openMega);
+    nav.addEventListener('focusin', openMega);
+    header.addEventListener('pointerleave', () => {
+      if (desktop.matches && !nav.contains(document.activeElement)) header.classList.remove('mega-open');
+    });
+    header.addEventListener('focusout', e => {
+      if (desktop.matches && !header.contains(e.relatedTarget) && !nav.matches(':hover')) header.classList.remove('mega-open');
     });
     nav.querySelectorAll('a').forEach(a => a.addEventListener('click', close));
-    document.addEventListener('keydown', e => { if (e.key === 'Escape') close(); });
-    window.addEventListener('resize', () => { if (window.innerWidth > 800) close(); });
+    document.addEventListener('pointerdown', e => { if (!header.contains(e.target)) close(); });
+    document.addEventListener('keydown', e => {
+      if (e.key !== 'Escape') return;
+      const wasMobileOpen = nav.classList.contains('is-open');
+      const active = document.activeElement?.closest('.nav-item');
+      if (desktop.matches && active && header.classList.contains('mega-open')) {
+        active.querySelector('.nav-link').focus();
+      }
+      close();
+      if (wasMobileOpen) toggle.focus();
+    });
+    desktop.addEventListener('change', close);
   }
   document.querySelectorAll('[data-year]').forEach(el => el.textContent = String(new Date().getFullYear()));
   const catalog = document.querySelector('#catalog-grid');
