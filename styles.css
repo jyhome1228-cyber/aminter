@@ -318,3 +318,38 @@ h3{font-size:19px}
  .individual-brand .brand-section-head h2{font-size:23px}
 }
 @media(prefers-reduced-motion:reduce){.brand-hero-copy,.brand-hero-description{animation:none}}
+
+/* About page: company photography slot and four-stage approach */
+.about-page .about-hero{background:linear-gradient(110deg,#171717 0%,#101010 66%,#0b0b0b 100%)}
+.about-page .about-hero .page-intro{min-height:clamp(300px,26vw,400px);padding-block:56px}
+.about-page .about-hero h1{font-size:clamp(30px,2.8vw,40px);font-weight:550;line-height:1.26}
+.about-page .about-hero .intro-copy{margin-top:18px;font-size:16px;max-width:650px;color:#ddd}
+.about-company{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(38px,6vw,96px);align-items:center;padding-block:clamp(56px,6vw,88px)}
+.about-company-visual{aspect-ratio:1.23;min-width:0;overflow:hidden;background:#151515;border:1px solid #292929}
+.about-company-visual img{width:100%;height:100%;object-fit:cover}
+.about-image-placeholder{width:100%;height:100%;display:flex;align-items:center;justify-content:center;color:#a5a5a5;background:linear-gradient(140deg,#1b1b1b,#111);font-size:13px;letter-spacing:0}
+.about-company-copy{min-width:0}
+.about-company-copy .eyebrow{margin-bottom:10px}
+.about-company-copy h2{font-size:clamp(25px,2.35vw,34px);line-height:1.2;letter-spacing:-.035em;font-weight:550}
+.about-company-lead{margin-top:24px;font-size:clamp(18px,1.6vw,23px);font-weight:500;line-height:1.5;color:#fff}
+.about-company-body{margin-top:18px;color:#d2d2d2;line-height:1.85;font-size:15px}
+.about-company-body p{line-height:1.85;overflow-wrap:break-word}
+.about-company-body p+p{margin-top:13px}
+.about-approach{padding-block:clamp(52px,5.5vw,78px)}
+.about-approach .section-head{margin-bottom:30px}
+.about-approach .section-head h2{font-size:clamp(25px,2.4vw,33px)}
+.about-process{border-top:1px solid #454545;border-bottom:1px solid #303030}
+.about-process>.approach-step{padding:30px 24px 32px;min-height:0;transition:background .25s ease}
+.about-process>.approach-step:first-child{padding-left:0}
+.approach-icon{width:66px;height:66px;display:grid;place-items:center;color:#eee;margin-bottom:24px}
+.approach-icon svg{width:100%;height:100%;stroke-width:1.5;stroke-linejoin:round;overflow:visible}
+.approach-icon .icon-motion{transition:transform .45s ease;transform-origin:center;transform-box:fill-box}
+.approach-step:hover .icon-motion{transform:translate(3px,-3px)}
+.approach-step:nth-child(2):hover .icon-motion{transform:rotate(45deg)}
+.approach-step:first-child:hover .icon-motion{transform:translate(2px,2px)}
+.about-process h3{font-size:22px;line-height:1.25;margin:0 0 8px;font-weight:550}
+.about-process strong{display:block;font-size:15px;line-height:1.45;font-weight:500;color:#f2f2f2;margin-bottom:10px}
+.about-process p{font-size:14px;line-height:1.7;color:#c4c4c4;max-width:240px}
+@media(max-width:800px){.about-page .about-hero .page-intro{min-height:260px;padding-block:40px}.about-company{grid-template-columns:1fr;gap:30px;padding-block:44px}.about-company-visual{aspect-ratio:1.6}.about-company-lead{margin-top:16px}.about-company-body{font-size:14px;margin-top:14px}.about-process>.approach-step{padding:24px 18px}.about-process>.approach-step:nth-child(3){padding-left:0}.about-process>.approach-step:nth-child(3),.about-process>.approach-step:nth-child(4){border-bottom:0}.approach-icon{width:54px;height:54px;margin-bottom:18px}.about-process h3{font-size:20px}.about-process strong{font-size:14px}.about-process p{font-size:13px}}
+@media(max-width:480px){.about-page .about-hero .page-intro{min-height:242px}.about-page .about-hero h1{font-size:29px}.about-page .about-hero .intro-copy{font-size:14px}.about-company-visual{aspect-ratio:1.35}.about-company-copy h2{font-size:26px}.about-process>.approach-step{padding:21px 12px}.about-process h3{font-size:19px}.approach-icon{width:50px;height:50px}}
+@media(prefers-reduced-motion:reduce){.approach-icon .icon-motion{transition:none}}
