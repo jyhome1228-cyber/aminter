@@ -151,7 +151,79 @@
   }
 })();
 document.querySelectorAll('img[src^="https://"]').forEach(img => {
-  const fallback = () => img.classList.add('is-unavailable');
+  const fallback = () => {
+    if (img.dataset.imageFallback && !img.dataset.fallbackTried) {
+      img.dataset.fallbackTried = '1';
+      img.src = img.dataset.imageFallback;
+      return;
+    }
+    img.classList.add('is-unavailable');
+    const frame = img.closest('.product-art,.odebell-detail-image,.ode-gallery-track figure');
+    if(frame && !frame.querySelector('.image-fallback-text')){
+      const text=document.createElement('span');
+      text.className='image-fallback-text';
+      text.textContent=img.alt || '이미지를 불러올 수 없습니다.';
+      frame.append(text);
+    }
+  };
   img.addEventListener('error',fallback);
   if (img.complete && img.naturalWidth === 0) fallback();
 });
+
+(() => {
+  const root = document.documentElement;
+  const button = document.querySelector('.theme-toggle');
+  const setTheme = value => {
+    root.dataset.theme = value;
+    const light = value === 'light';
+    const label = light ? '다크 모드로 변경' : '라이트 모드로 변경';
+    if(button){
+      button.setAttribute('aria-label',label);
+      button.setAttribute('title',label);
+      button.setAttribute('aria-pressed',String(light));
+    }
+    document.querySelector('meta[name="theme-color"]')?.setAttribute('content',light?'#ffffff':'#0b0b0b');
+  };
+  setTheme(root.dataset.theme === 'light' ? 'light' : 'dark');
+  button?.addEventListener('click',() => {
+    const value = root.dataset.theme === 'light' ? 'dark' : 'light';
+    setTheme(value);
+    try {localStorage.setItem('aminter-theme',value)} catch(e){}
+  });
+  window.addEventListener('storage',e=>{if(e.key==='aminter-theme')setTheme(e.newValue==='light'?'light':'dark')});
+})();
+(() => {
+  const gallery = document.querySelector('[data-brand-gallery]');
+  if (!gallery) return;
+  const track = gallery.querySelector('.ode-gallery-track');
+  const pause = gallery.querySelector('[data-gallery-pause]');
+  const reduced = window.matchMedia('(prefers-reduced-motion: reduce)');
+  let userPaused = reduced.matches, hovered = false, visible = false, lastManual = 0;
+  const updatePause = () => {
+    pause.setAttribute('aria-pressed',String(userPaused));
+    pause.setAttribute('aria-label',userPaused?'자동 재생 시작':'자동 재생 일시정지');
+  };
+  const move = direction => {
+    const step = track.children[1] ? track.children[1].offsetLeft - track.children[0].offsetLeft : track.clientWidth;
+    const max = Math.max(0,track.scrollWidth-track.clientWidth);
+    const current = track.scrollLeft;
+    const next = direction > 0 ? (current >= max-3 ? 0 : Math.min(max,current+step)) : (current <= 3 ? max : Math.max(0,current-step));
+    track.scrollTo({left:next,behavior:reduced.matches?'instant':'smooth'});
+  };
+  const manual = direction => {lastManual=Date.now();move(direction)};
+  gallery.querySelector('[data-gallery-prev]').addEventListener('click',()=>manual(-1));
+  gallery.querySelector('[data-gallery-next]').addEventListener('click',()=>manual(1));
+  pause.addEventListener('click',()=>{userPaused=!userPaused;lastManual=Date.now();updatePause()});
+  gallery.addEventListener('pointerenter',()=>hovered=true);
+  gallery.addEventListener('pointerleave',()=>hovered=false);
+  track.addEventListener('touchstart',()=>lastManual=Date.now(),{passive:true});
+  track.addEventListener('wheel',()=>lastManual=Date.now(),{passive:true});
+  track.addEventListener('keydown',event=>{
+    if(event.key==='ArrowLeft'||event.key==='ArrowRight'){event.preventDefault();manual(event.key==='ArrowRight'?1:-1)}
+  });
+  if('IntersectionObserver' in window)new IntersectionObserver(entries=>{visible=entries[0].isIntersecting},{threshold:.2}).observe(gallery);
+  else visible=true;
+  setInterval(()=>{if(!userPaused&&!hovered&&!gallery.contains(document.activeElement)&&visible&&!document.hidden&&Date.now()-lastManual>5500)move(1)},3600);
+  reduced.addEventListener('change',e=>{if(e.matches){userPaused=true;updatePause()}});
+  updatePause();
+})();

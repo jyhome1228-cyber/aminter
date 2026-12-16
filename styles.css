@@ -353,3 +353,104 @@ h3{font-size:19px}
 @media(max-width:800px){.about-page .about-hero .page-intro{min-height:260px;padding-block:40px}.about-company{grid-template-columns:1fr;gap:30px;padding-block:44px}.about-company-visual{aspect-ratio:1.6}.about-company-lead{margin-top:16px}.about-company-body{font-size:14px;margin-top:14px}.about-process>.approach-step{padding:24px 18px}.about-process>.approach-step:nth-child(3){padding-left:0}.about-process>.approach-step:nth-child(3),.about-process>.approach-step:nth-child(4){border-bottom:0}.approach-icon{width:54px;height:54px;margin-bottom:18px}.about-process h3{font-size:20px}.about-process strong{font-size:14px}.about-process p{font-size:13px}}
 @media(max-width:480px){.about-page .about-hero .page-intro{min-height:242px}.about-page .about-hero h1{font-size:29px}.about-page .about-hero .intro-copy{font-size:14px}.about-company-visual{aspect-ratio:1.35}.about-company-copy h2{font-size:26px}.about-process>.approach-step{padding:21px 12px}.about-process h3{font-size:19px}.approach-icon{width:50px;height:50px}}
 @media(prefers-reduced-motion:reduce){.approach-icon .icon-motion{transition:none}}
+
+
+/* Shared theme controls and O'DEBELL gallery */
+.theme-toggle{display:grid;place-items:center;position:relative;flex:none;width:40px;height:40px;padding:0;border:1px solid var(--line);background:transparent;color:var(--fg);border-radius:50%;transition:background .2s,border-color .2s}
+.theme-toggle:hover{background:var(--panel);border-color:var(--muted)}
+.theme-sun{width:15px;height:15px;border:1.5px solid currentColor;border-radius:50%;position:relative;box-shadow:0 -9px 0 -6px currentColor,0 9px 0 -6px currentColor,9px 0 0 -6px currentColor,-9px 0 0 -6px currentColor,6px 6px 0 -6px currentColor,-6px 6px 0 -6px currentColor,6px -6px 0 -6px currentColor,-6px -6px 0 -6px currentColor}
+.theme-moon{display:none;width:17px;height:17px;border:1.5px solid currentColor;border-radius:50%;position:relative;overflow:hidden}
+.theme-moon:after{content:"";position:absolute;top:-5px;right:-5px;width:15px;height:15px;background:var(--bg);border:1.5px solid currentColor;border-radius:50%}
+[data-theme=light] .theme-sun{display:none}[data-theme=light] .theme-moon{display:block}
+.site-header .nav-wrap{gap:clamp(12px,2vw,28px)}
+@media(min-width:1001px){.site-header nav{min-width:0;width: min(100%,900px);flex:1}.site-header .nav-item{padding-inline:clamp(5px,.65vw,10px)}}
+@media(min-width:1001px) and (max-width:1180px){.site-header .logo img{width:175px}.site-header .nav-link{font-size:12px}}
+@media(max-width:1000px){.site-header .nav-wrap{gap:10px}.site-header .logo{margin-right:auto}.site-header .menu-toggle{order:3}.theme-toggle{order:2;width:36px;height:36px}}
+/* Preserve the full O'DEBELL collection instead of obscuring products with a long dark overlay. */
+.odebell-brand .brand-full-hero{height:auto;background:var(--bg)}
+.odebell-brand .brand-full-hero .full-hero-image{position:relative;display:block;inset:auto;z-index:0;width:100%;height:clamp(300px,39vw,650px);object-fit:contain;object-position:center;background:#f1ece2}
+.odebell-brand .brand-full-hero .brand-hero-shade{display:none}
+.odebell-brand .brand-full-hero .full-hero-content{margin-top:0;height:auto;padding-block:clamp(33px,4vw,58px);align-items:center}
+.odebell-brand .brand-full-hero h1,.odebell-brand .brand-hero-tagline{color:var(--fg)}
+.odebell-brand .brand-hero-description>p{color:var(--muted)}
+.odebell-brand .brand-hero-actions .text-link{color:var(--fg)}
+.ode-gallery{padding-block:30px 42px;border-top:1px solid var(--line)}
+.ode-gallery-heading{display:flex;align-items:center;justify-content:space-between;gap:20px;margin-bottom:18px}
+.ode-gallery-heading h2{font-size:25px;font-weight:550}
+.ode-gallery-controls{display:flex;align-items:center;gap:7px}
+.ode-gallery-controls button{width:36px;height:36px;display:grid;place-items:center;border:1px solid var(--line);color:var(--fg);background:var(--bg);padding:0;transition:background .2s,border-color .2s}
+.ode-gallery-controls button:hover{background:var(--panel);border-color:var(--muted)}
+.gallery-arrow{width:9px;height:9px;border:solid currentColor;border-width:0 1.5px 1.5px 0}
+.gallery-arrow.prev{transform:rotate(135deg)}.gallery-arrow.next{transform:rotate(-45deg)}
+.gallery-pause{height:12px;width:9px;border-left:2px solid currentColor;border-right:2px solid currentColor}
+[data-gallery-pause][aria-pressed=true] .gallery-pause{height:0;width:0;border:solid transparent;border-width:6px 0 6px 10px;border-left-color:currentColor}
+.ode-gallery-track{display:grid;grid-auto-flow:column;grid-auto-columns:calc((100% - 42px)/4);gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:thin;scrollbar-color:var(--line) transparent;padding-bottom:8px;overscroll-behavior-inline:contain}
+.ode-gallery-track figure{margin:0;scroll-snap-align:start;aspect-ratio:4/5;overflow:hidden;background:#eee8dc;position:relative;min-width:0}
+.ode-gallery-track img{display:block;width:100%;height:100%;object-fit:cover;object-position:center}
+.odebell-brand .brand-product-section{padding-top:32px}
+.odebell-brand .product-card .product-info{padding-top:14px}
+.odebell-brand .product-card h3{color:var(--fg);line-height:1.4}
+.product-art .image-fallback-text,.odebell-detail-image .image-fallback-text,.ode-gallery-track .image-fallback-text{display:grid;place-items:center;height:100%;width:100%;min-height:90px;color:#594f45;background:#eee8df;text-align:center;font-size:13px;padding:16px}
+@media(max-width:1000px){.ode-gallery-track{grid-auto-columns:calc((100% - 28px)/3)}}
+@media(max-width:800px){.odebell-brand .brand-full-hero .full-hero-content{padding-block:30px}.ode-gallery{padding-block:24px 30px}}
+@media(max-width:600px){.odebell-brand .brand-full-hero .full-hero-image{height:clamp(190px,57vw,320px)}.ode-gallery-heading h2{font-size:22px}.ode-gallery-track{grid-auto-columns:calc((100% - 12px)/2);gap:12px}.odebell-brand .brand-product-section{padding-top:26px}}
+/* Light mode: surfaces, text, borders, form controls and navigation all use explicit contrast. */
+:root[data-theme=light]{--bg:#fff;--surface:#f7f7f7;--panel:#ededed;--line:#d7d7d7;--fg:#171717;--muted:#515151;--subtle:#666;--warm:#f5f3ef;color-scheme:light}
+[data-theme=light] body{background:var(--bg);color:var(--fg)}
+[data-theme=light] .site-header,[data-theme=light] .site-footer,[data-theme=light] .brand-subnav{background:#fff;border-color:var(--line)}
+[data-theme=light] .logo img{filter:none}
+[data-theme=light] .site-header .nav-link,[data-theme=light] .site-header .sub-link:hover,[data-theme=light] .site-header .sub-link:focus-visible,[data-theme=light] .brand-subnav-inner a{color:#171717}
+[data-theme=light] .site-header .sub-link,[data-theme=light] .footer-nav,[data-theme=light] .footer-main p,[data-theme=light] .footer-bottom p{color:#545454}
+[data-theme=light] .footer-nav a:hover{color:#111}
+[data-theme=light] .site-header .nav-link::after,[data-theme=light] .menu-toggle span{background:#171717}
+[data-theme=light] .site-header.mega-open::after,[data-theme=light] .site-header nav.is-open{background:#fff;border-color:var(--line);box-shadow:0 12px 30px #0001}
+[data-theme=light] .site-header .nav-top,[data-theme=light] .nav-item.is-expanded .subnav{border-color:var(--line)}
+[data-theme=light] .sub-toggle{color:#171717}
+[data-theme=light] .eyebrow,[data-theme=light] .product-meta,[data-theme=light] .page-heading .intro-copy,[data-theme=light] .brand-section-head p,[data-theme=light] .directory-label p,[data-theme=light] .service-intro>p,[data-theme=light] .service-details-grid p,[data-theme=light] .cta-layout p:not(.eyebrow),[data-theme=light] .brand-story .lead,[data-theme=light] .about-company-body,[data-theme=light] .about-process p,[data-theme=light] .about-page .about-hero .intro-copy{color:var(--muted)}
+[data-theme=light] .page-heading,[data-theme=light] .about-page .about-hero,[data-theme=light] .business-overview .page-heading{background:#f7f7f7;border-color:var(--line)}
+[data-theme=light] .band,[data-theme=light] .contact-cta{background:#f6f6f6;border-color:var(--line)}
+[data-theme=light] .section+.section:not(.band),[data-theme=light] .brand-product-section,[data-theme=light] .individual-brand .brand-product-section,[data-theme=light] .brand-switch,[data-theme=light] .directory-label,[data-theme=light] .brand-subnav,[data-theme=light] .service-intro,[data-theme=light] .service-details,[data-theme=light] .service-details-grid,[data-theme=light] .service-details-grid article,[data-theme=light] .company-table,[data-theme=light] .process-grid,[data-theme=light] .process-grid>div,[data-theme=light] .about-process,[data-theme=light] .phase-list p,[data-theme=light] .partnership-grid,[data-theme=light] .partnership-grid article,[data-theme=light] .spec-table,[data-theme=light] .spec-table>div,[data-theme=light] .business-grid,[data-theme=light] .business-card{border-color:var(--line)}
+[data-theme=light] .product-card,[data-theme=light] .service-directory-card,[data-theme=light] .inquiry-form{background:#fff;border-color:var(--line)}
+[data-theme=light] .brand-products .product-card{background:transparent}
+[data-theme=light] .business-card-link:hover{background:#f3f3f3}
+[data-theme=light] .business-card-link .business-card-direct,[data-theme=light] .breadcrumb a,[data-theme=light] .phase-list strong,[data-theme=light] .about-company-lead,[data-theme=light] .about-process strong,[data-theme=light] .approach-icon,[data-theme=light] .field>span{color:#171717}
+[data-theme=light] .button.light,[data-theme=light] .filter-tabs button[aria-pressed=true]{background:#171717;border-color:#171717;color:#fff}
+[data-theme=light] .button.light:hover{background:#343434;border-color:#343434;color:#fff}
+[data-theme=light] .button.outline{border-color:#777;color:#171717}
+[data-theme=light] .button.outline:hover{background:#efefef;border-color:#515151;color:#171717}
+[data-theme=light] .text-link{color:#171717;border-color:#777}
+[data-theme=light] .text-link:hover{border-color:#171717}
+[data-theme=light] .search input,[data-theme=light] .field input,[data-theme=light] .field select,[data-theme=light] .field textarea{background:#fff;color:#171717;border-color:#bbb}
+[data-theme=light] input::placeholder,[data-theme=light] textarea::placeholder{color:#666}
+[data-theme=light] .filter-tabs button{border-color:#bbb;color:#515151}
+[data-theme=light] .form-note,[data-theme=light] .business-card>span,[data-theme=light] .service-directory-card p:not(.eyebrow){color:#555}
+[data-theme=light] .filter-tabs button[aria-pressed=true]{color:#fff}
+[data-theme=light] a:focus-visible,[data-theme=light] button:focus-visible,[data-theme=light] summary:focus-visible,[data-theme=light] input:focus-visible,[data-theme=light] select:focus-visible,[data-theme=light] textarea:focus-visible{outline:2px solid #171717}
+[data-theme=light] .product-art,[data-theme=light] .gallery-main,[data-theme=light] .gallery-thumbs button{background:#f3f3f3;border-color:var(--line)}
+[data-theme=light] .product-art img{filter:none}
+[data-theme=light] .product-card[data-brand=odebell] .product-art,[data-theme=light] .odebell-detail-image{background:#efebe5}
+[data-theme=light] .gallery-thumbs button[aria-pressed=true]{border-color:#171717}
+[data-theme=light] .about-company-visual,[data-theme=light] .about-image-placeholder,[data-theme=light] .location-map{background:#f3f3f3;border-color:var(--line);color:#555}
+[data-theme=light] .brand-full-hero h1,[data-theme=light] .brand-hero-tagline,[data-theme=light] .brand-hero-description>p,[data-theme=light] .brand-hero-actions .text-link{color:#171717;text-shadow:none}
+[data-theme=light] .individual-brand .brand-hero-shade{background:linear-gradient(180deg,transparent 32%,rgba(255,255,255,.08) 48%,rgba(255,255,255,.36) 65%,rgba(255,255,255,.92) 81%,#fff 92%)}
+[data-theme=light] .brand-hero-actions .text-link:hover{border-color:#171717}
+/* Photo overlays intentionally retain white copy and a dark shade, independent of theme. */
+[data-theme=light] .home-full-hero .hero-copy,[data-theme=light] .home-full-hero .hero-korean,[data-theme=light] .brand-tile>div:not(.brand-type),[data-theme=light] .brand-tile span,[data-theme=light] .service-hero-copy .eyebrow,[data-theme=light] .service-hero-copy h1{color:#fff}
+[data-theme=light] .home-full-hero .button.outline{color:#fff;border-color:#fff;background:#0004}
+[data-theme=light] .home-full-hero .button.outline:hover,[data-theme=light] .home-full-hero .button.light{color:#111;background:#fff;border-color:#fff}
+[data-theme=light] .home-full-hero .full-hero-shade{background:linear-gradient(90deg,#000b 0%,#0007 38%,transparent 82%)}
+[data-theme=light] .business-disclosure{background:#fff;border-color:#d7d7d7}
+[data-theme=light] .business-disclosure:hover,[data-theme=light] .business-disclosure[open]{border-color:#888}
+[data-theme=light] .business-card-copy .eyebrow,[data-theme=light] .business-description,[data-theme=light] .business-detail-items p,[data-theme=light] .business-japan p,[data-theme=light] .business-japan dd,[data-theme=light] .business-japan .business-note{color:#515151}
+[data-theme=light] .business-more i{border-color:#171717}
+[data-theme=light] .business-expanded,[data-theme=light] .business-detail-items article,[data-theme=light] .business-japan,[data-theme=light] .business-japan dl>div{border-color:#d7d7d7}
+[data-theme=light] .business-japan dt{color:#171717}
+[data-theme=light] .business-motion{background:radial-gradient(ellipse at 50% 42%,#f4f4f4,#e9e9e9);border-color:#d7d7d7;color:#333}
+[data-theme=light] .brand-motion .layer,[data-theme=light] .content-motion .editor,[data-theme=light] .content-motion .message,[data-theme=light] .content-motion .message::after,[data-theme=light] .commerce-motion .hub,[data-theme=light] .commerce-motion .node{background:#e9e9e9;border-color:#555}
+[data-theme=light] .content-motion .play,[data-theme=light] .global-motion .globe,[data-theme=light] .global-motion .orbit,[data-theme=light] .global-motion .longitude{border-color:#555}
+[data-theme=light] .content-motion .play::after{border-left-color:#333}
+[data-theme=light] .content-motion .line,[data-theme=light] .content-motion .message i,[data-theme=light] .commerce-motion .signal,[data-theme=light] .global-motion .latitude,[data-theme=light] .global-motion .orbit i{background:#555}
+@media(max-width:800px){[data-theme=light] .individual-brand .brand-hero-shade{background:linear-gradient(180deg,transparent 24%,rgba(255,255,255,.16) 45%,rgba(255,255,255,.82) 66%,#fff 80%)}}
+@media(max-width:600px){[data-theme=light] .home-full-hero .full-hero-shade{background:linear-gradient(0deg,#000d 0%,#0008 32%,transparent 72%)}}
+@media(max-width:480px){[data-theme=light] .individual-brand .brand-hero-shade{background:linear-gradient(180deg,transparent 45%,rgba(255,255,255,.2) 65%,#fff 100%)}}
+@media(prefers-reduced-motion:reduce){.theme-toggle,.ode-gallery-controls button{transition:none}.ode-gallery-track{scroll-behavior:auto}}
