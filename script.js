@@ -8,7 +8,7 @@
     const items = [...nav.querySelectorAll('.nav-item')];
     const closeGroups = () => items.forEach(item => {
       item.classList.remove('is-expanded');
-      item.querySelector('.sub-toggle').setAttribute('aria-expanded', 'false');
+      item.querySelector('.sub-toggle')?.setAttribute('aria-expanded', 'false');
     });
     const close = () => {
       nav.classList.remove('is-open');
@@ -17,7 +17,7 @@
       toggle.setAttribute('aria-label','메뉴 열기');
       closeGroups();
     };
-    const openMega = () => { if (desktop.matches) header.classList.add('mega-open'); };
+    const openMega = e => { if (!desktop.matches) return; const item=e.target.closest?.('.nav-item'); if(item && !item.querySelector('.subnav')) header.classList.remove('mega-open'); else header.classList.add('mega-open'); };
     toggle.addEventListener('click', () => {
       if (toggle.getAttribute('aria-expanded') === 'true') return close();
       nav.classList.add('is-open');
@@ -26,6 +26,7 @@
     });
     items.forEach(item => {
       const button = item.querySelector('.sub-toggle');
+      if (!button) return;
       button.addEventListener('click', () => {
         const open = !item.classList.contains('is-expanded');
         closeGroups();
@@ -35,7 +36,7 @@
         }
       });
     });
-    nav.addEventListener('pointerenter', openMega);
+    items.forEach(item => item.addEventListener('pointerenter', openMega));
     nav.addEventListener('focusin', openMega);
     header.addEventListener('pointerleave', () => {
       if (desktop.matches && !nav.contains(document.activeElement)) header.classList.remove('mega-open');
@@ -118,7 +119,7 @@
     const product = document.getElementById('inquiry-product');
     const status = document.getElementById('form-status');
     const selectIfValid = (element, value) => { if ([...element.options].some(o => o.value === value)) element.value = value; };
-    selectIfValid(type, params.get('type') || '');
+    selectIfValid(type, params.get('type') || type.value);
     selectIfValid(product, params.get('product') || (params.get('brand') === "O'DEBELL" ? 'odebell' : ''));
     const createDraft = () => {
       const f = new FormData(contact);
