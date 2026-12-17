@@ -695,3 +695,21 @@ main .page-heading .intro-copy,main.about-page .about-hero .intro-copy{font-size
  .home-page .home-full-hero{height:var(--visual-hero-height)}
  .individual-brand .brand-full-hero{height:auto;min-height:var(--visual-hero-height)}
 }
+
+/* About: borderless approach and individual icon motion */
+.about-page .about-approach,.about-page .about-approach+.section{border:0}
+.about-page .about-process{border:0;gap:clamp(22px,3vw,52px)}
+.about-page .about-process>.approach-step{border:0;padding:10px 0 12px;min-width:0}
+.about-page .about-process .approach-icon{width:60px;height:60px;margin-bottom:20px}
+.about-page .approach-step:first-child .icon-motion{animation:none;transform:none}
+.about-page .approach-scan-dot{transform-box:view-box;transform-origin:27px 27px;animation:approach-scan 5s ease-in-out infinite}
+.about-page .approach-step:nth-child(2) .icon-motion{animation:approach-define 5s ease-in-out .25s infinite}
+.about-page .approach-step:nth-child(3) .icon-motion{animation:approach-operate 5s ease-in-out .5s infinite}
+.about-page .approach-step:nth-child(4) .icon-motion{animation:approach-expand 5s ease-in-out .75s infinite}
+.about-page .approach-step:hover .icon-motion{animation-play-state:running}
+@keyframes approach-scan{0%,100%{transform:rotate(0deg) translateX(0)}45%,60%{transform:rotate(220deg) translateX(5px)}}
+@keyframes approach-define{0%,100%{transform:rotate(0deg)}40%,60%{transform:rotate(45deg)}}
+@keyframes approach-operate{0%,100%{transform:translateY(0)}38%,60%{transform:translateY(-7px)}}
+@keyframes approach-expand{0%,100%{transform:translate(0,0)}38%,60%{transform:translate(5px,-5px)}}
+@media(max-width:800px){.about-page .about-process{grid-template-columns:repeat(2,minmax(0,1fr));gap:30px 22px}.about-page .about-process>.approach-step{padding:4px 0}.about-page .about-process .approach-icon{width:50px;height:50px;margin-bottom:15px}}
+@media(prefers-reduced-motion:reduce){.about-page .approach-scan-dot,.about-page .approach-step .icon-motion{animation:none;transform:none}}
