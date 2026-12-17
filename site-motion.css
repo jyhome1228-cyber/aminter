@@ -38,3 +38,39 @@ html.am-opening .am-hero-enter{animation-delay:calc(780ms + var(--am-delay,0ms))
 @keyframes am-click{from{transform:translate(-50%,-50%) scale(.35);opacity:.55}to{transform:translate(-50%,-50%) scale(2.25);opacity:0}}
 main :is(.button,button):active:not(:disabled){scale:.985}
 @media(prefers-reduced-motion:reduce){html.am-opening::before,html.am-opening::after,.am-click-ring{display:none!important}.am-reveal,.am-hero-enter{opacity:1;translate:none;animation:none!important;transition:none!important}html::view-transition-old(root),html::view-transition-new(root){animation:none!important}.business-overview .business-scope-photo img,.home-page .home-business-photo img{transition:none}.business-overview .business-scope-link:hover .business-scope-photo img,.home-page .business-card:hover .home-business-photo img{transform:none}}
+
+/* Light theme — soft architectural shadows on a clean, ivory-white surface. */
+html[data-theme="light"] main .page-heading,html[data-theme="light"] main.about-page .about-hero{
+ background:#f6f5f2;
+}
+html[data-theme="light"] main .page-heading::before{
+ inset:0 0 0 43%;
+ background:
+ linear-gradient(132deg,transparent 0 25%,rgba(255,255,255,.96) 25.3% 43%,rgba(204,202,195,.26) 43.3%,transparent 60%),
+ linear-gradient(132deg,transparent 0 51%,rgba(255,255,255,.95) 51.3% 66%,rgba(179,178,172,.18) 66.4%,transparent 88%),
+ radial-gradient(ellipse at 94% 8%,#fff 0%,#ebe9e4 65%,transparent 100%);
+ filter:blur(1.5px);
+ mask-image:linear-gradient(90deg,transparent 0%,#000 29%);
+ opacity:1;
+}
+html[data-theme="light"] main .page-heading::after{
+ background:linear-gradient(90deg,#f6f5f2 0%,#f6f5f2 28%,rgba(246,245,242,.9) 38%,transparent 76%);
+}
+html[data-theme="light"] main .page-heading .intro-copy{color:#53534f}
+@media(max-width:800px){
+ html[data-theme="light"] main .page-heading::before{inset:0 0 0 27%;opacity:.62}
+ html[data-theme="light"] main .page-heading::after{background:linear-gradient(90deg,#f6f5f2 0%,rgba(246,245,242,.94) 30%,rgba(246,245,242,.65) 70%,transparent 100%)}
+}
+
+/* Brand editorial copy: keep the title, story and navigation visually distinct. */
+.brand-overview .directory-description,.home-page .brand-tile .brand-tile-description{
+ font-size:14px;line-height:1.75;color:var(--muted);max-width:540px;font-weight:400;margin:0;
+}
+.home-page .brand-tile>div:not(.brand-tile-visual){align-content:start;flex:1}
+.home-page .brand-tile .brand-tile-description{grid-column:1/-1;margin-top:5px}
+.home-page .brand-tile .brand-tile-link{align-self:center}
+@media(max-width:850px){
+ .brand-overview .directory-label{flex-direction:column;align-items:flex-start}
+ .brand-overview .directory-description,.home-page .brand-tile .brand-tile-description{font-size:13px}
+ .brand-overview .directory-label .text-link{align-self:flex-end}
+}
