@@ -651,3 +651,47 @@ html.theme-reveal::view-transition-new(root){z-index:2;animation:am-theme-reveal
 @media(max-width:1000px){.proposal-page .partnership-grid{gap:12px}.proposal-page .partnership-grid article,.proposal-page .partnership-grid article:first-child,.proposal-page .partnership-grid article:last-child{padding:21px 16px}.proposal-page .partnership-form-section{grid-template-columns:minmax(0,.8fr) minmax(0,1.4fr);gap:28px}}
 @media(max-width:800px){.proposal-section-head{align-items:start;flex-direction:column;gap:8px}.proposal-section-head>p{text-align:left}.proposal-page .partnership-grid{grid-template-columns:1fr;gap:12px}.proposal-page .partnership-grid article,.proposal-page .partnership-grid article:first-child,.proposal-page .partnership-grid article:last-child{padding:22px}.proposal-page .partnership-grid article>p{margin:11px 0 15px}.proposal-scope{margin-bottom:5px;padding-block:12px}.proposal-page .partnership-form-section{grid-template-columns:1fr;gap:25px}.proposal-form-intro .proposal-lead{margin-top:13px}.proposal-form-guide{margin-top:17px;padding-top:16px}.proposal-email{margin-top:17px;padding-top:15px}.proposal-page .proposal-products .product-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}.proposal-page .proposal-products .product-info{padding:15px 12px}}
 @media(max-width:600px){.proposal-page .proposal-products .product-grid{grid-template-columns:1fr}.proposal-page .proposal-products .product-art{aspect-ratio:1.65;padding:18px}.proposal-page .proposal-products .product-info{padding:16px}.proposal-page .form-grid{grid-template-columns:1fr;gap:15px}.proposal-page .inquiry-form{padding:19px}.proposal-page .inquiry-form .button-row{gap:8px;flex-wrap:wrap}}
+
+/* Unified corporate hero: restrained architectural light, no literal objects. */
+:root{--sub-hero-height:320px;--visual-hero-height:640px;--hero-base:#101010;--hero-glow:rgba(210,210,210,.14);--hero-soft:rgba(200,200,200,.07);--hero-shadow:rgba(0,0,0,.40)}
+:root[data-theme=light]{--hero-base:#f3f3f3;--hero-glow:rgba(255,255,255,.95);--hero-soft:rgba(255,255,255,.42);--hero-shadow:rgba(45,45,45,.12)}
+main .page-heading,main.about-page .about-hero,[data-theme=light] main .page-heading,[data-theme=light] main.about-page .about-hero{
+ position:relative;isolation:isolate;overflow:hidden;background:var(--hero-base);border-bottom:1px solid var(--line);
+}
+main .page-heading::before{
+ content:"";position:absolute;inset:-20%;z-index:-1;pointer-events:none;
+ background:
+ radial-gradient(ellipse at 85% 8%,var(--hero-glow),transparent 54%),
+ linear-gradient(126deg,transparent 36%,var(--hero-soft) 45%,var(--hero-shadow) 54%,transparent 62%),
+ linear-gradient(126deg,transparent 55%,var(--hero-glow) 64%,var(--hero-shadow) 74%,transparent 86%);
+ mask-image:linear-gradient(90deg,transparent 22%,rgba(0,0,0,.1) 43%,#000 75%);filter:blur(11px);
+}
+main .page-heading::after{
+ content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;
+ background:linear-gradient(90deg,var(--hero-base) 0%,transparent 74%);
+}
+main .page-heading .page-intro,main.about-page .about-hero .page-intro{
+ min-height:var(--sub-hero-height);padding-block:42px;display:flex;align-items:center;border:0;position:relative;
+}
+main .page-heading .page-intro>div{max-width:740px}
+main .page-heading h1,main.about-page .about-hero h1{font-size:36px;line-height:1.25;letter-spacing:-.039em;font-weight:550;color:var(--fg)}
+main .page-heading .eyebrow{font-size:12px;letter-spacing:.045em;color:var(--muted);margin-bottom:13px}
+main .page-heading .intro-copy,main.about-page .about-hero .intro-copy{font-size:15px;line-height:1.75;margin-top:14px;color:var(--muted)}
+@media(min-width:801px){
+ .home-page .home-full-hero,.individual-brand .brand-full-hero{height:var(--visual-hero-height);min-height:0}
+}
+@media(min-width:481px) and (max-width:800px){
+ :root{--sub-hero-height:280px;--visual-hero-height:540px}
+ .home-page .home-full-hero,.individual-brand .brand-full-hero{height:var(--visual-hero-height);min-height:0}
+}
+@media(max-width:800px){
+ main .page-heading .page-intro,main.about-page .about-hero .page-intro{padding-block:31px}
+ main .page-heading h1,main.about-page .about-hero h1{font-size:29px}
+ main .page-heading .intro-copy,main.about-page .about-hero .intro-copy{font-size:14px;line-height:1.7}
+ main .page-heading::before{opacity:.65;mask-image:linear-gradient(90deg,transparent 20%,#000 100%)}
+}
+@media(max-width:480px){
+ :root{--sub-hero-height:300px;--visual-hero-height:500px}
+ .home-page .home-full-hero{height:var(--visual-hero-height)}
+ .individual-brand .brand-full-hero{height:auto;min-height:var(--visual-hero-height)}
+}
