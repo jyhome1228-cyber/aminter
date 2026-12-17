@@ -817,3 +817,17 @@ main .page-heading .intro-copy,main.about-page .about-hero .intro-copy{font-size
   .about-company-body .mobile-copy-line,.brand-hero-description .mobile-copy-line,.directory-description .mobile-copy-line{ text-wrap:balance }
   .business-overview .intro-copy>br{display:none}
 }
+
+/* Additional mobile detail, partnership, and company information copy. */
+.mobile-address-line{display:inline}
+@media(max-width:800px){
+  .detail-copy .lead,.feature-split h2,.odebell-feature-grid p,
+  .proposal-form-intro>p,.proposal-page .partnership-grid article>p,
+  .inquiry-form .form-note,.home-intro .lead{
+    word-break:keep-all;overflow-wrap:anywhere;text-wrap:balance
+  }
+  .detail-copy .product-description,.feature-split .copy-balanced{
+    word-break:keep-all;overflow-wrap:anywhere
+  }
+  .mobile-address-line{display:block;word-break:keep-all;overflow-wrap:anywhere}
+}
