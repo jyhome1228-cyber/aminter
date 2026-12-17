@@ -43,3 +43,38 @@
     document.body.append(ring);ring.addEventListener('animationend',()=>ring.remove(),{once:true});setTimeout(()=>ring.remove(),700);
   },{passive:true});
 })();
+
+
+/* Subpage daylight responds gently to pointer movement in light mode only. */
+(() => {
+  'use strict';
+  const root = document.documentElement;
+  const reduced = matchMedia('(prefers-reduced-motion: reduce)');
+  const fine = matchMedia('(hover: hover) and (pointer: fine)');
+  const headings = document.querySelectorAll('main .page-heading');
+  headings.forEach(heading => {
+    let frame = 0;
+    let x = 0, y = 0;
+    const reset = () => {
+      if (frame) cancelAnimationFrame(frame);
+      frame = 0;
+      heading.style.removeProperty('--am-light-x');
+      heading.style.removeProperty('--am-light-y');
+    };
+    heading.addEventListener('pointermove', event => {
+      if (root.dataset.theme !== 'light' || reduced.matches || !fine.matches || event.pointerType !== 'mouse') return;
+      const rect = heading.getBoundingClientRect();
+      if (!rect.width || !rect.height) return;
+      x = Math.max(-22, Math.min(22, ((event.clientX - rect.left) / rect.width - .5) * 44));
+      y = Math.max(-10, Math.min(10, ((event.clientY - rect.top) / rect.height - .5) * 20));
+      if (frame) return;
+      frame = requestAnimationFrame(() => {
+        heading.style.setProperty('--am-light-x', x.toFixed(2) + 'px');
+        heading.style.setProperty('--am-light-y', y.toFixed(2) + 'px');
+        frame = 0;
+      });
+    }, {passive:true});
+    heading.addEventListener('pointerleave', reset, {passive:true});
+    reduced.addEventListener?.('change', reset);
+  });
+})();
