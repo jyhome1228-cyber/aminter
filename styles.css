@@ -713,3 +713,46 @@ main .page-heading .intro-copy,main.about-page .about-hero .intro-copy{font-size
 @keyframes approach-expand{0%,100%{transform:translate(0,0)}38%,60%{transform:translate(5px,-5px)}}
 @media(max-width:800px){.about-page .about-process{grid-template-columns:repeat(2,minmax(0,1fr));gap:30px 22px}.about-page .about-process>.approach-step{padding:4px 0}.about-page .about-process .approach-icon{width:50px;height:50px;margin-bottom:15px}}
 @media(prefers-reduced-motion:reduce){.about-page .approach-scan-dot,.about-page .approach-step .icon-motion{animation:none;transform:none}}
+
+/* Product-first brand hero: photo remains unobscured, copy in its own row. */
+.individual-brand .brand-full-hero{height:auto;min-height:0;overflow:visible;background:var(--bg)}
+.individual-brand .brand-full-hero .brand-hero-media{position:relative;width:100%;height:clamp(460px,36vw,680px);overflow:hidden;background:#e8e3df}
+.individual-brand .brand-full-hero .brand-hero-media .full-hero-image{position:absolute;inset:0;width:100%;height:100%;aspect-ratio:auto;object-fit:cover;object-position:center 65%;z-index:0}
+.individual-brand .brand-full-hero .brand-hero-shade,[data-theme=light] .individual-brand .brand-full-hero .brand-hero-shade{display:none}
+.individual-brand .brand-full-hero .full-hero-content{position:relative;display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);align-items:center;align-content:center;gap:clamp(30px,5vw,80px);height:auto;margin-top:0;padding-block:38px 44px}
+.individual-brand .brand-full-hero h1{font-size:38px;margin-bottom:10px;color:var(--fg)}
+.individual-brand .brand-hero-tagline{color:var(--fg)}
+.individual-brand .brand-hero-description>p,[data-theme=light] .individual-brand .brand-hero-description>p{color:var(--muted);max-width:690px}
+.odebell-detail .detail-top{padding-bottom:35px}
+.odebell-detail .detail-copy .product-description{font-size:15px;line-height:1.8;color:var(--muted);max-width:680px}
+.odebell-detail .detail-copy .spec-table{margin-block:22px}
+.odebell-detail .detail-copy .product-care-note{font-size:13px;line-height:1.65;color:var(--muted);margin-top:13px}
+.odebell-detail .product-detail{gap:clamp(28px,4vw,65px)}
+.odebell-detail .odebell-product-details{padding-block:36px 45px;border-top:1px solid var(--line)}
+.odebell-product-details h2{font-size:27px;margin-bottom:24px;font-weight:550}
+.odebell-detail .odebell-feature-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border:1px solid var(--line)}
+.odebell-feature-grid article{padding:23px 24px;border-right:1px solid var(--line)}
+.odebell-feature-grid article:last-child{border:0}
+.odebell-feature-grid h3{font-size:18px;font-weight:550;margin-bottom:9px}
+.odebell-feature-grid p{font-size:14px;color:var(--muted);line-height:1.7}
+.odebell-detail .product-detail-gallery{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:26px}
+.odebell-detail .product-detail-gallery img{aspect-ratio:1.35;object-fit:cover;width:100%;height:auto;background:#efebe5}
+.odebell-detail .product-detail-gallery.two{grid-template-columns:repeat(2,minmax(0,1fr))}
+.odebell-detail .product-detail-gallery.four{grid-template-columns:repeat(4,minmax(0,1fr))}
+.odebell-detail .odebell-product-details+.section{padding-top:38px}
+@media(max-width:800px){
+ .individual-brand .brand-full-hero .brand-hero-media{height:auto;aspect-ratio:1.8}
+ .individual-brand .brand-full-hero .brand-hero-media .full-hero-image{object-position:center 57%}
+ .individual-brand .brand-full-hero .full-hero-content{grid-template-columns:1fr;gap:15px;padding-block:26px 30px}
+ .individual-brand .brand-full-hero h1{font-size:32px}
+ .odebell-feature-grid article{padding:17px 14px}
+ .odebell-feature-grid h3{font-size:16px}
+ .odebell-detail .odebell-product-details{padding-block:27px 34px}
+ .odebell-detail .product-detail-gallery,.odebell-detail .product-detail-gallery.four{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:480px){
+ .individual-brand .brand-full-hero .brand-hero-media{aspect-ratio:1.55}
+ .individual-brand .brand-full-hero .brand-hero-media .full-hero-image{object-fit:contain;background:inherit}
+ .odebell-detail .odebell-feature-grid{grid-template-columns:1fr}
+ .odebell-feature-grid article{border-right:0;border-bottom:1px solid var(--line)}
+}
