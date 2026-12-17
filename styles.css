@@ -803,3 +803,17 @@ main .page-heading .intro-copy,main.about-page .about-hero .intro-copy{font-size
 .copy-balanced{word-break:keep-all;overflow-wrap:anywhere;text-wrap:pretty}
 .copy-balanced .copy-break{display:none}
 @media(min-width:1200px){.copy-balanced .copy-break{display:inline}}
+
+/* Screen-specific editorial wrapping; original desktop typography is preserved. */
+.mobile-copy-line{display:inline}
+.desktop-note-break,.mobile-product-break{display:none}
+@media(min-width:801px){.desktop-note-break{display:inline}}
+@media(max-width:800px){
+  .mobile-copy-line{display:block;word-break:keep-all;overflow-wrap:anywhere;text-wrap:balance}
+  .copy-balanced .mobile-copy-line{white-space:normal}
+  .mobile-product-break{display:inline}
+  .brand-products .product-info h3,.catalog-section .product-info h3{min-height:2.8em;line-height:1.4;word-break:keep-all;overflow-wrap:anywhere}
+  .brand-products .product-info .product-desc,.catalog-section .product-info .product-desc{min-height:3.2em;line-height:1.6;word-break:keep-all;text-wrap:balance;overflow-wrap:anywhere}
+  .about-company-body .mobile-copy-line,.brand-hero-description .mobile-copy-line,.directory-description .mobile-copy-line{ text-wrap:balance }
+  .business-overview .intro-copy>br{display:none}
+}
