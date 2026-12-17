@@ -1,0 +1,104 @@
+/* Products catalogue: consistent landscape image tiles and compact typography. */
+.catalog-section #catalog-grid{
+  grid-template-columns:repeat(4,minmax(0,1fr));
+  gap:28px 20px;
+}
+.catalog-section #catalog-grid .product-card{
+  border:0;
+  border-bottom:1px solid var(--line);
+  background:transparent;
+  min-width:0;
+}
+.catalog-section #catalog-grid .product-art{
+  aspect-ratio:4 / 3;
+  width:100%;
+  min-width:0;
+  padding:0;
+  background:#f1f2ec;
+  border:0;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  overflow:hidden;
+}
+.catalog-section #catalog-grid .product-art img{
+  display:block;
+  object-fit:contain;
+  object-position:center;
+  transform:none;
+  filter:none;
+  transition:transform .35s ease;
+}
+.catalog-section #catalog-grid .product-card[data-brand=daily] .product-art img{
+  width:auto;
+  height:77%;
+  max-width:76%;
+  max-height:77%;
+  filter:drop-shadow(0 5px 7px rgba(41,38,32,.12));
+}
+.catalog-section #catalog-grid .product-card[data-brand=odebell] .product-art img{
+  width:100%;
+  height:100%;
+  max-width:100%;
+  max-height:100%;
+  object-fit:contain;
+  background:transparent;
+}
+.catalog-section #catalog-grid .product-info{
+  padding:15px 0 19px;
+  gap:0;
+  min-width:0;
+}
+.catalog-section #catalog-grid .product-meta{
+  font-size:12px;
+  line-height:1.45;
+  color:var(--muted);
+  margin:0 0 7px;
+}
+.catalog-section #catalog-grid .product-info h3{
+  font-size:18px;
+  font-weight:550;
+  line-height:1.4;
+  letter-spacing:-.035em;
+  min-height:2.8em;
+  overflow-wrap:anywhere;
+  margin:0;
+}
+.catalog-section #catalog-grid .product-info h3 a{color:var(--fg)}
+.catalog-section #catalog-grid .product-desc{
+  font-size:13px;
+  line-height:1.55;
+  margin:2px 0 12px;
+  color:var(--muted);
+  min-height:0;
+}
+.catalog-section #catalog-grid .text-link{
+  font-size:12px;
+  font-weight:500;
+  margin-top:auto;
+  align-self:flex-start;
+  padding-bottom:4px;
+}
+.catalog-section #catalog-grid .product-card:hover .product-art img{transform:none}
+@media(hover:hover){
+  .catalog-section #catalog-grid .product-card:hover .product-art img{transform:scale(1.025)}
+}
+@media(max-width:1100px){
+  .catalog-section #catalog-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:24px 16px}
+}
+@media(max-width:800px){
+  .catalog-section #catalog-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 13px}
+  .catalog-section #catalog-grid .product-info h3{font-size:16px}
+  .catalog-section #catalog-grid .product-meta{font-size:11px}
+  .catalog-section #catalog-grid .product-desc{font-size:12px}
+  .catalog-section #catalog-grid .product-info{padding:12px 0 15px}
+}
+@media(max-width:480px){
+  .catalog-section #catalog-grid .product-art{aspect-ratio:1 / 1}
+  .catalog-section #catalog-grid .product-info h3{font-size:15px;min-height:0}
+  .catalog-section #catalog-grid .product-desc{margin-top:7px}
+}
+@media(prefers-reduced-motion:reduce){
+  .catalog-section #catalog-grid .product-art img{transition:none}
+  .catalog-section #catalog-grid .product-card:hover .product-art img{transform:none}
+}
