@@ -1,0 +1,44 @@
+rules_version = '2';
+service cloud.firestore {
+ match /databases/{database}/documents {
+  function admin() {
+   return request.auth != null && exists(/databases/$(database)/documents/admins/$(request.auth.uid));
+  }
+  function stringField(v, max) { return v is string && v.size() <= max; }
+  function validInquiry(d) {
+   return d.keys().hasAll(['type','product','productLabel','company','name','email','phone','message','status','createdAt'])
+     && d.keys().hasOnly(['type','product','productLabel','company','name','email','phone','message','status','createdAt'])
+     && d.type in ['product','distribution','partnership','global','other']
+     && stringField(d.product,50) && stringField(d.productLabel,150) && stringField(d.company,150)
+     && stringField(d.name,100) && d.name.size()>0
+     && stringField(d.email,254) && d.email.size()>2 && d.email.matches('^[^@ ]+@[^@ ]+\\.[^@ ]+$')
+     && stringField(d.phone,50) && stringField(d.message,5000) && d.message.size()>0
+     && d.status == 'new' && d.createdAt == request.time;
+  }
+  match /admins/{uid} {
+   allow get: if request.auth != null && request.auth.uid == uid;
+   allow list, write: if false;
+  }
+  match /inquiries/{id} {
+   allow create: if validInquiry(request.resource.data);
+   allow get, list, delete: if admin();
+   allow update: if admin()
+     && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['status','updatedAt'])
+     && request.resource.data.status in ['new','read','done']
+     && request.resource.data.updatedAt == request.time;
+  }
+  match /visits/{id} {
+   allow create: if request.resource.data.keys().hasAll(['sessionId','path','createdAt'])
+     && request.resource.data.keys().hasOnly(['sessionId','path','createdAt'])
+     && stringField(request.resource.data.sessionId,36)
+     && request.resource.data.sessionId.matches('^[a-f0-9-]{36}$')
+     && stringField(request.resource.data.path,120)
+     && request.resource.data.path.matches('^[a-zA-Z0-9-]+\\.html$')
+     && request.resource.data.path != 'admin.html'
+     && request.resource.data.createdAt == request.time;
+   allow get, list, delete: if admin();
+   allow update: if false;
+  }
+  match /{document=**} { allow read, write: if false; }
+ }
+}

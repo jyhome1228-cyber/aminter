@@ -1,0 +1,39 @@
+import {configured,connect} from './firebase-core.js';
+import {enableVisitTracking} from './firebase-config.js';
+export {configured};
+export async function saveInquiry(form){
+ const {db,fs}=await connect(), f=new FormData(form);
+ const read=(name,max)=>String(f.get(name)||'').trim().slice(0,max);
+ const product=form.querySelector('[name=product]');
+ const data={type:read('type',30),product:read('product',50),productLabel:product?.value?product.selectedOptions[0].textContent.trim().slice(0,150):'',company:read('company',150),name:read('name',100),email:read('email',254),phone:read('phone',50),message:read('message',5000),status:'new',createdAt:fs.serverTimestamp()};
+ if(!data.name||!data.email||!data.message||!data.type) throw Error('required-fields');
+ await fs.addDoc(fs.collection(db,'inquiries'),data);
+}
+export function prepareForm(form){
+ if(!configured||!form)return;
+ const note=form.querySelector('.form-note'), button=form.querySelector('[type=submit]');
+ if(note)note.textContent='입력하신 개인정보는 문의 확인 및 회신을 위해 저장됩니다. 동의하시는 경우에만 문의를 접수해 주세요.';
+ if(button)button.textContent='문의 접수하기';
+ if(note&&!form.querySelector('[name=privacyConsent]')){const label=document.createElement('label');label.style.cssText='display:flex;align-items:center;gap:8px;margin:12px 0;font-size:14px';const box=document.createElement('input');box.type='checkbox';box.name='privacyConsent';box.required=true;label.append(box,document.createTextNode('문의 확인·회신을 위한 개인정보 수집 및 이용에 동의합니다.'));note.after(label);}
+ const caption=form.querySelector('.proposal-form-caption');if(caption)caption.textContent='필수 항목을 입력한 뒤 제휴 제안을 접수해 주세요.';
+ const copy=form.querySelector('[data-copy-inquiry]');if(copy)copy.textContent='문의 내용 복사';
+ for(const [name,max] of Object.entries({company:150,name:100,email:254,phone:50,message:5000})){const field=form.elements.namedItem(name);if(field)field.maxLength=max;}
+}
+export async function recordVisit(){
+ if(!configured||!enableVisitTracking||document.visibilityState==='prerender'||navigator.doNotTrack==='1'||navigator.globalPrivacyControl===true)return;
+ try{
+  const path=location.pathname.split('/').pop()||'index.html';
+  if(!/^[a-zA-Z0-9-]+\.html$/.test(path)||path==='admin.html')return;
+  const day=new Intl.DateTimeFormat('en-CA',{timeZone:'Asia/Seoul',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date());
+  let id=sessionStorage.getItem('aminter_stats_sid');
+  if(!id){id=crypto.randomUUID();sessionStorage.setItem('aminter_stats_sid',id);}
+  const key='aminter_stats_'+day+'_'+path;
+  if(sessionStorage.getItem(key))return;
+  sessionStorage.setItem(key,'pending');
+  try{
+   const {db,fs}=await connect();
+   await fs.addDoc(fs.collection(db,'visits'),{sessionId:id,path,createdAt:fs.serverTimestamp()});
+   sessionStorage.setItem(key,'1');
+  }catch(e){sessionStorage.removeItem(key);console.warn('Visit statistics not recorded.');}
+ }catch(e){/* Storage blocked: skip nonessential statistics. */}
+}
