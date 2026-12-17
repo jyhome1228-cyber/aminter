@@ -798,3 +798,8 @@ main .page-heading .intro-copy,main.about-page .about-hero .intro-copy{font-size
     animation:none;transition:none;translate:0 0;transform:none;
   }
 }
+
+/* Editorial copy: semantic desktop line breaks, natural wrapping on compact screens. */
+.copy-balanced{word-break:keep-all;overflow-wrap:anywhere;text-wrap:pretty}
+.copy-balanced .copy-break{display:none}
+@media(min-width:1200px){.copy-balanced .copy-break{display:inline}}
