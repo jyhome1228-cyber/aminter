@@ -7,7 +7,7 @@
     const desktop = window.matchMedia('(min-width: 1001px)');
     const items = [...nav.querySelectorAll('.nav-item')];
     const closeGroups = () => items.forEach(item => {
-      item.classList.remove('is-expanded');
+      item.classList.remove('is-expanded','is-mega-active');
       item.querySelector('.sub-toggle')?.setAttribute('aria-expanded', 'false');
     });
     const close = () => {
@@ -17,7 +17,13 @@
       toggle.setAttribute('aria-label','메뉴 열기');
       closeGroups();
     };
-    const openMega = e => { if (!desktop.matches) return; const item=e.target.closest?.('.nav-item'); if(item && !item.querySelector('.subnav')) header.classList.remove('mega-open'); else header.classList.add('mega-open'); };
+    const openMega = e => {
+      if (!desktop.matches) return;
+      const item = e.target.closest?.('.nav-item');
+      const hasSub = Boolean(item?.querySelector('.subnav'));
+      items.forEach(entry => entry.classList.toggle('is-mega-active', hasSub && entry === item));
+      header.classList.toggle('mega-open', hasSub);
+    };
     toggle.addEventListener('click', () => {
       if (toggle.getAttribute('aria-expanded') === 'true') return close();
       nav.classList.add('is-open');
@@ -185,10 +191,31 @@ document.querySelectorAll('img[src^="https://"]').forEach(img => {
     document.querySelector('meta[name="theme-color"]')?.setAttribute('content',light?'#ffffff':'#0b0b0b');
   };
   setTheme(root.dataset.theme === 'light' ? 'light' : 'dark');
-  button?.addEventListener('click',() => {
+  let transitioning = false;
+  button?.addEventListener('click', event => {
+    if (transitioning) return;
     const value = root.dataset.theme === 'light' ? 'dark' : 'light';
-    setTheme(value);
-    try {localStorage.setItem('aminter-theme',value)} catch(e){}
+    const apply = () => {
+      setTheme(value);
+      try {localStorage.setItem('aminter-theme',value)} catch(e){}
+    };
+    if (!document.startViewTransition || window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      apply(); return;
+    }
+    const rect = button.getBoundingClientRect();
+    const x = event.detail ? event.clientX : rect.left + rect.width / 2;
+    const y = event.detail ? event.clientY : rect.top + rect.height / 2;
+    const radius = Math.ceil(Math.hypot(Math.max(x,innerWidth-x),Math.max(y,innerHeight-y)));
+    root.style.setProperty('--theme-x',x+'px');
+    root.style.setProperty('--theme-y',y+'px');
+    root.style.setProperty('--theme-radius',radius+'px');
+    root.classList.add('theme-reveal');
+    transitioning = true;
+    const finish = () => { root.classList.remove('theme-reveal'); transitioning = false; };
+    try {
+      const transition = document.startViewTransition(apply);
+      transition.finished.catch(() => apply()).finally(finish);
+    } catch(e) { apply(); finish(); }
   });
   window.addEventListener('storage',e=>{if(e.key==='aminter-theme')setTheme(e.newValue==='light'?'light':'dark')});
 })();

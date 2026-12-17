@@ -567,3 +567,33 @@ h3{font-size:19px}
 
 /* Keep headline out of the product pack area on wide screens. */
 @media(min-width:801px){.home-page .home-full-hero .full-hero-content{align-items:flex-start;padding-top:clamp(72px,7.1vw,112px);padding-bottom:0}.home-page .home-full-hero .full-hero-shade{background:linear-gradient(100deg,#0009 0%,#0003 34%,transparent 65%),linear-gradient(0deg,#0008 0%,transparent 40%)}}
+
+/* Refined navigation and theme switch */
+@media(min-width:1001px){
+  .site-header .nav-wrap{gap:24px}
+  .site-header nav{display:flex;flex:0 1 auto;width:auto;gap:clamp(19px,2vw,32px);margin-left:auto;align-items:stretch}
+  .site-header .nav-item{flex:none;padding-inline:0}
+  .site-header .nav-link{font-size:13px;white-space:nowrap;font-weight:550}
+  .site-header.mega-open::after{display:none}
+  .site-header.mega-open .subnav{display:none}
+  .site-header.mega-open .nav-item.is-mega-active .subnav{display:flex;position:absolute;top:100%;left:50%;right:auto;transform:translateX(-50%);width:max-content;min-width:178px;height:auto;padding:11px 18px;background:var(--surface);border:1px solid var(--line);box-shadow:0 12px 24px #0002}
+  .site-header.mega-open .nav-item:last-child .subnav{left:auto;right:0;transform:none}
+  .site-header .sub-link{white-space:nowrap;padding:9px 0}
+}
+@media(min-width:1001px) and (max-width:1180px){.site-header .nav-wrap{gap:16px}.site-header nav{gap:18px}.site-header .nav-link{font-size:12px}}
+.site-header .theme-toggle{width:30px;height:30px;border:0;background:transparent;border-radius:50%;transition:background .2s,color .2s}
+.site-header .theme-toggle:hover{background:var(--panel)}
+.theme-toggle:focus-visible{outline:1px solid var(--fg);outline-offset:3px}
+.theme-toggle .theme-sun,.theme-toggle .theme-moon{width:18px;height:18px;border:0;box-shadow:none;border-radius:0;overflow:visible}
+.theme-toggle .theme-moon::after{content:none}
+html.theme-reveal::view-transition-group(root){animation:none}
+html.theme-reveal::view-transition-old(root),html.theme-reveal::view-transition-new(root){animation:none;mix-blend-mode:normal}
+html.theme-reveal::view-transition-old(root){z-index:1}
+html.theme-reveal::view-transition-new(root){z-index:2;animation:am-theme-reveal 660ms cubic-bezier(.22,.7,.25,1) both}
+@keyframes am-theme-reveal{from{clip-path:circle(0 at var(--theme-x) var(--theme-y))}to{clip-path:circle(var(--theme-radius) at var(--theme-x) var(--theme-y))}}
+.home-page .home-intro{align-items:start;grid-template-columns:minmax(0, .9fr) minmax(0, 1.1fr)}
+.home-page .home-intro>div:last-child{max-width:680px}
+.home-page .home-intro .lead{font-size:16px;line-height:1.7}
+.home-page .home-intro>div:last-child>p:not(.lead){line-height:1.8;margin-top:12px}
+.home-page .home-intro .text-link{margin-top:19px}
+@media(max-width:800px){.home-page .home-intro{grid-template-columns:1fr}.site-header .theme-toggle{width:34px;height:34px}}
