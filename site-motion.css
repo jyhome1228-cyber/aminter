@@ -74,3 +74,15 @@ html[data-theme="light"] main .page-heading .intro-copy{color:#53534f}
  .brand-overview .directory-description,.home-page .brand-tile .brand-tile-description{font-size:13px}
  .brand-overview .directory-label .text-link{align-self:flex-end}
 }
+
+/* Consistent quiet motion across pages, independent of site theme. */
+.am-pointer-accent{position:fixed;left:0;top:0;width:8px;height:8px;border-radius:50%;z-index:9999;pointer-events:none;background:#fff;mix-blend-mode:difference;opacity:0;will-change:transform;transition:opacity .14s ease,width .18s ease,height .18s ease,border-radius .18s ease}
+.am-pointer-accent.is-visible{opacity:.9}
+.am-pointer-accent.is-link{width:12px;height:12px;background:transparent;border:1.5px solid #fff}
+.am-pointer-accent.is-pressed{width:5px;height:5px}
+.am-click-ring{width:24px;height:24px;border:1.5px solid #fff;mix-blend-mode:difference;animation:am-click .52s cubic-bezier(.18,.7,.24,1) both}
+@keyframes am-click{from{transform:translate(-50%,-50%) scale(.4);opacity:.85}to{transform:translate(-50%,-50%) scale(2.6);opacity:0}}
+html:not(.theme-reveal)::view-transition-new(root){animation:am-page-in .42s cubic-bezier(.22,.65,.3,1) both}
+@keyframes am-page-in{from{opacity:0;transform:translateY(4px)}to{opacity:1;transform:translateY(0)}}
+@media(pointer:coarse),(prefers-reduced-motion:reduce){.am-pointer-accent,.am-click-ring{display:none!important}}
+@media(prefers-reduced-motion:reduce){html:not(.theme-reveal)::view-transition-new(root){animation:none!important}}

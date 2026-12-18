@@ -13,7 +13,7 @@
     const children=[...hero.querySelectorAll('h1,.eyebrow,.bd-kicker,.bd-hero-headline,.bd-hero-summary,.intro-copy,.hero-korean,.brand-hero-tagline,.button-row,.brand-hero-description')].filter(el=>!el.parentElement.closest('.button-row,.brand-hero-description'));
     children.forEach((el,i)=>{el.style.setProperty('--am-delay', Math.min(i*80,260)+'ms');el.classList.add('am-hero-enter')});
   }
-  const selector='.section-head,.bd-section-head,.brand-section-head,.business-section-heading,.business-scope-card,.brand-directory-grid>article,.brand-tile,.business-card,.product-card,.bd-area-grid>article,.bd-step,.bd-brand-cases>a,.bd-dist-feature,.bd-global-feature,.bd-gallery-head,.bd-gallery figure,.odebell-feature-grid>article,.about-company-copy,.about-company-visual,.company-table,.intro-grid>div,.brand-story>div,.partnership-grid>article,.cta-layout,.bd-contact>.shell,.bd-related>div:nth-child(2)>a';
+  const selector='.section-head,.bd-section-head,.brand-section-head,.business-section-heading,.business-scope-card,.brand-directory-grid>article,.brand-tile,.business-card,.product-card,.bd-area-grid>article,.bd-step,.bd-brand-cases>a,.bd-dist-feature,.bd-global-feature,.bd-gallery-head,.bd-gallery figure,.odebell-feature-grid>article,.about-company-copy,.about-company-visual,.company-table,.intro-grid>div,.brand-story>div,.partnership-grid>article,.cta-layout,.bd-contact>.shell,.bd-related>div:nth-child(2)>a,.contact-side,.inquiry-form,.product-detail-gallery,.service-details-grid>article,.process-grid>div';
   const candidates=[...main.querySelectorAll(selector)].filter(el=>!el.closest('.approach-step')&&!el.closest(heroSelector)&&!el.closest('[hidden]'));
   const set=new Set(candidates);
   const items=candidates.filter(el=>{let p=el.parentElement;while(p&&p!==main){if(set.has(p))return false;p=p.parentElement}return true});
@@ -77,4 +77,24 @@
     heading.addEventListener('pointerleave', reset, {passive:true});
     reduced.addEventListener?.('change', reset);
   });
+})();
+
+/* Fine-pointer feedback: preserve the system cursor, add a small contrasting accent. */
+(() => {
+  const fine=matchMedia('(hover: hover) and (pointer: fine)'),reduced=matchMedia('(prefers-reduced-motion: reduce)');
+  const root=document.documentElement;
+  if(!fine.matches||reduced.matches)return;
+  const point=document.createElement('span');point.className='am-pointer-accent';point.setAttribute('aria-hidden','true');document.body.append(point);
+  let frame=0,x=0,y=0,active=false;
+  const hide=()=>{point.classList.remove('is-visible','is-link');if(frame)cancelAnimationFrame(frame);frame=0;active=false;};
+  document.addEventListener('pointermove',e=>{
+    if(reduced.matches||!fine.matches||e.pointerType!=='mouse'||root.classList.contains('am-opening')){hide();return;}
+    x=e.clientX+12;y=e.clientY+12;active=true;
+    point.classList.toggle('is-link',Boolean(e.target.closest?.('a,button,[role="button"]')));
+    if(frame)return;
+    frame=requestAnimationFrame(()=>{frame=0;if(!active)return;point.style.transform='translate3d('+x+'px,'+y+'px,0)';point.classList.add('is-visible');});
+  },{passive:true});
+  document.addEventListener('pointerout',e=>{if(!e.relatedTarget)hide();},{passive:true});
+  document.addEventListener('pointerdown',e=>{if(e.pointerType==='mouse'&&!reduced.matches){point.classList.add('is-pressed');setTimeout(()=>point.classList.remove('is-pressed'),180);}}, {passive:true});
+  addEventListener('blur',hide);document.addEventListener('visibilitychange',()=>{if(document.hidden)hide()});reduced.addEventListener?.('change',hide);fine.addEventListener?.('change',hide);
 })();

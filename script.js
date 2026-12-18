@@ -104,7 +104,7 @@
       thumbs.forEach(b => b.setAttribute('aria-pressed', String(b === button)));
     }));
   }
-  const firebasePublic = import('./firebase-public.js?v=20261218-live').catch(error=>{console.warn('Inquiry service unavailable.');return null;});
+  const firebasePublic = import('./firebase-public.js?v=20261218-motion2').catch(error=>{console.warn('Inquiry service unavailable.');return null;});
   firebasePublic.then(module=>module?.recordVisit());
   const contact = document.querySelector('#contact-form');
   const emailAddress = 'aminter0215@naver.com';
@@ -130,6 +130,10 @@
     const selectIfValid = (element, value) => { if ([...element.options].some(o => o.value === value)) element.value = value; };
     selectIfValid(type, params.get('type') || type.value);
     selectIfValid(product, params.get('product') || (params.get('brand') === "O'DEBELL" ? 'odebell' : ''));
+    const productField=product.closest('.product-select-field');
+    let lastProduct=product.value;
+    function syncProductField(){const allow=type.value==='product';if(productField)productField.hidden=!allow;const consentProduct=contact.querySelector('[data-product-consent]');if(consentProduct)consentProduct.hidden=!allow;product.disabled=!allow;if(allow)product.value=lastProduct;else product.value='';product.dispatchEvent(new Event('change',{bubbles:true}));}
+    product.addEventListener('change',()=>{if(!product.disabled)lastProduct=product.value;});
     // Keep both inquiry modes in one form, preserving the typed contact details.
     if(contact.classList.contains('tabbed-inquiry')){
       const tabs=[...contact.querySelectorAll('[data-inquiry-tab]')];
@@ -145,6 +149,7 @@
         typeField.hidden=!collaboration;
         type.value=collaboration?lastPartnership:'product';
         type.dispatchEvent(new Event('change',{bubbles:true}));
+        syncProductField();
         heading.textContent=collaboration?'협업 문의 작성':'제품 문의 작성';
         message.placeholder=collaboration?'희망 협업 분야, 판매 채널, 대상 시장 등 제안 내용을 작성해주세요.':'문의 목적과 내용을 작성해주세요.';
         if(replaceUrl){const url=new URL(location.href);url.searchParams.set('type',type.value);history.replaceState(null,'',url);}
@@ -153,14 +158,15 @@
       type.addEventListener('change',()=>{if(type.value!=='product'){lastPartnership=type.value;const url=new URL(location.href);url.searchParams.set('type',type.value);history.replaceState(null,'',url);}});
       contact.addEventListener('reset',()=>{const mode=contact.dataset.inquiryMode;setTimeout(()=>setMode(mode,false),0);});
       setMode(type.value==='product'?'product':'partnership');
-    }
+    }else{type.addEventListener('change',syncProductField);syncProductField();}
+    contact.addEventListener('reset',()=>{lastProduct='';setTimeout(syncProductField,0);});
     const createDraft = () => {
       const f = new FormData(contact);
       const l = (select) => select.value ? select.options[select.selectedIndex].text : '';
       const subject = '[AM INTERNATIONAL] ' + l(type);
       const rows = [
         '문의 유형: ' + l(type),
-        '문의 제품: ' + (l(product) || '선택 안 함'),
+        ...(type.value==='product'?['문의 제품: ' + (l(product) || '선택 안 함')]:[]),
         '회사명 / 브랜드: ' + (f.get('company') || '-'),
         '담당자명: ' + f.get('name'),
         '이메일: ' + f.get('email'),

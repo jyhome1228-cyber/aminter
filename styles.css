@@ -913,3 +913,7 @@ main .gallery-thumbs button[data-gallery*="catalog-"]{background:#fff}
 .tabbed-inquiry[data-inquiry-mode=product] .product-select-field{grid-column:1/-1}
 @media(max-width:700px){.tabbed-inquiry .inquiry-tabs{margin-bottom:22px}.tabbed-inquiry .inquiry-tabs button{min-height:46px;font-size:14px}}
 
+
+/* Only product inquiries need a product selection. */
+.tabbed-inquiry[data-inquiry-mode=partnership] [data-inquiry-type-field],.proposal-page .inquiry-form .select-field{grid-column:1/-1}
+.inquiry-form .product-select-field[hidden],.inquiry-form select[hidden]{display:none!important}

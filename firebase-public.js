@@ -6,7 +6,7 @@ export async function saveInquiry(form){
  const {db,fs}=await connect(), f=new FormData(form);
  const read=(name,max)=>String(f.get(name)||'').trim().slice(0,max);
  const product=form.querySelector('[name=product]');
- const data={type:read('type',30),product:read('product',50),productLabel:product?.value?product.selectedOptions[0].textContent.trim().slice(0,150):'',company:read('company',150),name:read('name',100),email:read('email',254),phone:read('phone',50),message:read('message',5000),status:'new',createdAt:fs.serverTimestamp()};
+ const data={type:read('type',30),product:read('type',30)==='product'?read('product',50):'',productLabel:read('type',30)==='product'&&product?.value?product.selectedOptions[0].textContent.trim().slice(0,150):'',company:read('company',150),name:read('name',100),email:read('email',254),phone:read('phone',50),message:read('message',5000),status:'new',createdAt:fs.serverTimestamp()};
  if(!data.name||!data.email||!data.message||!data.type) throw Error('required-fields');
  await fs.addDoc(fs.collection(db,'inquiries'),data);
 }
