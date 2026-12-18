@@ -917,3 +917,32 @@ main .gallery-thumbs button[data-gallery*="catalog-"]{background:#fff}
 /* Only product inquiries need a product selection. */
 .tabbed-inquiry[data-inquiry-mode=partnership] [data-inquiry-type-field],.proposal-page .inquiry-form .select-field{grid-column:1/-1}
 .inquiry-form .product-select-field[hidden],.inquiry-form select[hidden]{display:none!important}
+
+
+/* Mobile editorial typography: natural Korean wrapping without desktop changes. */
+.mobile-phrase{display:inline}
+@media(max-width:800px){
+  main .page-heading .intro-copy,main .about-company-body p,main .home-intro p,
+  main .feature-split p,main .brand-hero-description p,main .directory-description,
+  main .proposal-form-intro p,main .partnership-grid p,main .detail-copy p{
+    word-break:keep-all;overflow-wrap:break-word;text-wrap:pretty;
+  }
+  main .mobile-phrase{display:block;word-break:keep-all;overflow-wrap:break-word;text-wrap:balance}
+  main .mobile-phrase+.mobile-phrase{margin-top:4px}
+  main .mobile-copy-line{word-break:keep-all;overflow-wrap:break-word;text-wrap:pretty}
+  main .brand-hero-description .mobile-copy-line,
+  main .about-company-body .mobile-copy-line,main .directory-description .mobile-copy-line{text-wrap:pretty}
+  main .brand-hero-description .mobile-copy-line+.mobile-copy-line{margin-top:2px}
+  main .feature-split .lead{word-break:keep-all;overflow-wrap:break-word;text-wrap:balance}
+  main .product-card .product-info h3,main .product-card .product-info h3>a{
+    word-break:keep-all;overflow-wrap:break-word;text-wrap:balance;
+  }
+  main .product-card .product-info .product-desc{word-break:keep-all;overflow-wrap:break-word;text-wrap:pretty}
+  main .company-table dd{min-width:0;word-break:keep-all;overflow-wrap:break-word}
+  main .company-table dd .mobile-address-line{display:block;word-break:keep-all;overflow-wrap:break-word;line-height:1.65}
+  main .company-table dd .mobile-address-line:nth-child(2){white-space:nowrap}
+}
+@media(max-width:480px){
+  main .company-table>div{grid-template-columns:minmax(70px,25%) minmax(0,1fr);gap:12px}
+  main .page-heading .intro-copy{max-width:100%}
+}

@@ -104,3 +104,11 @@
   .catalog-section #catalog-grid .product-art img{transition:none}
   .catalog-section #catalog-grid .product-card:hover .product-art img{transform:none}
 }
+
+@media(max-width:800px){
+  .catalog-section #catalog-grid .product-info h3{word-break:keep-all;overflow-wrap:break-word;text-wrap:balance;min-height:2.8em}
+  .catalog-section #catalog-grid .product-desc{word-break:keep-all;overflow-wrap:break-word;text-wrap:pretty}
+}
+@media(max-width:480px){
+  .catalog-section #catalog-grid .product-info h3{font-size:14px;line-height:1.4;min-height:2.8em}
+}
