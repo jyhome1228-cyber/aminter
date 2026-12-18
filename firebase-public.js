@@ -1,6 +1,6 @@
-import {configured,connect} from './firebase-core.js';
-import {enableVisitTracking} from './firebase-config.js';
-export {configured};
+import {configured as sdkConfigured,connect} from './firebase-core.js?v=20261218';
+import {enableVisitTracking,enablePublicWrites} from './firebase-config.js?v=20261218';
+export const configured = sdkConfigured && enablePublicWrites;
 export async function saveInquiry(form){
  const {db,fs}=await connect(), f=new FormData(form);
  const read=(name,max)=>String(f.get(name)||'').trim().slice(0,max);

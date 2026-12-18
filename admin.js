@@ -1,4 +1,4 @@
-import {configured,connectAdmin} from './firebase-core.js';
+import {configured,connectAdmin} from './firebase-core.js?v=20261218';
 const $=id=>document.getElementById(id);
 const labels={product:'제품 문의',distribution:'입점·유통 문의',partnership:'브랜드·사업 제휴',global:'해외 유통 문의',other:'기타 제휴 문의'};
 const statusLabels={new:'미확인',read:'확인',done:'처리 완료'};
