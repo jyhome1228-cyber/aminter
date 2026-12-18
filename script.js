@@ -130,6 +130,30 @@
     const selectIfValid = (element, value) => { if ([...element.options].some(o => o.value === value)) element.value = value; };
     selectIfValid(type, params.get('type') || type.value);
     selectIfValid(product, params.get('product') || (params.get('brand') === "O'DEBELL" ? 'odebell' : ''));
+    // Keep both inquiry modes in one form, preserving the typed contact details.
+    if(contact.classList.contains('tabbed-inquiry')){
+      const tabs=[...contact.querySelectorAll('[data-inquiry-tab]')];
+      const typeField=contact.querySelector('[data-inquiry-type-field]');
+      const heading=contact.querySelector('#inquiry-heading');
+      const message=contact.elements.namedItem('message');
+      let lastPartnership=type.value==='product'?'partnership':type.value;
+      function setMode(mode,replaceUrl=false){
+        const collaboration=mode==='partnership';
+        if(type.value!=='product')lastPartnership=type.value;
+        contact.dataset.inquiryMode=mode;
+        tabs.forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.inquiryTab===mode)));
+        typeField.hidden=!collaboration;
+        type.value=collaboration?lastPartnership:'product';
+        type.dispatchEvent(new Event('change',{bubbles:true}));
+        heading.textContent=collaboration?'협업 문의 작성':'제품 문의 작성';
+        message.placeholder=collaboration?'희망 협업 분야, 판매 채널, 대상 시장 등 제안 내용을 작성해주세요.':'문의 목적과 내용을 작성해주세요.';
+        if(replaceUrl){const url=new URL(location.href);url.searchParams.set('type',type.value);history.replaceState(null,'',url);}
+      }
+      tabs.forEach(b=>b.addEventListener('click',()=>setMode(b.dataset.inquiryTab,true)));
+      type.addEventListener('change',()=>{if(type.value!=='product'){lastPartnership=type.value;const url=new URL(location.href);url.searchParams.set('type',type.value);history.replaceState(null,'',url);}});
+      contact.addEventListener('reset',()=>{const mode=contact.dataset.inquiryMode;setTimeout(()=>setMode(mode,false),0);});
+      setMode(type.value==='product'?'product':'partnership');
+    }
     const createDraft = () => {
       const f = new FormData(contact);
       const l = (select) => select.value ? select.options[select.selectedIndex].text : '';
@@ -299,6 +323,7 @@ document.querySelectorAll('img[src^="https://"]').forEach(img => {
   const chevron=document.createElement('span');chevron.className='picker-chevron';chevron.setAttribute('aria-hidden','true');trigger.append(chevron);
   const choices=[];
   const add=(opt,parent)=>{
+   if(opt.hidden)return;
    const b=document.createElement('button');b.type='button';b.className='picker-option';b.setAttribute('role','option');b.tabIndex=-1;b.dataset.value=opt.value;b.textContent=opt.text;
    b.disabled=opt.disabled||opt.parentElement?.disabled===true;
    b.addEventListener('click',()=>{native.value=opt.value;native.dispatchEvent(new Event('input',{bubbles:true}));native.dispatchEvent(new Event('change',{bubbles:true}));close(true);});
