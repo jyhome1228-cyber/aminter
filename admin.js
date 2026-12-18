@@ -3,7 +3,7 @@ const $=id=>document.getElementById(id);
 const labels={product:'제품 문의',distribution:'입점 · 제품 유통',partnership:'브랜드 협업 · 공동구매',global:'해외 유통 · 글로벌 사업',other:'기타 협업 문의'};
 const statusLabels={new:'미확인',read:'확인',done:'처리 완료'};
 const pageLabels={'index.html':'홈','about.html':'회사 소개','business.html':'사업 영역','brands.html':'브랜드','products.html':'제품','contact.html':'문의하기','proposal.html':'사업 제휴','location.html':'오시는 길'};
-const heading={dashboard:['대시보드','사이트 방문 및 문의 접수 현황을 확인합니다.'],visits:['방문자 통계','방문 세션 및 페이지별 방문 현황을 확인합니다.'],inquiries:['전체 문의','접수된 문의를 확인하고 처리 상태를 관리합니다.'],product:['제품 문의','제품 및 브랜드 문의를 관리합니다.'],partnership:['협업 문의','입점·유통, 브랜드 협업 및 해외 사업 제안을 관리합니다.']};
+const heading={dashboard:['대시보드','사이트 방문 및 문의 접수 현황을 확인합니다.'],visits:['방문자 통계','방문 세션 및 페이지별 방문 현황을 확인합니다.'],inquiries:['전체 문의','접수된 문의를 확인하고 처리 상태를 관리합니다.'],product:['제품 문의','제품 및 브랜드 문의를 관리합니다.'],partnership:['협업 문의','입점·유통, 브랜드 협업 및 해외 사업 제안을 관리합니다.'],changelog:['개발 로그','사이트 개선 및 운영 변경 이력을 확인합니다.']};
 const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c]);
 const num=n=>n.toLocaleString('ko-KR'), dayKey=(d=new Date())=>new Date(+d+9*3600000).toISOString().slice(0,10), daysBefore=n=>dayKey(new Date(Date.now()-n*86400000));
 const fmtDate=v=>v?.toDate?new Intl.DateTimeFormat('ko-KR',{timeZone:'Asia/Seoul',year:'numeric',month:'2-digit',day:'2-digit',hour:'2-digit',minute:'2-digit',hour12:false}).format(v.toDate()):'—';
