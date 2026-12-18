@@ -104,7 +104,7 @@
       thumbs.forEach(b => b.setAttribute('aria-pressed', String(b === button)));
     }));
   }
-  const firebasePublic = import('./firebase-public.js').catch(error=>{console.warn('Firebase module unavailable.');return null;});
+  const firebasePublic = import('./firebase-public.js?v=20261218-live').catch(error=>{console.warn('Inquiry service unavailable.');return null;});
   firebasePublic.then(module=>module?.recordVisit());
   const contact = document.querySelector('#contact-form');
   const emailAddress = 'aminter0215@naver.com';
@@ -184,9 +184,7 @@
           status.textContent = '문의가 접수되었습니다. 확인 후 연락드리겠습니다.';
           contact.reset();product.dispatchEvent(new Event('change',{bubbles:true}));
         }else{
-          const d = createDraft();
-          status.textContent = '이메일 앱이 열리면 내용을 확인하고 직접 전송해주세요. 전송 여부는 이 사이트에서 확인할 수 없습니다.';
-          window.location.href = 'mailto:' + emailAddress + '?subject=' + encodeURIComponent(d.subject) + '&body=' + encodeURIComponent(d.body);
+          status.textContent = '현재 온라인 문의를 접수할 수 없습니다. 입력 내용은 유지됩니다. 잠시 후 다시 시도하거나 이메일로 문의해주세요.';
         }
       }catch(error){
         status.textContent = '문의를 접수하지 못했습니다. 입력 내용은 유지됩니다. 다시 시도하거나 문의 내용 복사 기능을 이용해주세요.';

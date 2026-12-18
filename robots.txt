@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+Disallow: /FIREBASE-SETUP.md
+Disallow: /README.md
+Disallow: /firebase.json
+Disallow: /firestore.rules
+Sitemap: https://aminternational.co.kr/sitemap.xml

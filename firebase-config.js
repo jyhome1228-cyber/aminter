@@ -8,5 +8,5 @@ export const firebaseConfig = {
   appId: "1:516389737944:web:52f3bbe7f5a7fc4ca38ead"
 };
 export const appCheckSiteKey = ''; // Optional reCAPTCHA Enterprise public site key
-export const enablePublicWrites = false; // Enable only after production Firestore rules and administrator access are verified.
+export const enablePublicWrites = true; // Administrator connection confirmed by site operator.
 export const enableVisitTracking = true;

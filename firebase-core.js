@@ -1,4 +1,4 @@
-import {firebaseConfig,appCheckSiteKey} from './firebase-config.js?v=20261218';
+import {firebaseConfig,appCheckSiteKey} from './firebase-config.js?v=20261218-live';
 export const configured = Boolean(firebaseConfig?.apiKey && firebaseConfig?.projectId && firebaseConfig?.appId);
 const cdn='https://www.gstatic.com/firebasejs/13.5.1/';
 let instance;

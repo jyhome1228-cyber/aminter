@@ -1,7 +1,8 @@
-import {configured as sdkConfigured,connect} from './firebase-core.js?v=20261218';
-import {enableVisitTracking,enablePublicWrites} from './firebase-config.js?v=20261218';
+import {configured as sdkConfigured,connect} from './firebase-core.js?v=20261218-live';
+import {enableVisitTracking,enablePublicWrites} from './firebase-config.js?v=20261218-live';
 export const configured = sdkConfigured && enablePublicWrites;
 export async function saveInquiry(form){
+ if(!form.elements.namedItem('privacyConsent')?.checked) throw Error('consent-required');
  const {db,fs}=await connect(), f=new FormData(form);
  const read=(name,max)=>String(f.get(name)||'').trim().slice(0,max);
  const product=form.querySelector('[name=product]');
@@ -12,7 +13,7 @@ export async function saveInquiry(form){
 export function prepareForm(form){
  if(!configured||!form)return;
  const note=form.querySelector('.form-note'), button=form.querySelector('[type=submit]');
- if(note)note.textContent='입력하신 개인정보는 문의 확인 및 회신을 위해 저장됩니다. 동의하시는 경우에만 문의를 접수해 주세요.';
+ if(note&&!form.querySelector('[name=privacyConsent]'))note.textContent='입력하신 개인정보는 문의 확인 및 회신을 위해 저장됩니다.';
  if(button)button.textContent='문의 접수하기';
  if(note&&!form.querySelector('[name=privacyConsent]')){const label=document.createElement('label');label.style.cssText='display:flex;align-items:center;gap:8px;margin:12px 0;font-size:14px';const box=document.createElement('input');box.type='checkbox';box.name='privacyConsent';box.required=true;label.append(box,document.createTextNode('문의 확인·회신을 위한 개인정보 수집 및 이용에 동의합니다.'));note.after(label);}
  const caption=form.querySelector('.proposal-form-caption');if(caption)caption.textContent='필수 항목을 입력한 뒤 제휴 제안을 접수해 주세요.';
