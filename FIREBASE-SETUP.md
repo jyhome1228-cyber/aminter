@@ -4,7 +4,7 @@
 
 1. Firebase Console 프로젝트 `aminter-d1ef4` 생성 완료.
 2. 웹 SDK 설정은 `firebase-config.js`에 반영 완료. 서비스 계정 비밀키와 관리자 비밀번호는 저장소에 넣지 않습니다.
-3. Authentication → Sign-in method → Email/Password 활성화. Users에서 관리자 계정 생성. Authorized domains에 `jyhome1228-cyber.github.io` 등록.
+3. Authentication → Sign-in method → Email/Password 활성화. Users에서 관리자 계정 생성. Authorized domains에 `jyhome1228-cyber.github.io`, `aminternational.co.kr`, `www.aminternational.co.kr` 등록.
 4. Cloud Firestore → 데이터베이스 생성(프로덕션 모드). Rules 탭에 저장소 `firestore.rules` 내용을 게시. 다른 프로젝트에 덮어쓰지 않도록 확인합니다.
 5. Firestore에서 `admins` 컬렉션 생성. 관리자 Authentication UID를 문서 ID로 입력, `role` 문자열 필드 `admin` 추가. 계정을 제거할 때는 해당 문서도 삭제.
 6. 보안 규칙 및 관리자 로그인 검증 후 `firebase-config.js`의 `enablePublicWrites`를 `true`로 변경하고 실환경 테스트: 비로그인 사용자 조회 거부, 일반 인증 사용자 조회 거부, 관리자 로그인/조회/상태 변경/삭제, 문의 제출, 방문 세션 집계. 요청 실패 시 기존 입력을 유지.

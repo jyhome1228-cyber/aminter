@@ -276,26 +276,72 @@ document.querySelectorAll('img[src^="https://"]').forEach(img => {
   updatePause();
 })();
 
-/* Product picker: native select is retained for form data and progressive enhancement. */
+/* Inquiry dropdowns: native selects remain the submitted source of truth. */
 (() => {
- const native = document.getElementById('inquiry-product');
- if (!native) return;
- const field = native.closest('.product-select-field');
- if (!field) return;
- const ui = document.createElement('div'); ui.className = 'product-picker';
- const trigger = document.createElement('button'); trigger.type = 'button'; trigger.className = 'picker-trigger'; trigger.id='product-picker-trigger';
- trigger.setAttribute('aria-haspopup','listbox'); trigger.setAttribute('aria-expanded','false'); trigger.setAttribute('aria-controls','product-picker-list');
- const text = document.createElement('span'); text.className='picker-value'; trigger.append(text);
- const chevron = document.createElement('span'); chevron.className='picker-chevron'; chevron.setAttribute('aria-hidden','true'); trigger.append(chevron);
- const list = document.createElement('div'); list.id='product-picker-list'; list.className='picker-list'; list.hidden=true; list.setAttribute('role','listbox'); list.setAttribute('aria-labelledby','product-select-label');
- const choices=[];
- const add = (opt,container) => { const b=document.createElement('button'); b.type='button'; b.className='picker-option'; b.setAttribute('role','option'); b.tabIndex=-1; b.dataset.value=opt.value; b.textContent=opt.text; b.addEventListener('click',()=>{native.value=opt.value; native.dispatchEvent(new Event('change',{bubbles:true})); close(true)}); container.append(b); choices.push(b); };
- for (const child of native.children) { if (child.tagName==='OPTGROUP'){const group=document.createElement('div');group.className='picker-group';group.setAttribute('role','group');group.setAttribute('aria-label',child.label);const title=document.createElement('div');title.className='picker-group-title';title.textContent=child.label;title.setAttribute('aria-hidden','true');group.append(title);Array.from(child.children).forEach(o=>add(o,group));list.append(group);}else if(child.tagName==='OPTION')add(child,list); }
- function sync(){let label=native.options[native.selectedIndex]?.text||'제품 선택 안 함';text.textContent=label;trigger.setAttribute('aria-label','문의 제품: '+label);choices.forEach(b=>b.setAttribute('aria-selected',String(b.dataset.value===native.value)));}
- function close(focus=false){list.hidden=true;trigger.setAttribute('aria-expanded','false');if(focus)trigger.focus();}
- function open(){list.hidden=false;trigger.setAttribute('aria-expanded','true');const opt=choices.find(b=>b.dataset.value===native.value)||choices[0];opt?.focus();opt?.scrollIntoView({block:'nearest'});}
- trigger.addEventListener('click',()=>list.hidden?open():close(true));trigger.addEventListener('keydown',e=>{if(e.key==='ArrowDown'||e.key==='ArrowUp'){e.preventDefault();open();}});
- list.addEventListener('keydown',e=>{const i=choices.indexOf(document.activeElement);if(e.key==='Escape'){e.preventDefault();close(true)}else if(['ArrowDown','ArrowUp','Home','End'].includes(e.key)){e.preventDefault();const next=e.key==='Home'?0:e.key==='End'?choices.length-1:(i+(e.key==='ArrowDown'?1:-1)+choices.length)%choices.length;choices[next].focus();choices[next].scrollIntoView({block:'nearest'});}});
- document.addEventListener('pointerdown',e=>{if(!ui.contains(e.target))close()});ui.addEventListener('focusout',e=>{if(!ui.contains(e.relatedTarget))close()});native.addEventListener('change',sync);
- ui.append(trigger,list);field.append(ui);native.hidden=true;field.querySelector('label')?.setAttribute('for',trigger.id);sync();
+ const closeOthers = [];
+ for(const native of document.querySelectorAll('#contact-form select')){
+  const field = native.closest('.select-field,.product-select-field');
+  if(!field)continue;
+  const label = field.querySelector('label');
+  const labelText = label?.textContent.trim() || '선택';
+  const ui=document.createElement('div');ui.className='product-picker';
+  if(native.options.length===1){
+   const fixed=document.createElement('div');fixed.className='picker-fixed';fixed.id=native.id+'-fixed';fixed.textContent=native.options[0].text;
+   if(label){fixed.setAttribute('aria-labelledby',label.id);label.removeAttribute('for');}
+   ui.append(fixed);field.append(ui);native.hidden=true;
+   continue;
+  }
+  const trigger=document.createElement('button');trigger.type='button';trigger.className='picker-trigger';trigger.id=native.id+'-trigger';
+  const list=document.createElement('div');list.id=native.id+'-list';list.className='picker-list';list.hidden=true;list.setAttribute('role','listbox');
+  if(label?.id)list.setAttribute('aria-labelledby',label.id);
+  trigger.setAttribute('aria-haspopup','listbox');trigger.setAttribute('aria-expanded','false');trigger.setAttribute('aria-controls',list.id);
+  const text=document.createElement('span');text.className='picker-value';trigger.append(text);
+  const chevron=document.createElement('span');chevron.className='picker-chevron';chevron.setAttribute('aria-hidden','true');trigger.append(chevron);
+  const choices=[];
+  const add=(opt,parent)=>{
+   const b=document.createElement('button');b.type='button';b.className='picker-option';b.setAttribute('role','option');b.tabIndex=-1;b.dataset.value=opt.value;b.textContent=opt.text;
+   b.disabled=opt.disabled||opt.parentElement?.disabled===true;
+   b.addEventListener('click',()=>{native.value=opt.value;native.dispatchEvent(new Event('input',{bubbles:true}));native.dispatchEvent(new Event('change',{bubbles:true}));close(true);});
+   parent.append(b);choices.push(b);
+  };
+  for(const child of native.children){
+   if(child.tagName==='OPTGROUP'){
+    const group=document.createElement('div');group.className='picker-group';group.setAttribute('role','group');group.setAttribute('aria-label',child.label);
+    const title=document.createElement('div');title.className='picker-group-title';title.textContent=child.label;title.setAttribute('aria-hidden','true');group.append(title);
+    [...child.children].forEach(o=>add(o,group));list.append(group);
+   }else if(child.tagName==='OPTION')add(child,list);
+  }
+  const available=()=>choices.filter(b=>!b.disabled);
+  function sync(){
+   const selected=native.options[native.selectedIndex]?.text||'선택해주세요';text.textContent=selected;
+   trigger.setAttribute('aria-label',labelText+': '+selected);
+   trigger.classList.toggle('is-placeholder',native.required&&!native.value);
+   if(native.validity.valid)trigger.removeAttribute('aria-invalid');
+   choices.forEach(b=>b.setAttribute('aria-selected',String(b.dataset.value===native.value)));
+  }
+  function close(focus=false){list.hidden=true;trigger.setAttribute('aria-expanded','false');ui.classList.remove('is-open');if(focus)trigger.focus({preventScroll:true});}
+  function open(){
+   closeOthers.forEach(fn=>{if(fn!==close)fn()});list.hidden=false;ui.classList.add('is-open');trigger.setAttribute('aria-expanded','true');
+   const opt=available().find(b=>b.dataset.value===native.value)||available()[0];
+   opt?.focus({preventScroll:true});if(opt)list.scrollTop=Math.max(0,opt.offsetTop-list.clientHeight/2+opt.offsetHeight/2);
+  }
+  closeOthers.push(close);
+  trigger.addEventListener('click',()=>list.hidden?open():close(true));
+  trigger.addEventListener('keydown',e=>{if(e.key==='ArrowDown'||e.key==='ArrowUp'){e.preventDefault();open();}else if(e.key==='Escape'){close(true);}});
+  list.addEventListener('keydown',e=>{
+   const rows=available();if(!rows.length)return;
+   const i=rows.indexOf(document.activeElement);
+   if(e.key==='Escape'){e.preventDefault();close(true);}
+   else if(['ArrowDown','ArrowUp','Home','End'].includes(e.key)){
+    e.preventDefault();const next=e.key==='Home'?0:e.key==='End'?rows.length-1:(i+(e.key==='ArrowDown'?1:-1)+rows.length)%rows.length;
+    const target=rows[next];target.focus({preventScroll:true});if(target.offsetTop<list.scrollTop||target.offsetTop+target.offsetHeight>list.scrollTop+list.clientHeight)list.scrollTop=Math.max(0,target.offsetTop-list.clientHeight/2+target.offsetHeight/2);
+   }
+  });
+  document.addEventListener('pointerdown',e=>{if(!ui.contains(e.target))close();});
+  ui.addEventListener('focusout',e=>{if(!ui.contains(e.relatedTarget))close();});
+  native.addEventListener('change',sync);
+  native.addEventListener('invalid',e=>{e.preventDefault();trigger.setAttribute('aria-invalid','true');trigger.focus();open();});
+  native.form?.addEventListener('reset',()=>{close();setTimeout(sync,0);});
+  ui.append(trigger,list);field.append(ui);native.hidden=true;if(label)label.setAttribute('for',trigger.id);sync();
+ }
 })();
