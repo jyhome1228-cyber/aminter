@@ -831,3 +831,26 @@ main .page-heading .intro-copy,main.about-page .about-hero .intro-copy{font-size
   }
   .mobile-address-line{display:block;word-break:keep-all;overflow-wrap:anywhere}
 }
+
+/* Shared catalogue packshots: original square images on generous white fields. */
+main .product-card .product-art.packshot-art,
+[data-theme=light] main .product-card .product-art.packshot-art{
+  aspect-ratio:1; padding:0; background:#fff; overflow:hidden;
+  display:flex;align-items:center;justify-content:center;
+}
+main .product-card .product-art.packshot-art img{
+  width:80%;height:80%;max-width:80%;max-height:80%;object-fit:contain;
+  filter:none;transform:none;transition:none;
+}
+main .product-card:hover .product-art.packshot-art img{transform:none}
+main .odebell-detail-image.packshot-detail,
+[data-theme=light] main .odebell-detail-image.packshot-detail,
+main .gallery-main.packshot-gallery:not(.photo-view),
+[data-theme=light] main .gallery-main.packshot-gallery:not(.photo-view){
+  aspect-ratio:1; padding:0; background:#fff; display:flex;align-items:center;justify-content:center;
+}
+main .odebell-detail-image.packshot-detail img,
+main .gallery-main.packshot-gallery:not(.photo-view) .gallery-image{
+  width:80%;height:80%;max-width:80%;max-height:80%;object-fit:contain;filter:none;
+}
+main .gallery-thumbs button[data-gallery*="catalog-"]{background:#fff}
