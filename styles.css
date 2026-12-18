@@ -913,17 +913,3 @@ main .gallery-thumbs button[data-gallery*="catalog-"]{background:#fff}
 .tabbed-inquiry[data-inquiry-mode=product] .product-select-field{grid-column:1/-1}
 @media(max-width:700px){.tabbed-inquiry .inquiry-tabs{margin-bottom:22px}.tabbed-inquiry .inquiry-tabs button{min-height:46px;font-size:14px}}
 
-/* Business dropdown: the same four visual assets as the business pages. */
-.site-header .business-dropdown .sub-link img{display:block;width:100%;height:auto;aspect-ratio:1672/941;object-fit:contain;background:var(--panel);border:1px solid var(--line)}
-.site-header .business-dropdown .sub-link span{display:block}
-@media(min-width:1001px){
-.site-header .nav-wrap{position:relative}
-.site-header .business-nav-item{position:static}
-.site-header.mega-open .business-nav-item.is-mega-active .business-dropdown{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;position:absolute;top:100%;left:auto;right:0;transform:none;width:min(900px,100%);min-width:0;height:auto;padding:22px;background:var(--surface);border:1px solid var(--line);box-shadow:0 14px 28px #0002}
-.site-header .business-dropdown .sub-link{min-width:0;display:grid;gap:10px;padding:0;white-space:normal;font-weight:500;color:var(--fg)}
-.site-header .business-dropdown .sub-link:hover img{border-color:var(--fg)}
-}
-@media(max-width:1000px){
-.site-header .business-nav-item.is-expanded .business-dropdown{display:grid;gap:8px;padding:10px 0 14px}
-.site-header .business-dropdown .sub-link{display:grid;grid-template-columns:96px minmax(0,1fr);align-items:center;gap:13px;padding:5px 0;white-space:normal;color:var(--fg)}
-}

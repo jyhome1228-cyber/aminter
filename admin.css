@@ -17,3 +17,13 @@
 .release-content li+li,.release-check li+li{margin-top:4px}
 .release-check{padding:20px 24px}
 @media(max-width:700px){.release-entry{grid-template-columns:1fr;gap:14px;padding:20px 16px}.release-date{flex-direction:row;align-items:center;flex-wrap:wrap}.release-check{padding:16px}.release-content h3{font-size:16px}}
+
+.log-group{border-top:1px solid #e2e2e2;padding:22px 24px 5px}
+.log-group-title{font-size:13px;font-weight:650;color:#555;margin:0 0 9px;line-height:1.5}
+.log-steps{list-style:none;margin:0;padding:0}
+.log-step{display:grid;grid-template-columns:48px minmax(0,1fr);align-items:start;gap:14px;padding:16px 0;border-top:1px solid #eee}
+.log-step:first-child{border-top:0}
+.log-step-number{font-size:16px;font-weight:650;color:#444;font-variant-numeric:tabular-nums;line-height:1.5}
+.log-step h4{margin:0 0 5px;font-size:15px;font-weight:650;line-height:1.5;color:#171717}
+.log-step p{margin:0;font-size:14px;color:#555;line-height:1.7;word-break:keep-all}
+@media(max-width:700px){.log-group{padding:18px 16px 4px}.log-step{grid-template-columns:30px minmax(0,1fr);gap:10px;padding:13px 0}.log-step p{font-size:13px}}
