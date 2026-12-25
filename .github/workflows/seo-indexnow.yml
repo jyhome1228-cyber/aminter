@@ -1,0 +1,148 @@
+name: SEO verify and IndexNow
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - '**.html'
+      - 'sitemap.xml'
+      - 'robots.txt'
+      - 'llms.txt'
+      - 'e72cf4ae9e999c6a8f4f2ca20bafad7b.txt'
+      - '.github/workflows/seo-indexnow.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: aminter-seo-indexnow
+  cancel-in-progress: true
+
+jobs:
+  verify-and-submit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 16
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Verify public deployment and submit changed URLs
+        env:
+          BEFORE_SHA: ${{ github.event.before }}
+          EVENT_NAME: ${{ github.event_name }}
+        run: |
+          python3 -u - <<'PY'
+          import hashlib
+          import json
+          import os
+          import re
+          import subprocess
+          import time
+          import urllib.error
+          import urllib.request
+          from pathlib import Path
+          from urllib.parse import urlsplit
+          from xml.etree import ElementTree as ET
+          
+          HOST = "aminternational.co.kr"
+          ROOT = "https://" + HOST + "/"
+          KEY = "e72cf4ae9e999c6a8f4f2ca20bafad7b"
+          KEY_FILE = KEY + ".txt"
+          
+          def get(url):
+              req = urllib.request.Request(url, headers={"User-Agent": "AMInternational-SEO-Validation/1.0"})
+              with urllib.request.urlopen(req, timeout=20) as res:
+                  if res.status != 200 or res.geturl() != url:
+                      raise RuntimeError("Unexpected response: " + url + " " + str(res.status) + " " + res.geturl())
+                  return res.read(), res.headers
+          
+          def norm(data):
+              return data.replace(b"\r\n", b"\n").rstrip(b"\n")
+          
+          def check_file(path):
+              remote, headers = get(ROOT + path)
+              if norm(remote) != norm(Path(path).read_bytes()):
+                  raise RuntimeError("Waiting for current deployed file: " + path)
+              return remote
+          
+          def canonical_pages():
+              tree = ET.parse("sitemap.xml")
+              urls = [node.text for node in tree.findall("{*}url/{*}loc")]
+              if not urls or len(set(urls)) != len(urls):
+                  raise RuntimeError("Empty or duplicate sitemap URLs")
+              for url in urls:
+                  parts = urlsplit(url)
+                  if parts.scheme != "https" or parts.netloc != HOST or parts.query or parts.fragment:
+                      raise RuntimeError("Unexpected sitemap URL: " + str(url))
+              return urls
+          
+          def validate(urls):
+              check_file(KEY_FILE)
+              check_file("sitemap.xml")
+              check_file("robots.txt")
+              check_file("llms.txt")
+              for url in urls:
+                  path = urlsplit(url).path.lstrip("/") or "index.html"
+                  data, headers = get(url)
+                  html = data.decode("utf-8")
+                  source = Path(path).read_bytes()
+                  if norm(data) != norm(source):
+                      raise RuntimeError("Waiting for current deployed HTML: " + path)
+                  canonical = re.search(r'<link\s+rel="canonical"\s+href="([^"]+)"', html, re.I)
+                  if not canonical or canonical.group(1) != url:
+                      raise RuntimeError("Canonical mismatch: " + url)
+                  if not re.search(r"<title>[^<]+</title>", html, re.I):
+                      raise RuntimeError("Missing title: " + url)
+                  if "noindex" in headers.get("X-Robots-Tag", "").lower():
+                      raise RuntimeError("Not indexable: " + url)
+                  robots = re.search(r'<meta\s+name="robots"\s+content="([^"]+)"', html, re.I)
+                  if robots and "noindex" in robots.group(1).lower():
+                      raise RuntimeError("Not indexable: " + url)
+                  scripts = re.findall(r'<script[^>]+type="application/ld\+json"[^>]*>(.*?)</script>', html, re.S | re.I)
+                  if not scripts:
+                      raise RuntimeError("Missing JSON-LD: " + url)
+                  for s in scripts:
+                      json.loads(s)
+              print(f"Verified {len(urls)} deployed canonical pages, key, robots, sitemap and llms.txt.")
+          
+          urls = canonical_pages()
+          for attempt in range(24):
+              try:
+                  validate(urls)
+                  break
+              except (OSError, RuntimeError, ValueError) as exc:
+                  print(f"Attempt {attempt+1}/24: {exc}", flush=True)
+                  if attempt == 23:
+                      raise
+                  time.sleep(25)
+          
+          before = os.environ.get("BEFORE_SHA", "")
+          if os.environ.get("EVENT_NAME") != "push" or not before or set(before) == {"0"}:
+              selected = urls
+          else:
+              try:
+                  changed = set(subprocess.check_output(["git", "diff", "--name-only", before, "HEAD"], text=True).splitlines())
+              except subprocess.CalledProcessError:
+                  changed = {"sitemap.xml"}
+              if changed.intersection({"sitemap.xml", "robots.txt", "llms.txt", KEY_FILE, ".github/workflows/seo-indexnow.yml"}):
+                  selected = urls
+              else:
+                  selected = [url for url in urls if (urlsplit(url).path.lstrip("/") or "index.html") in changed]
+          if not selected:
+              print("No changed canonical URLs to submit.")
+              raise SystemExit(0)
+          
+          payload = json.dumps({"host": HOST, "key": KEY, "keyLocation": ROOT + KEY_FILE, "urlList": selected}).encode("utf-8")
+          request = urllib.request.Request("https://api.indexnow.org/indexnow", data=payload, headers={"Content-Type": "application/json; charset=utf-8", "User-Agent": "AMInternational-SEO/1.0"}, method="POST")
+          try:
+              with urllib.request.urlopen(request, timeout=45) as result:
+                  print(f"IndexNow HTTP {result.status}: {len(selected)} submitted URLs.")
+                  if result.status == 202:
+                      print("Accepted; key validation pending. Actual indexing is separate.")
+                  elif result.status != 200:
+                      raise RuntimeError("Unexpected IndexNow response.")
+          except urllib.error.HTTPError as exc:
+              print(f"IndexNow HTTP {exc.code}: {exc.read().decode('utf-8', errors='replace')[:500]}")
+              raise
+          PY

@@ -1,7 +1,11 @@
+# Public pages are available to search crawlers, including OAI-SearchBot, PerplexityBot and other AI search crawlers, under the same wildcard policy.
+# admin.html remains crawlable so its existing noindex directive can be read.
 User-agent: *
 Allow: /
 Disallow: /FIREBASE-SETUP.md
 Disallow: /README.md
 Disallow: /firebase.json
 Disallow: /firestore.rules
+Disallow: /admin.js
+Disallow: /admin.css
 Sitemap: https://aminternational.co.kr/sitemap.xml
