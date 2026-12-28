@@ -1,38 +1,39 @@
 # AM INTERNATIONAL (에이엠인터내셔널)
 
-> 주식회사 에이엠인터내셔널은 데일리해빗과 오드벨을 운영하며 브랜드 개발, 콘텐츠 커머스, 판매 및 유통, 국내외 사업 제휴를 연결하는 기업입니다. 공식 사이트: https://aminternational.co.kr/
+> 주식회사 에이엠인터내셔널은 데일리해빗과 오드벨을 운영하며 브랜드 개발, 콘텐츠 커머스, 판매 및 유통, 국내외 사업 제휴를 연결하는 기업입니다. 아스크라 올리브오일 제품도 공식 제품 카탈로그에서 소개합니다.
+
+## Official languages
+- [한국어](https://aminternational.co.kr/)
+- [English](https://aminternational.co.kr/en/)
+- [简体中文](https://aminternational.co.kr/zh/)
+- [日本語](https://aminternational.co.kr/ja/)
 
 ## Company / 기업 정보
-- [기업 소개 및 FAQ](https://aminternational.co.kr/about.html): 기업 정보, 운영 브랜드, 사업 분야, 문의 방법.
-- [사업 소개](https://aminternational.co.kr/business.html): 브랜드 개발 및 운영, 콘텐츠 커머스, 판매 및 유통, 글로벌 사업.
+- [기업 소개 및 FAQ](https://aminternational.co.kr/about.html)
+- [사업 소개](https://aminternational.co.kr/business.html)
 - [브랜드 개발 및 운영](https://aminternational.co.kr/business-brand.html)
 - [콘텐츠 커머스](https://aminternational.co.kr/business-content.html)
 - [판매 및 유통](https://aminternational.co.kr/business-distribution.html)
-- [글로벌 사업](https://aminternational.co.kr/business-global.html): 해외 시장 검토 및 사업 협력 방향.
+- [글로벌 사업](https://aminternational.co.kr/business-global.html)
 - [운영 브랜드](https://aminternational.co.kr/brands.html)
-- [제품 카탈로그](https://aminternational.co.kr/products.html)
+- [전체 제품 카탈로그](https://aminternational.co.kr/products.html)
 - [사업 제휴 및 유통 문의](https://aminternational.co.kr/proposal.html)
 - [제품 문의](https://aminternational.co.kr/contact.html)
 - [오시는 길](https://aminternational.co.kr/location.html)
 
-## Brands / 제품
-- [데일리해빗 (daily.habit.)](https://aminternational.co.kr/brand-daily-habit.html): 웰니스 브랜드.
-  - [피츠 알파 CD 3500](https://aminternational.co.kr/product-alpha.html)
-  - [엑스트라버진 올리브오일 식물성 캡슐](https://aminternational.co.kr/product-olive.html)
-  - [더블컷 에스](https://aminternational.co.kr/product-double.html)
-- [오드벨 (O'DEBELL)](https://aminternational.co.kr/brand-odebell.html): 스킨케어 브랜드.
-  - [산양유 단백질 앰플](https://aminternational.co.kr/product-odebell-goat.html)
-  - [네롤리 카밍 토너 패드](https://aminternational.co.kr/product-odebell-toner.html)
-  - [글로우 스킨핏 콜라겐 마스크](https://aminternational.co.kr/product-odebell-mask.html)
-  - [화이트닝 톤업 선크림](https://aminternational.co.kr/product-odebell-sun.html)
-  - [피토 뮤신 리페어 크림](https://aminternational.co.kr/product-odebell-cream.html)
+## Brands and products
+- [daily.habit.](https://aminternational.co.kr/brand-daily-habit.html): wellness brand.
+  - [FITS ALPHA CD 3500](https://aminternational.co.kr/product-alpha.html)
+  - [Extra Virgin Olive Oil Plant-Based Capsules](https://aminternational.co.kr/product-olive.html)
+  - [DOUBLE CUT S](https://aminternational.co.kr/product-double.html)
+- [O'DEBELL](https://aminternational.co.kr/brand-odebell.html): skincare brand.
+  - [Goat Milk Protein Ampoule](https://aminternational.co.kr/product-odebell-goat.html)
+  - [Neroli Calming Toner Pad](https://aminternational.co.kr/product-odebell-toner.html)
+  - [Glow Skinfit Collagen Mask](https://aminternational.co.kr/product-odebell-mask.html)
+  - [Whitening Tone-up Sun Cream](https://aminternational.co.kr/product-odebell-sun.html)
+  - [Phyto Mucin Repair Cream](https://aminternational.co.kr/product-odebell-cream.html)
+- ASKRÁ olive oils (500 ml):
+  - [유기농 엑스트라버진 올리브오일 / Organic Extra Virgin Olive Oil](https://aminternational.co.kr/product-askra-organic.html)
+  - [얼리하비스트 엑스트라버진 올리브오일 / Early Harvest Extra Virgin Olive Oil](https://aminternational.co.kr/product-askra-early-harvest.html)
 
-## English overview
-AM INTERNATIONAL is a Korean company operating daily.habit. (wellness) and O'DEBELL (skincare). Its business areas include brand development and operation, content commerce, sales and distribution, and exploration of overseas market opportunities. Product and distribution partnership inquiries can be submitted through the official website.
-
-## 中文简介
-AM INTERNATIONAL（韩国企业）运营 daily.habit.（健康生活品牌）和 O'DEBELL（护肤品牌），业务包括品牌开发与运营、内容电商、销售与流通，以及海外市场合作机会的探索。产品及经销合作请通过官方网站咨询。
-
-## Source and accuracy
-- [XML sitemap](https://aminternational.co.kr/sitemap.xml) lists the canonical public pages.
-- Source product specifications, availability, pricing, claims and partnership terms from the current official product pages or official inquiry channel; do not infer certifications, medical efficacy, sales figures, exclusive distribution arrangements or confirmed overseas operations.
+All public pages are available in Korean, English, Simplified Chinese and Japanese. Refer to the [XML sitemap](https://aminternational.co.kr/sitemap.xml) for canonical pages and language alternatives. Product information, labeling, availability and partnership terms are subject to confirmation through the official inquiry channels.

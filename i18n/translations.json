@@ -1,0 +1,3757 @@
+{
+  "문의하기": {
+    "en": "Contact us",
+    "zh": "联系我们",
+    "ja": "お問い合わせ"
+  },
+  "기업 소개": {
+    "en": "About us",
+    "zh": "公司介绍",
+    "ja": "会社紹介"
+  },
+  "메뉴 열기": {
+    "en": "Open menu",
+    "zh": "打开菜单",
+    "ja": "メニューを開く"
+  },
+  "사업 소개": {
+    "en": "Business overview",
+    "zh": "业务介绍",
+    "ja": "事業紹介"
+  },
+  "사업 제휴": {
+    "en": "Partnership",
+    "zh": "商务合作",
+    "ja": "事業提携"
+  },
+  "오시는 길": {
+    "en": "Directions",
+    "zh": "来访路线",
+    "ja": "アクセス"
+  },
+  "전체 제품": {
+    "en": "All products",
+    "zh": "全部产品",
+    "ja": "全製品"
+  },
+  "제품 문의": {
+    "en": "Product inquiries",
+    "zh": "产品咨询",
+    "ja": "製品に関するお問い合わせ"
+  },
+  "주요 메뉴": {
+    "en": "Main navigation",
+    "zh": "主菜单",
+    "ja": "メインメニュー"
+  },
+  "하단 메뉴": {
+    "en": "Footer navigation",
+    "zh": "页脚导航",
+    "ja": "フッターメニュー"
+  },
+  "협업 문의": {
+    "en": "Partnership inquiries",
+    "zh": "合作咨询",
+    "ja": "提携に関するお問い合わせ"
+  },
+  "회사 정보": {
+    "en": "Company information",
+    "zh": "公司信息",
+    "ja": "会社情報"
+  },
+  "글로벌 사업": {
+    "en": "Global business",
+    "zh": "全球业务",
+    "ja": "グローバル事業"
+  },
+  "브랜드 소개": {
+    "en": "Brands",
+    "zh": "品牌介绍",
+    "ja": "ブランド紹介"
+  },
+  "대표자 류창호": {
+    "en": "CEO: Changho Ryu",
+    "zh": "代表：Ryu Changho",
+    "ja": "代表：Ryu Changho"
+  },
+  "본문 바로가기": {
+    "en": "Skip to content",
+    "zh": "跳转至正文",
+    "ja": "本文へ移動"
+  },
+  "콘텐츠 커머스": {
+    "en": "Content commerce",
+    "zh": "内容电商",
+    "ja": "コンテンツコマース"
+  },
+  "판매 및 유통": {
+    "en": "Sales & distribution",
+    "zh": "销售与流通",
+    "ja": "販売・流通"
+  },
+  "라이트 모드로 변경": {
+    "en": "Switch to light mode",
+    "zh": "切换浅色模式",
+    "ja": "ライトモードに切り替える"
+  },
+  "브랜드 개발 및 운영": {
+    "en": "Brand development & management",
+    "zh": "品牌开发与运营",
+    "ja": "ブランド開発・運営"
+  },
+  "BRANDS 하위 메뉴": {
+    "en": "Brands submenu",
+    "zh": "品牌子菜单",
+    "ja": "ブランドのサブメニュー"
+  },
+  "CONTACT 하위 메뉴": {
+    "en": "Contact submenu",
+    "zh": "联系子菜单",
+    "ja": "お問い合わせのサブメニュー"
+  },
+  "주식회사 에이엠인터내셔널": {
+    "en": "AM International Co., Ltd.",
+    "zh": "AM International 株式会社",
+    "ja": "AM International Co., Ltd."
+  },
+  "BUSINESS 하위 메뉴": {
+    "en": "Business submenu",
+    "zh": "业务子菜单",
+    "ja": "事業のサブメニュー"
+  },
+  "업태 제조업 / 도매 및 소매업": {
+    "en": "Business: manufacturing / wholesale and retail",
+    "zh": "经营类别：制造业／批发及零售",
+    "ja": "業種：製造業／卸売・小売業"
+  },
+  "AM INTERNATIONAL 홈": {
+    "en": "AM INTERNATIONAL home",
+    "zh": "AM INTERNATIONAL 首页",
+    "ja": "AM INTERNATIONAL ホーム"
+  },
+  "브랜드의 시작부터 시장 확장까지.": {
+    "en": "From brand creation to market expansion.",
+    "zh": "从品牌创立到市场拓展。",
+    "ja": "ブランドの立ち上げから市場拡大まで。"
+  },
+  "사업자등록번호 272-88-02993": {
+    "en": "Business registration no. 272-88-02993",
+    "zh": "营业注册号 272-88-02993",
+    "ja": "事業者登録番号 272-88-02993"
+  },
+  "종목 화장품 제조업 / 상품 종합 도매업": {
+    "en": "Activities: cosmetics manufacturing / general merchandise wholesale",
+    "zh": "经营项目：化妆品制造／综合商品批发",
+    "ja": "事業内容：化粧品製造／総合商品卸売"
+  },
+  "서울특별시 강남구 선릉로 704, 10층 640호 (청담동, 청담빌딩)": {
+    "en": "Room 640, 10F, Cheongdam Building, 704 Seolleung-ro, Gangnam-gu, Seoul, Republic of Korea",
+    "zh": "韩国首尔特别市江南区宣陵路704号 清潭大厦10层640室",
+    "ja": "韓国 ソウル特別市江南区宣陵路704 清潭ビル10階640号"
+  },
+  "사업 제휴 문의": {
+    "en": "Business partnership inquiries",
+    "zh": "商务合作咨询",
+    "ja": "事業提携のお問い合わせ"
+  },
+  "함께 성장할 기업을 찾습니다.": {
+    "en": "We are looking for partners to grow with.",
+    "zh": "寻找携手成长的企业。",
+    "ja": "共に成長する企業を求めています。"
+  },
+  "브랜드, 제품, 입점 및 국내외 유통에 관한 제안을 기다립니다.": {
+    "en": "We welcome proposals for brands, products, retail placement and domestic or international distribution.",
+    "zh": "欢迎品牌、产品、入驻及国内外流通合作提案。",
+    "ja": "ブランド、製品、販路および国内外の流通に関するご提案をお待ちしています。"
+  },
+  "제품 상세": {
+    "en": "Product details",
+    "zh": "产品详情",
+    "ja": "製品詳細"
+  },
+  "산양유 단백질 앰플": {
+    "en": "Goat Milk Protein Ampoule",
+    "zh": "山羊乳蛋白精华液",
+    "ja": "ヤギ乳プロテインアンプル"
+  },
+  "화이트닝 톤업 선크림": {
+    "en": "Whitening Tone-up Sun Cream",
+    "zh": "亮肤调色防晒霜",
+    "ja": "ホワイトニングトーンアップサンクリーム"
+  },
+  "네롤리 카밍 토너 패드": {
+    "en": "Neroli Calming Toner Pad",
+    "zh": "橙花舒缓爽肤棉片",
+    "ja": "ネロリカーミングトナーパッド"
+  },
+  "피토 뮤신 리페어 크림": {
+    "en": "Phyto Mucin Repair Cream",
+    "zh": "植物黏蛋白修护面霜",
+    "ja": "フィトムチンリペアクリーム"
+  },
+  "글로우 스킨핏 콜라겐 마스크": {
+    "en": "Glow Skinfit Collagen Mask",
+    "zh": "焕亮贴肤胶原蛋白面膜",
+    "ja": "グロウスキンフィットコラーゲンマスク"
+  },
+  "앰플": {
+    "en": "Ampoule",
+    "zh": "精华液",
+    "ja": "アンプル"
+  },
+  "크림": {
+    "en": "Cream",
+    "zh": "面霜",
+    "ja": "クリーム"
+  },
+  "마스크": {
+    "en": "Mask",
+    "zh": "面膜",
+    "ja": "マスク"
+  },
+  "선케어": {
+    "en": "Sun care",
+    "zh": "防晒护理",
+    "ja": "サンケア"
+  },
+  "토너 패드": {
+    "en": "Toner pad",
+    "zh": "爽肤棉片",
+    "ja": "トナーパッド"
+  },
+  "제품 및 유통 문의": {
+    "en": "Product & distribution inquiries",
+    "zh": "产品与流通咨询",
+    "ja": "製品・流通のお問い合わせ"
+  },
+  "더블컷 에스": {
+    "en": "DOUBLE CUT S",
+    "zh": "DOUBLE CUT S",
+    "ja": "ダブルカット S"
+  },
+  "피츠 알파 CD 3500": {
+    "en": "FITS ALPHA CD 3500",
+    "zh": "FITS ALPHA CD 3500",
+    "ja": "FITS ALPHA CD 3500"
+  },
+  "산양유 단백질 앰플 상세 보기": {
+    "en": "View Goat Milk Protein Ampoule",
+    "zh": "查看山羊乳蛋白精华液详情",
+    "ja": "ヤギ乳プロテインアンプルの詳細"
+  },
+  "화이트닝 톤업 선크림 상세 보기": {
+    "en": "View Whitening Tone-up Sun Cream",
+    "zh": "查看亮肤调色防晒霜详情",
+    "ja": "ホワイトニングトーンアップサンクリームの詳細"
+  },
+  "네롤리 카밍 토너 패드 상세 보기": {
+    "en": "View Neroli Calming Toner Pad",
+    "zh": "查看橙花舒缓爽肤棉片详情",
+    "ja": "ネロリカーミングトナーパッドの詳細"
+  },
+  "마무리 보습을 위한 데일리 크림.": {
+    "en": "Daily cream for the final moisturizing step.",
+    "zh": "用于最后保湿步骤的日常面霜。",
+    "ja": "仕上げの保湿に取り入れるデイリークリーム。"
+  },
+  "피토 뮤신 리페어 크림 상세 보기": {
+    "en": "View Phyto Mucin Repair Cream",
+    "zh": "查看植物黏蛋白修护面霜详情",
+    "ja": "フィトムチンリペアクリームの詳細"
+  },
+  "엑스트라버진 올리브오일 식물성 캡슐": {
+    "en": "Extra Virgin Olive Oil Plant-Based Capsules",
+    "zh": "特级初榨橄榄油植物胶囊",
+    "ja": "エキストラバージンオリーブオイル植物性カプセル"
+  },
+  "일상적인 보습 루틴에 더하는 앰플.": {
+    "en": "An ampoule for everyday moisturizing routines.",
+    "zh": "融入日常保湿护理的精华液。",
+    "ja": "毎日の保湿ケアに加えるアンプル。"
+  },
+  "일상 속 자외선 차단을 위한 선케어.": {
+    "en": "Sun care for everyday UV protection.",
+    "zh": "用于日常紫外线防护的防晒护理。",
+    "ja": "毎日の紫外線対策に取り入れるサンケア。"
+  },
+  "글로우 스킨핏 콜라겐 마스크 상세 보기": {
+    "en": "View Glow Skinfit Collagen Mask",
+    "zh": "查看焕亮贴肤胶原蛋白面膜详情",
+    "ja": "グロウスキンフィットコラーゲンマスクの詳細"
+  },
+  "스킨케어 루틴에 더하는 콜라겐 마스크.": {
+    "en": "A collagen mask for your skincare routine.",
+    "zh": "融入护肤程序的胶原蛋白面膜。",
+    "ja": "スキンケアルーティンに加えるコラーゲンマスク。"
+  },
+  "피부 결을 정돈하는 데일리 토너 패드.": {
+    "en": "Daily toner pads to refine skin texture.",
+    "zh": "帮助整理肌肤纹理的日常爽肤棉片。",
+    "ja": "肌のキメを整えるデイリートナーパッド。"
+  },
+  "산양유 단백질 앰플 Goat Milk Protein Ampoule O'DEBELL": {
+    "en": "Goat Milk Protein Ampoule O'DEBELL",
+    "zh": "山羊乳蛋白精华液 Goat Milk Protein Ampoule O'DEBELL",
+    "ja": "ヤギ乳プロテインアンプル Goat Milk Protein Ampoule O'DEBELL"
+  },
+  "네롤리 카밍 토너 패드 Neroli Calming Toner Pad O'DEBELL": {
+    "en": "Neroli Calming Toner Pad O'DEBELL",
+    "zh": "橙花舒缓爽肤棉片 Neroli Calming Toner Pad O'DEBELL",
+    "ja": "ネロリカーミングトナーパッド Neroli Calming Toner Pad O'DEBELL"
+  },
+  "피토 뮤신 리페어 크림 Phyto Mucin Repair Cream O'DEBELL": {
+    "en": "Phyto Mucin Repair Cream O'DEBELL",
+    "zh": "植物黏蛋白修护面霜 Phyto Mucin Repair Cream O'DEBELL",
+    "ja": "フィトムチンリペアクリーム Phyto Mucin Repair Cream O'DEBELL"
+  },
+  "화이트닝 톤업 선크림 Whitening Tone-up Sun Cream O'DEBELL": {
+    "en": "Whitening Tone-up Sun Cream O'DEBELL",
+    "zh": "亮肤调色防晒霜 Whitening Tone-up Sun Cream O'DEBELL",
+    "ja": "ホワイトニングトーンアップサンクリーム Whitening Tone-up Sun Cream O'DEBELL"
+  },
+  "글로우 스킨핏 콜라겐 마스크 Glow Skinfit Collagen Mask O'DEBELL": {
+    "en": "Glow Skinfit Collagen Mask O'DEBELL",
+    "zh": "焕亮贴肤胶原蛋白面膜 Glow Skinfit Collagen Mask O'DEBELL",
+    "ja": "グロウスキンフィットコラーゲンマスク Glow Skinfit Collagen Mask O'DEBELL"
+  },
+  "제품 유형": {
+    "en": "Product type",
+    "zh": "产品类型",
+    "ja": "製品タイプ"
+  },
+  "식사와 함께 간편하게 챙기는 데일리 스틱.": {
+    "en": "An easy daily stick to take with meals.",
+    "zh": "随餐轻松享用的日常条装产品。",
+    "ja": "食事と一緒に手軽に取り入れるデイリースティック。"
+  },
+  "두 가지 관리 니즈를 하나의 데일리 루틴으로.": {
+    "en": "Two wellness needs in one daily routine.",
+    "zh": "将两种管理需求融入一套日常习惯。",
+    "ja": "2つの管理ニーズを1つのデイリールーティンに。"
+  },
+  "브랜드": {
+    "en": "Brand",
+    "zh": "品牌",
+    "ja": "ブランド"
+  },
+  "더블 관리": {
+    "en": "Dual care",
+    "zh": "双重管理",
+    "ja": "ダブルケア"
+  },
+  "식사 루틴": {
+    "en": "Meal routine",
+    "zh": "饮食习惯",
+    "ja": "食事ルーティン"
+  },
+  "오일 루틴": {
+    "en": "Oil routine",
+    "zh": "每日油品",
+    "ja": "オイルルーティン"
+  },
+  "제품 소개": {
+    "en": "Product overview",
+    "zh": "产品介绍",
+    "ja": "製品紹介"
+  },
+  "제품 형태": {
+    "en": "Product format",
+    "zh": "产品形态",
+    "ja": "製品形状"
+  },
+  "케어 단계": {
+    "en": "Care step",
+    "zh": "护理步骤",
+    "ja": "ケアステップ"
+  },
+  "주요 사업 내용": {
+    "en": "Key business activities",
+    "zh": "主要业务内容",
+    "ja": "主な事業内容"
+  },
+  "공식몰 제품 정보": {
+    "en": "Official store product information",
+    "zh": "官方商城产品信息",
+    "ja": "公式ストアの製品情報"
+  },
+  "O'DEBELL 제품": {
+    "en": "O'DEBELL products",
+    "zh": "O'DEBELL 产品",
+    "ja": "O'DEBELL 製品"
+  },
+  "더블컷 에스 상세 보기": {
+    "en": "View DOUBLE CUT S",
+    "zh": "查看 DOUBLE CUT S 详情",
+    "ja": "ダブルカット S の詳細"
+  },
+  "피츠 알파 CD 3500 상세 보기": {
+    "en": "View FITS ALPHA CD 3500",
+    "zh": "查看 FITS ALPHA CD 3500 详情",
+    "ja": "FITS ALPHA CD 3500 の詳細"
+  },
+  "엑스트라버진 올리브오일 식물성 캡슐 상세 보기": {
+    "en": "View Extra Virgin Olive Oil Plant-Based Capsules",
+    "zh": "查看特级初榨橄榄油植物胶囊详情",
+    "ja": "エキストラバージンオリーブオイル植物性カプセルの詳細"
+  },
+  "다른 사업 영역": {
+    "en": "Other business areas",
+    "zh": "其他业务领域",
+    "ja": "その他の事業領域"
+  },
+  "전체 사업 영역": {
+    "en": "All business areas",
+    "zh": "全部业务领域",
+    "ja": "全事業領域"
+  },
+  "사업 제휴 문의하기": {
+    "en": "Inquire about business partnerships",
+    "zh": "咨询商务合作",
+    "ja": "事業提携について問い合わせる"
+  },
+  "공동구매": {
+    "en": "Group purchasing",
+    "zh": "团购",
+    "ja": "共同購入"
+  },
+  "다음 이미지": {
+    "en": "Next image",
+    "zh": "下一张图片",
+    "ja": "次の画像"
+  },
+  "이전 이미지": {
+    "en": "Previous image",
+    "zh": "上一张图片",
+    "ja": "前の画像"
+  },
+  "전체 제품 보기": {
+    "en": "View all products",
+    "zh": "查看全部产品",
+    "ja": "全製品を見る"
+  },
+  "제품 라인업 보기": {
+    "en": "View product lineup",
+    "zh": "查看产品系列",
+    "ja": "製品ラインアップを見る"
+  },
+  "다른 제품 둘러보기": {
+    "en": "Explore other products",
+    "zh": "浏览其他产品",
+    "ja": "その他の製品を見る"
+  },
+  "콜라겐 마스크 물결 연출": {
+    "en": "Collagen mask with water-inspired styling",
+    "zh": "胶原蛋白面膜水波场景",
+    "ja": "コラーゲンマスクの水面イメージ"
+  },
+  "산양유 단백질 앰플 컬렉션": {
+    "en": "Goat Milk Protein Ampoule collection",
+    "zh": "山羊乳蛋白精华液系列",
+    "ja": "ヤギ乳プロテインアンプル コレクション"
+  },
+  "피토 뮤신 리페어 크림 연출": {
+    "en": "Phyto Mucin Repair Cream styling",
+    "zh": "植物黏蛋白修护面霜场景",
+    "ja": "フィトムチンリペアクリームのイメージ"
+  },
+  "좋은 오일을 일상의 습관으로.": {
+    "en": "Make quality oil an everyday habit.",
+    "zh": "让优质橄榄油融入日常习惯。",
+    "ja": "良質なオイルを毎日の習慣に。"
+  },
+  "컨테이너선을 통한 글로벌 물류": {
+    "en": "Global logistics by container ship",
+    "zh": "集装箱船全球物流",
+    "ja": "コンテナ船によるグローバル物流"
+  },
+  "물류 창고의 제품 분류 및 유통": {
+    "en": "Product sorting and distribution in a warehouse",
+    "zh": "物流仓库产品分拣与配送",
+    "ja": "物流倉庫での製品仕分けと流通"
+  },
+  "제품 패키지 설계와 브랜드 개발": {
+    "en": "Product packaging design and brand development",
+    "zh": "产品包装设计与品牌开发",
+    "ja": "製品パッケージ設計とブランド開発"
+  },
+  "제품 촬영 스튜디오와 콘텐츠 제작": {
+    "en": "Product photography studio and content production",
+    "zh": "产品摄影棚与内容制作",
+    "ja": "製品撮影スタジオとコンテンツ制作"
+  },
+  "좋은 오일을 하루 한 캡슐의 습관으로.": {
+    "en": "Make quality oil a one-capsule-a-day habit.",
+    "zh": "让优质橄榄油成为每日一粒的习惯。",
+    "ja": "良質なオイルを毎日1粒の習慣に。"
+  },
+  "더블컷 에스 DOUBLE CUT S daily.habit.": {
+    "en": "DOUBLE CUT S daily.habit.",
+    "zh": "DOUBLE CUT S daily.habit.",
+    "ja": "ダブルカット S DOUBLE CUT S daily.habit."
+  },
+  "피츠 알파 CD 3500 FITS ALPHA CD 3500 daily.habit.": {
+    "en": "FITS ALPHA CD 3500 daily.habit.",
+    "zh": "FITS ALPHA CD 3500 daily.habit.",
+    "ja": "FITS ALPHA CD 3500 daily.habit."
+  },
+  "엑스트라버진 올리브오일 식물성 캡슐 EXTRA VIRGIN OLIVE OIL daily.habit.": {
+    "en": "Extra Virgin Olive Oil Plant-Based Capsules daily.habit.",
+    "zh": "特级初榨橄榄油植物胶囊 EXTRA VIRGIN OLIVE OIL daily.habit.",
+    "ja": "エキストラバージンオリーブオイル植物性カプセル EXTRA VIRGIN OLIVE OIL daily.habit."
+  },
+  "제품 정보는 제공된 제안서 기준이며, 실제 표시사항·판매 조건은 최종 제품 정보 확인 후 안내드립니다.": {
+    "en": "Product information is based on the supplied proposal. Final labeling and sales terms will be provided after confirmation.",
+    "zh": "产品信息以所提供的提案为依据，实际标签及销售条件以最终确认信息为准。",
+    "ja": "製品情報は提供された提案書に基づきます。実際の表示・販売条件は最終製品情報の確認後にご案内します。"
+  },
+  "구성": {
+    "en": "Contents",
+    "zh": "规格",
+    "ja": "内容"
+  },
+  "주소": {
+    "en": "Address",
+    "zh": "地址",
+    "ja": "住所"
+  },
+  "연락처": {
+    "en": "Contact number",
+    "zh": "联系方式",
+    "ja": "電話番号"
+  },
+  "이메일": {
+    "en": "Email",
+    "zh": "电子邮件",
+    "ja": "メールアドレス"
+  },
+  "시장 확장": {
+    "en": "Market expansion",
+    "zh": "市场拓展",
+    "ja": "市場拡大"
+  },
+  "이메일 *": {
+    "en": "Email *",
+    "zh": "电子邮件 *",
+    "ja": "メールアドレス *"
+  },
+  "제조 정보": {
+    "en": "Manufacturing information",
+    "zh": "制造信息",
+    "ja": "製造情報"
+  },
+  "크림 타입": {
+    "en": "Cream format",
+    "zh": "面霜型",
+    "ja": "クリームタイプ"
+  },
+  "담당자명 *": {
+    "en": "Contact name *",
+    "zh": "联系人姓名 *",
+    "ja": "ご担当者名 *"
+  },
+  "브랜드 운영": {
+    "en": "Brand management",
+    "zh": "品牌运营",
+    "ja": "ブランド運営"
+  },
+  "운영 브랜드": {
+    "en": "Our brands",
+    "zh": "运营品牌",
+    "ja": "運営ブランド"
+  },
+  "자세히 보기": {
+    "en": "Learn more",
+    "zh": "了解详情",
+    "ja": "詳しく見る"
+  },
+  "문의 내용 *": {
+    "en": "Message *",
+    "zh": "咨询内容 *",
+    "ja": "お問い合わせ内容 *"
+  },
+  "문의 유형 *": {
+    "en": "Inquiry type *",
+    "zh": "咨询类型 *",
+    "ja": "お問い合わせ種別 *"
+  },
+  "문의 접수하기": {
+    "en": "Submit inquiry",
+    "zh": "提交咨询",
+    "ja": "お問い合わせを送信"
+  },
+  "브랜드 현지화": {
+    "en": "Brand localization",
+    "zh": "品牌本地化",
+    "ja": "ブランドローカライズ"
+  },
+  "온라인 커머스": {
+    "en": "Online commerce",
+    "zh": "线上电商",
+    "ja": "オンラインコマース"
+  },
+  "운영 프로세스": {
+    "en": "Operating process",
+    "zh": "运营流程",
+    "ja": "運営プロセス"
+  },
+  "제품 큐레이션": {
+    "en": "Product curation",
+    "zh": "产品精选",
+    "ja": "製品キュレーション"
+  },
+  "10층 640호": {
+    "en": "10F, Room 640",
+    "zh": "10层640室",
+    "ja": "10階640号"
+  },
+  "문의 내용 복사": {
+    "en": "Copy inquiry",
+    "zh": "复制咨询内容",
+    "ja": "お問い合わせ内容をコピー"
+  },
+  "전체 브랜드 보기": {
+    "en": "View all brands",
+    "zh": "查看全部品牌",
+    "ja": "全ブランドを見る"
+  },
+  "회사명 / 브랜드": {
+    "en": "Company / brand",
+    "zh": "公司／品牌",
+    "ja": "会社名／ブランド"
+  },
+  "자동 재생 일시정지": {
+    "en": "Pause autoplay",
+    "zh": "暂停自动播放",
+    "ja": "自動再生を一時停止"
+  },
+  "(청담동, 청담빌딩)": {
+    "en": "(Cheongdam-dong, Cheongdam Building)",
+    "zh": "（清潭洞，清潭大厦）",
+    "ja": "（清潭洞、清潭ビル）"
+  },
+  "콜라겐 마스크 패키지": {
+    "en": "Collagen mask packaging",
+    "zh": "胶原蛋白面膜包装",
+    "ja": "コラーゲンマスクのパッケージ"
+  },
+  "데일리해빗 제품 컬렉션": {
+    "en": "daily.habit. product collection",
+    "zh": "daily.habit. 产品系列",
+    "ja": "daily.habit. 製品コレクション"
+  },
+  "오드벨 스킨케어 컬렉션": {
+    "en": "O'DEBELL skincare collection",
+    "zh": "O'DEBELL 护肤系列",
+    "ja": "O'DEBELL スキンケアコレクション"
+  },
+  "브랜드 안내자료 다운로드": {
+    "en": "Download brand guide",
+    "zh": "下载品牌资料",
+    "ja": "ブランド資料をダウンロード"
+  },
+  "브랜드의 가능성을 발견하고,": {
+    "en": "We discover brand potential",
+    "zh": "发掘品牌潜力，",
+    "ja": "ブランドの可能性を見つけ、"
+  },
+  "산양유 단백질 앰플 단독 컷": {
+    "en": "Goat Milk Protein Ampoule packshot",
+    "zh": "山羊乳蛋白精华液单品照",
+    "ja": "ヤギ乳プロテインアンプル単品写真"
+  },
+  "산양유 단백질 앰플 클로즈업": {
+    "en": "Goat Milk Protein Ampoule close-up",
+    "zh": "山羊乳蛋白精华液特写",
+    "ja": "ヤギ乳プロテインアンプルのクローズアップ"
+  },
+  "피토 뮤신 리페어 크림 제형": {
+    "en": "Phyto Mucin Repair Cream texture",
+    "zh": "植物黏蛋白修护面霜质地",
+    "ja": "フィトムチンリペアクリームのテクスチャー"
+  },
+  "피토 뮤신 리페어 크림 컬렉션": {
+    "en": "Phyto Mucin Repair Cream collection",
+    "zh": "植物黏蛋白修护面霜系列",
+    "ja": "フィトムチンリペアクリーム コレクション"
+  },
+  "피토 뮤신 리페어 크림 단독 컷": {
+    "en": "Phyto Mucin Repair Cream packshot",
+    "zh": "植物黏蛋白修护面霜单品照",
+    "ja": "フィトムチンリペアクリーム単品写真"
+  },
+  "서울특별시 강남구 선릉로 704,": {
+    "en": "704 Seolleung-ro, Gangnam-gu, Seoul, Republic of Korea,",
+    "zh": "韩国首尔特别市江南区宣陵路704号，",
+    "ja": "韓国 ソウル特別市江南区宣陵路704、"
+  },
+  "더블컷 에스 DOUBLE CUT S": {
+    "en": "DOUBLE CUT S",
+    "zh": "DOUBLE CUT S",
+    "ja": "ダブルカット S DOUBLE CUT S"
+  },
+  "개인정보 수집 및 이용에 동의합니다. (필수)": {
+    "en": "I agree to the collection and use of personal information. (Required)",
+    "zh": "我同意收集及使用个人信息。（必填）",
+    "ja": "個人情報の収集・利用に同意します。（必須）"
+  },
+  "피츠 알파 CD 3500 FITS ALPHA CD 3500": {
+    "en": "FITS ALPHA CD 3500",
+    "zh": "FITS ALPHA CD 3500",
+    "ja": "FITS ALPHA CD 3500"
+  },
+  "엑스트라버진 올리브오일 식물성 캡슐 EXTRA VIRGIN OLIVE OIL": {
+    "en": "Extra Virgin Olive Oil Plant-Based Capsules",
+    "zh": "特级初榨橄榄油植物胶囊 EXTRA VIRGIN OLIVE OIL",
+    "ja": "エキストラバージンオリーブオイル植物性カプセル EXTRA VIRGIN OLIVE OIL"
+  },
+  "오드벨은 매일 피부에 닿는 제품의 성분과 사용감을 세심하게 고려하는 스킨케어 브랜드입니다.": {
+    "en": "O'DEBELL is a skincare brand that carefully considers the ingredients and feel of products applied to the skin every day.",
+    "zh": "O'DEBELL 是注重每日接触肌肤的产品成分与使用感的护肤品牌。",
+    "ja": "O'DEBELL は毎日肌に触れる製品の成分と使用感を丁寧に考えるスキンケアブランドです。"
+  },
+  "기타": {
+    "en": "Other",
+    "zh": "其他",
+    "ja": "その他"
+  },
+  "상호": {
+    "en": "Company name",
+    "zh": "公司名称",
+    "ja": "商号"
+  },
+  "원료": {
+    "en": "Ingredients",
+    "zh": "原料",
+    "ja": "原料"
+  },
+  "전체": {
+    "en": "All",
+    "zh": "全部",
+    "ja": "すべて"
+  },
+  "캡슐": {
+    "en": "Capsules",
+    "zh": "胶囊",
+    "ja": "カプセル"
+  },
+  "대표자": {
+    "en": "CEO",
+    "zh": "代表",
+    "ja": "代表者"
+  },
+  "류창호": {
+    "en": "Changho Ryu",
+    "zh": "Ryu Changho",
+    "ja": "Ryu Changho"
+  },
+  "부원료": {
+    "en": "Other ingredients",
+    "zh": "辅料",
+    "ja": "副原料"
+  },
+  "오드벨": {
+    "en": "O'DEBELL",
+    "zh": "O'DEBELL",
+    "ja": "O'DEBELL"
+  },
+  "마스크팩": {
+    "en": "Face mask",
+    "zh": "面膜",
+    "ja": "フェイスマスク"
+  },
+  "카카오맵": {
+    "en": "Kakao Map",
+    "zh": "Kakao 地图",
+    "ja": "Kakaoマップ"
+  },
+  "구매 연결": {
+    "en": "Purchase channel",
+    "zh": "购买链接",
+    "ja": "購入へのリンク"
+  },
+  "기업 정보": {
+    "en": "Corporate information",
+    "zh": "企业信息",
+    "ja": "企業情報"
+  },
+  "기타 문의": {
+    "en": "Other inquiries",
+    "zh": "其他咨询",
+    "ja": "その他のお問い合わせ"
+  },
+  "데일리해빗": {
+    "en": "daily.habit.",
+    "zh": "daily.habit.",
+    "ja": "daily.habit."
+  },
+  "문의 분야": {
+    "en": "Inquiry category",
+    "zh": "咨询领域",
+    "ja": "お問い合わせ分野"
+  },
+  "문의 제품": {
+    "en": "Product of interest",
+    "zh": "咨询产品",
+    "ja": "お問い合わせ製品"
+  },
+  "사업 분야": {
+    "en": "Business field",
+    "zh": "业务领域",
+    "ja": "事業分野"
+  },
+  "사업 영역": {
+    "en": "Business areas",
+    "zh": "业务范围",
+    "ja": "事業領域"
+  },
+  "사업 운영": {
+    "en": "Business operations",
+    "zh": "业务运营",
+    "ja": "事業運営"
+  },
+  "수분 케어": {
+    "en": "Moisture care",
+    "zh": "补水保湿护理",
+    "ja": "うるおいケア"
+  },
+  "시장 검토": {
+    "en": "Market review",
+    "zh": "市场评估",
+    "ja": "市場検討"
+  },
+  "앰플 타입": {
+    "en": "Ampoule format",
+    "zh": "精华液型",
+    "ja": "アンプルタイプ"
+  },
+  "유통 채널": {
+    "en": "Distribution channels",
+    "zh": "流通渠道",
+    "ja": "流通チャネル"
+  },
+  "제품 8개": {
+    "en": "10 products",
+    "zh": "10款产品",
+    "ja": "10製品"
+  },
+  "제품 검색": {
+    "en": "Product search",
+    "zh": "产品搜索",
+    "ja": "製品検索"
+  },
+  "제품 구성": {
+    "en": "Product composition",
+    "zh": "产品构成",
+    "ja": "製品構成"
+  },
+  "제품 기획": {
+    "en": "Product planning",
+    "zh": "产品策划",
+    "ja": "製品企画"
+  },
+  "제품 보기": {
+    "en": "View products",
+    "zh": "查看产品",
+    "ja": "製品を見る"
+  },
+  "제품 이해": {
+    "en": "Product understanding",
+    "zh": "产品理解",
+    "ja": "製品理解"
+  },
+  "제품 확장": {
+    "en": "Product expansion",
+    "zh": "产品拓展",
+    "ja": "製品拡充"
+  },
+  "제휴 문의": {
+    "en": "Partnership inquiry",
+    "zh": "合作咨询",
+    "ja": "提携のお問い合わせ"
+  },
+  "제휴 분야": {
+    "en": "Partnership area",
+    "zh": "合作领域",
+    "ja": "提携分野"
+  },
+  "주요 원료": {
+    "en": "Key ingredients",
+    "zh": "主要原料",
+    "ja": "主な原料"
+  },
+  "톤업 제품": {
+    "en": "Tone-up product",
+    "zh": "调色亮肤产品",
+    "ja": "トーンアップ製品"
+  },
+  "판매 운영": {
+    "en": "Sales operations",
+    "zh": "销售运营",
+    "ja": "販売運営"
+  },
+  "해외 유통": {
+    "en": "Overseas distribution",
+    "zh": "海外流通",
+    "ja": "海外流通"
+  },
+  "해외 제휴": {
+    "en": "International partnership",
+    "zh": "海外合作",
+    "ja": "海外提携"
+  },
+  "B2B 협력": {
+    "en": "B2B collaboration",
+    "zh": "B2B 合作",
+    "ja": "B2B協力"
+  },
+  "공식 자사몰": {
+    "en": "Official online store",
+    "zh": "官方自营商城",
+    "ja": "公式オンラインストア"
+  },
+  "네이버 지도": {
+    "en": "Naver Map",
+    "zh": "Naver 地图",
+    "ja": "Naverマップ"
+  },
+  "데일리 루틴": {
+    "en": "Daily routine",
+    "zh": "日常习惯",
+    "ja": "デイリールーティン"
+  },
+  "마무리 보습": {
+    "en": "Final moisturizing step",
+    "zh": "最后保湿",
+    "ja": "仕上げの保湿"
+  },
+  "마스크 케어": {
+    "en": "Mask care",
+    "zh": "面膜护理",
+    "ja": "マスクケア"
+  },
+  "브랜드 전략": {
+    "en": "Brand strategy",
+    "zh": "品牌战略",
+    "ja": "ブランド戦略"
+  },
+  "브랜드 협업": {
+    "en": "Brand collaboration",
+    "zh": "品牌合作",
+    "ja": "ブランドコラボレーション"
+  },
+  "선택해주세요": {
+    "en": "Please select",
+    "zh": "请选择",
+    "ja": "選択してください"
+  },
+  "식물성 캡슐": {
+    "en": "Plant-based capsules",
+    "zh": "植物胶囊",
+    "ja": "植物性カプセル"
+  },
+  "연결합니다.": {
+    "en": "Connect.",
+    "zh": "连接。",
+    "ja": "つなぎます。"
+  },
+  "오드벨 배너": {
+    "en": "O'DEBELL banner",
+    "zh": "O'DEBELL 横幅",
+    "ja": "O'DEBELL バナー"
+  },
+  "온라인 유통": {
+    "en": "Online distribution",
+    "zh": "线上流通",
+    "ja": "オンライン流通"
+  },
+  "이메일 문의": {
+    "en": "Email inquiry",
+    "zh": "邮件咨询",
+    "ja": "メールでお問い合わせ"
+  },
+  "이메일 복사": {
+    "en": "Copy email",
+    "zh": "复制邮箱",
+    "ja": "メールアドレスをコピー"
+  },
+  "제품 콘텐츠": {
+    "en": "Product content",
+    "zh": "产品内容",
+    "ja": "製品コンテンツ"
+  },
+  "제품 현지화": {
+    "en": "Product localization",
+    "zh": "产品本地化",
+    "ja": "製品ローカライズ"
+  },
+  "제품명 검색": {
+    "en": "Search product name",
+    "zh": "搜索产品名称",
+    "ja": "製品名を検索"
+  },
+  "콘텐츠 기획": {
+    "en": "Content planning",
+    "zh": "内容策划",
+    "ja": "コンテンツ企画"
+  },
+  ", 문의 제품": {
+    "en": ", product of interest",
+    "zh": "、咨询产品",
+    "ja": "、お問い合わせ製品"
+  },
+  "D2C 커머스": {
+    "en": "D2C commerce",
+    "zh": "D2C 电商",
+    "ja": "D2Cコマース"
+  },
+  "SNS 콘텐츠": {
+    "en": "Social media content",
+    "zh": "社交媒体内容",
+    "ja": "SNSコンテンツ"
+  },
+  "공동구매 유통": {
+    "en": "Group-purchase distribution",
+    "zh": "团购流通",
+    "ja": "共同購入・流通"
+  },
+  "글로벌 커머스": {
+    "en": "Global commerce",
+    "zh": "全球电商",
+    "ja": "グローバルコマース"
+  },
+  "기업 및 유통": {
+    "en": "Corporate & distribution",
+    "zh": "企业与流通",
+    "ja": "企業・流通"
+  },
+  "데일리 선케어": {
+    "en": "Daily sun care",
+    "zh": "日常防晒护理",
+    "ja": "デイリーサンケア"
+  },
+  "브랜드 고도화": {
+    "en": "Brand advancement",
+    "zh": "品牌升级",
+    "ja": "ブランド高度化"
+  },
+  "브랜드 공식몰": {
+    "en": "Official brand store",
+    "zh": "品牌官方商城",
+    "ja": "ブランド公式ストア"
+  },
+  "브랜드별 제품": {
+    "en": "Products by brand",
+    "zh": "按品牌浏览产品",
+    "ja": "ブランド別製品"
+  },
+  "비주얼 콘텐츠": {
+    "en": "Visual content",
+    "zh": "视觉内容",
+    "ja": "ビジュアルコンテンツ"
+  },
+  "사업자등록번호": {
+    "en": "Business registration number",
+    "zh": "营业注册号",
+    "ja": "事業者登録番号"
+  },
+  "스킨케어 연계": {
+    "en": "Skincare integration",
+    "zh": "护肤组合",
+    "ja": "スキンケア連携"
+  },
+  "슬라이드 조작": {
+    "en": "Carousel controls",
+    "zh": "轮播控制",
+    "ja": "スライド操作"
+  },
+  "이메일 보내기": {
+    "en": "Send email",
+    "zh": "发送邮件",
+    "ja": "メールを送る"
+  },
+  "입점 및 유통": {
+    "en": "Retail placement & distribution",
+    "zh": "入驻与流通",
+    "ja": "出店・流通"
+  },
+  "제안 포지셔닝": {
+    "en": "Proposed positioning",
+    "zh": "提案定位",
+    "ja": "提案ポジショニング"
+  },
+  "제안해주세요.": {
+    "en": "Share your proposal.",
+    "zh": "欢迎提出合作建议。",
+    "ja": "ご提案ください。"
+  },
+  "제품 및 유통": {
+    "en": "Products & distribution",
+    "zh": "产品与流通",
+    "ja": "製品・流通"
+  },
+  "제품 카탈로그": {
+    "en": "Product catalog",
+    "zh": "产品目录",
+    "ja": "製品カタログ"
+  },
+  "피부 결 정돈": {
+    "en": "Skin texture care",
+    "zh": "肌肤纹理护理",
+    "ja": "肌のキメを整える"
+  },
+  "B2B 파트너십": {
+    "en": "B2B partnership",
+    "zh": "B2B 合作伙伴关系",
+    "ja": "B2Bパートナーシップ"
+  },
+  "고객 경험 개선": {
+    "en": "Customer experience improvement",
+    "zh": "客户体验优化",
+    "ja": "顧客体験の改善"
+  },
+  "기초 보습 단계": {
+    "en": "Basic moisturizing step",
+    "zh": "基础保湿步骤",
+    "ja": "基本の保湿ステップ"
+  },
+  "기초 정돈 단계": {
+    "en": "Basic skin-prep step",
+    "zh": "基础调理步骤",
+    "ja": "基本の肌を整えるステップ"
+  },
+  "기타 협업 문의": {
+    "en": "Other collaboration inquiries",
+    "zh": "其他合作咨询",
+    "ja": "その他の協業のお問い合わせ"
+  },
+  "낮 시간 선케어": {
+    "en": "Daytime sun care",
+    "zh": "日间防晒护理",
+    "ja": "日中のサンケア"
+  },
+  "데일리 스킨케어": {
+    "en": "Daily skincare",
+    "zh": "日常护肤",
+    "ja": "デイリースキンケア"
+  },
+  "데일리해빗 배너": {
+    "en": "daily.habit. banner",
+    "zh": "daily.habit. 横幅",
+    "ja": "daily.habit. バナー"
+  },
+  "메인 배너 선택": {
+    "en": "Select main banner",
+    "zh": "选择主横幅",
+    "ja": "メインバナーを選択"
+  },
+  "브랜드 바로가기": {
+    "en": "Visit brand",
+    "zh": "前往品牌",
+    "ja": "ブランドへ移動"
+  },
+  "브랜드 살펴보기": {
+    "en": "Explore brands",
+    "zh": "探索品牌",
+    "ja": "ブランドを見る"
+  },
+  "브랜드와 시장을": {
+    "en": "Brands and markets",
+    "zh": "品牌与市场",
+    "ja": "ブランドと市場を"
+  },
+  "사업 영역 보기": {
+    "en": "View business areas",
+    "zh": "查看业务领域",
+    "ja": "事業領域を見る"
+  },
+  "스킨케어 라인업": {
+    "en": "Skincare lineup",
+    "zh": "护肤系列",
+    "ja": "スキンケアラインアップ"
+  },
+  "시장 기회 발굴": {
+    "en": "Identify market opportunities",
+    "zh": "发掘市场机会",
+    "ja": "市場機会を発掘"
+  },
+  "시장 확장까지.": {
+    "en": "to market expansion.",
+    "zh": "直至市场拓展。",
+    "ja": "市場拡大まで。"
+  },
+  "입점·유통 문의": {
+    "en": "Retail & distribution inquiries",
+    "zh": "入驻与流通咨询",
+    "ja": "出店・流通のお問い合わせ"
+  },
+  "자동 재생 시작": {
+    "en": "Start autoplay",
+    "zh": "开始自动播放",
+    "ja": "自動再生を開始"
+  },
+  "자주 묻는 질문": {
+    "en": "Frequently asked questions",
+    "zh": "常见问题",
+    "ja": "よくある質問"
+  },
+  "제품 문의 작성": {
+    "en": "Write a product inquiry",
+    "zh": "填写产品咨询",
+    "ja": "製品のお問い合わせを作成"
+  },
+  "제품 포트폴리오": {
+    "en": "Product portfolio",
+    "zh": "产品组合",
+    "ja": "製品ポートフォリオ"
+  },
+  "제휴 제안 작성": {
+    "en": "Write a partnership proposal",
+    "zh": "填写合作提案",
+    "ja": "提携提案を作成"
+  },
+  "집중 케어 단계": {
+    "en": "Intensive care step",
+    "zh": "集中护理步骤",
+    "ja": "集中ケアステップ"
+  },
+  "토너 패드 타입": {
+    "en": "Toner pad format",
+    "zh": "爽肤棉片型",
+    "ja": "トナーパッドタイプ"
+  },
+  "피부 관리 루틴": {
+    "en": "Skincare routine",
+    "zh": "护肤习惯",
+    "ja": "スキンケアルーティン"
+  },
+  "해외 시장 조사": {
+    "en": "Overseas market research",
+    "zh": "海外市场调研",
+    "ja": "海外市場調査"
+  },
+  "해외 유통 문의": {
+    "en": "Overseas distribution inquiry",
+    "zh": "海外流通咨询",
+    "ja": "海外流通のお問い合わせ"
+  },
+  "해외 제휴 문의": {
+    "en": "International partnership inquiry",
+    "zh": "海外合作咨询",
+    "ja": "海外提携のお問い合わせ"
+  },
+  "간편한 패드 구성": {
+    "en": "Convenient pad format",
+    "zh": "便捷棉片设计",
+    "ja": "手軽なパッド構成"
+  },
+  "고객 커뮤니케이션": {
+    "en": "Customer communication",
+    "zh": "客户沟通",
+    "ja": "顧客コミュニケーション"
+  },
+  "글로벌 사업 방향": {
+    "en": "Global business direction",
+    "zh": "全球业务方向",
+    "ja": "グローバル事業の方向性"
+  },
+  "기초 케어와 연계": {
+    "en": "Combined with basic care",
+    "zh": "结合基础护理",
+    "ja": "基本ケアとの連携"
+  },
+  "마무리 보습 단계": {
+    "en": "Final moisturizing step",
+    "zh": "最后保湿步骤",
+    "ja": "仕上げの保湿ステップ"
+  },
+  "브랜드 방향 수립": {
+    "en": "Define brand direction",
+    "zh": "确定品牌方向",
+    "ja": "ブランド方向性の策定"
+  },
+  "브랜드 아이덴티티": {
+    "en": "Brand identity",
+    "zh": "品牌识别体系",
+    "ja": "ブランドアイデンティティ"
+  },
+  "브랜드 전략 수립": {
+    "en": "Define brand strategy",
+    "zh": "制定品牌战略",
+    "ja": "ブランド戦略の策定"
+  },
+  "브랜드 협업 문의": {
+    "en": "Brand collaboration inquiry",
+    "zh": "品牌合作咨询",
+    "ja": "ブランドコラボレーションのお問い合わせ"
+  },
+  "브랜드·사업 제휴": {
+    "en": "Brand & business partnerships",
+    "zh": "品牌与商务合作",
+    "ja": "ブランド・事業提携"
+  },
+  "브랜드의 시작부터": {
+    "en": "From brand creation",
+    "zh": "从品牌创立",
+    "ja": "ブランドの立ち上げから"
+  },
+  "이미지 및 콘텐츠": {
+    "en": "Imagery & content",
+    "zh": "图像及内容",
+    "ja": "画像・コンテンツ"
+  },
+  "제품 선택 안 함": {
+    "en": "No product selected",
+    "zh": "未选择产品",
+    "ja": "製品を選択しない"
+  },
+  "함께할 비즈니스를": {
+    "en": "Let's explore business opportunities",
+    "zh": "携手探索商机",
+    "ja": "共に取り組むビジネスを"
+  },
+  "4.5g × 14포": {
+    "en": "4.5 g × 14 sticks",
+    "zh": "4.5g × 14条",
+    "ja": "4.5g × 14包"
+  },
+  "SNS 커뮤니케이션": {
+    "en": "Social media communication",
+    "zh": "社交媒体沟通",
+    "ja": "SNSコミュニケーション"
+  },
+  "데일리 관리 콘셉트": {
+    "en": "Daily care concept",
+    "zh": "日常管理理念",
+    "ja": "デイリーケアコンセプト"
+  },
+  "브랜드별 판매 환경": {
+    "en": "Brand-specific sales environments",
+    "zh": "各品牌销售环境",
+    "ja": "ブランド別の販売環境"
+  },
+  "시장 및 고객 분석": {
+    "en": "Market and customer analysis",
+    "zh": "市场与客户分析",
+    "ja": "市場・顧客分析"
+  },
+  "시장 및 제품 기획": {
+    "en": "Market and product planning",
+    "zh": "市场与产品策划",
+    "ja": "市場・製品企画"
+  },
+  "시장 출시 및 운영": {
+    "en": "Market launch and operations",
+    "zh": "市场发布与运营",
+    "ja": "市場投入・運営"
+  },
+  "오드벨 · 스킨케어": {
+    "en": "O'DEBELL · Skincare",
+    "zh": "O'DEBELL · 护肤",
+    "ja": "O'DEBELL · スキンケア"
+  },
+  "오드벨 리페어 크림": {
+    "en": "O'DEBELL Repair Cream",
+    "zh": "O'DEBELL 修护面霜",
+    "ja": "O'DEBELL リペアクリーム"
+  },
+  "오드벨 앰플 컬렉션": {
+    "en": "O'DEBELL ampoule collection",
+    "zh": "O'DEBELL 精华液系列",
+    "ja": "O'DEBELL アンプルコレクション"
+  },
+  "입점 · 제품 유통": {
+    "en": "Retail placement · product distribution",
+    "zh": "入驻 · 产品流通",
+    "ja": "出店・製品流通"
+  },
+  "입점 및 채널 확장": {
+    "en": "Retail and channel expansion",
+    "zh": "入驻及渠道拓展",
+    "ja": "出店・チャネル拡大"
+  },
+  "전체 제품 슬라이더": {
+    "en": "All-product carousel",
+    "zh": "全部产品轮播",
+    "ja": "全製品スライダー"
+  },
+  "판매 및 유통 채널": {
+    "en": "Sales and distribution channels",
+    "zh": "销售与流通渠道",
+    "ja": "販売・流通チャネル"
+  },
+  "고객 및 유통 파트너": {
+    "en": "Customers and distribution partners",
+    "zh": "客户与流通合作商",
+    "ja": "顧客・流通パートナー"
+  },
+  "데일리해빗 · 웰니스": {
+    "en": "daily.habit. · Wellness",
+    "zh": "daily.habit. · 健康生活",
+    "ja": "daily.habit. · ウェルネス"
+  },
+  "데일리해빗 제품 연출": {
+    "en": "daily.habit. product styling",
+    "zh": "daily.habit. 产品场景",
+    "ja": "daily.habit. 製品イメージ"
+  },
+  "라인업을 구성합니다.": {
+    "en": "Build a product lineup.",
+    "zh": "构建产品系列。",
+    "ja": "ラインアップを構成します。"
+  },
+  "브랜드 간 협업 기획": {
+    "en": "Inter-brand collaboration planning",
+    "zh": "跨品牌合作策划",
+    "ja": "ブランド間の協業企画"
+  },
+  "브랜드 및 제품 운영": {
+    "en": "Brand and product management",
+    "zh": "品牌与产品运营",
+    "ja": "ブランド・製品運営"
+  },
+  "브랜드 이미지 갤러리": {
+    "en": "Brand image gallery",
+    "zh": "品牌图片库",
+    "ja": "ブランド画像ギャラリー"
+  },
+  "오드벨 브랜드 컬렉션": {
+    "en": "O'DEBELL brand collection",
+    "zh": "O'DEBELL 品牌系列",
+    "ja": "O'DEBELL ブランドコレクション"
+  },
+  "오드벨 이미지 갤러리": {
+    "en": "O'DEBELL image gallery",
+    "zh": "O'DEBELL 图片库",
+    "ja": "O'DEBELL 画像ギャラリー"
+  },
+  "제품 및 브랜드 개발": {
+    "en": "Product and brand development",
+    "zh": "产品与品牌开发",
+    "ja": "製品・ブランド開発"
+  },
+  "회사 및 브랜드 소개": {
+    "en": "Company and brand overview",
+    "zh": "公司与品牌介绍",
+    "ja": "会社・ブランド紹介"
+  },
+  "500mg × 30캡슐": {
+    "en": "500 mg × 30 capsules",
+    "zh": "500mg × 30粒",
+    "ja": "500mg × 30カプセル"
+  },
+  "더블컷 에스 제품 연출": {
+    "en": "DOUBLE CUT S product styling",
+    "zh": "DOUBLE CUT S 产品场景",
+    "ja": "ダブルカット S 製品イメージ"
+  },
+  "데일리해빗 제품 라인업": {
+    "en": "daily.habit. product lineup",
+    "zh": "daily.habit. 产品系列",
+    "ja": "daily.habit. 製品ラインアップ"
+  },
+  "브랜드와 제품에 적합한": {
+    "en": "Tailored to the brand and product",
+    "zh": "适合品牌与产品的",
+    "ja": "ブランドと製品に適した"
+  },
+  "압착 올리브유 100%": {
+    "en": "100% pressed olive oil",
+    "zh": "100% 压榨橄榄油",
+    "ja": "圧搾オリーブ油100%"
+  },
+  "오드벨 (브랜드 문의)": {
+    "en": "O'DEBELL (brand inquiry)",
+    "zh": "O'DEBELL（品牌咨询）",
+    "ja": "O'DEBELL（ブランドのお問い合わせ）"
+  },
+  "오드벨 크림 제형 연출": {
+    "en": "O'DEBELL cream texture",
+    "zh": "O'DEBELL 面霜质地",
+    "ja": "O'DEBELL クリームのテクスチャー"
+  },
+  "온라인 판매 채널 검토": {
+    "en": "Review online sales channels",
+    "zh": "评估线上销售渠道",
+    "ja": "オンライン販売チャネルの検討"
+  },
+  "입점과 제품 공급 협의": {
+    "en": "Retail placement and product supply discussions",
+    "zh": "入驻与产品供应协商",
+    "ja": "出店・製品供給の協議"
+  },
+  "제품에 맞는 유통 환경": {
+    "en": "Distribution environment suited to products",
+    "zh": "匹配产品的流通环境",
+    "ja": "製品に合った流通環境"
+  },
+  "제품에서 판매 채널까지": {
+    "en": "From products to sales channels",
+    "zh": "从产品到销售渠道",
+    "ja": "製品から販売チャネルまで"
+  },
+  "O'DEBELL · 앰플": {
+    "en": "O'DEBELL · Ampoule",
+    "zh": "O'DEBELL · 精华液",
+    "ja": "O'DEBELL · アンプル"
+  },
+  "O'DEBELL · 크림": {
+    "en": "O'DEBELL · Cream",
+    "zh": "O'DEBELL · 面霜",
+    "ja": "O'DEBELL · クリーム"
+  },
+  "더블컷 에스 연출 이미지": {
+    "en": "DOUBLE CUT S styling image",
+    "zh": "DOUBLE CUT S 场景图",
+    "ja": "ダブルカット S イメージ画像"
+  },
+  "데일리해빗 브랜드 컬렉션": {
+    "en": "daily.habit. brand collection",
+    "zh": "daily.habit. 品牌系列",
+    "ja": "daily.habit. ブランドコレクション"
+  },
+  "배너 자동 재생 일시정지": {
+    "en": "Pause banner autoplay",
+    "zh": "暂停横幅自动播放",
+    "ja": "バナーの自動再生を一時停止"
+  },
+  "브랜드 공식몰을 중심으로": {
+    "en": "Centered on official brand stores",
+    "zh": "以品牌官方商城为中心",
+    "ja": "ブランド公式ストアを中心に"
+  },
+  "브랜드 협업 · 공동구매": {
+    "en": "Brand collaboration · group purchasing",
+    "zh": "品牌合作 · 团购",
+    "ja": "ブランド協業・共同購入"
+  },
+  "제품 공급 및 유통 협의": {
+    "en": "Product supply and distribution discussions",
+    "zh": "产品供应与流通协商",
+    "ja": "製品供給・流通の協議"
+  },
+  "콘텐츠로 연결하는 커머스": {
+    "en": "Commerce connected through content",
+    "zh": "通过内容连接电商",
+    "ja": "コンテンツでつなぐコマース"
+  },
+  "O'DEBELL · 마스크": {
+    "en": "O'DEBELL · Mask",
+    "zh": "O'DEBELL · 面膜",
+    "ja": "O'DEBELL · マスク"
+  },
+  "O'DEBELL · 선케어": {
+    "en": "O'DEBELL · Sun care",
+    "zh": "O'DEBELL · 防晒护理",
+    "ja": "O'DEBELL · サンケア"
+  },
+  "공동구매 및 콘텐츠 커머스": {
+    "en": "Group purchasing and content commerce",
+    "zh": "团购与内容电商",
+    "ja": "共同購入・コンテンツコマース"
+  },
+  "데일리해빗 (브랜드 문의)": {
+    "en": "daily.habit. (brand inquiry)",
+    "zh": "daily.habit.（品牌咨询）",
+    "ja": "daily.habit.（ブランドのお問い合わせ）"
+  },
+  "데일리해빗 올리브오일 연출": {
+    "en": "daily.habit. olive oil styling",
+    "zh": "daily.habit. 橄榄油场景",
+    "ja": "daily.habit. オリーブオイルのイメージ"
+  },
+  "브랜드와 고객의 직접 접점": {
+    "en": "Direct touchpoints between brands and customers",
+    "zh": "品牌与客户的直接接点",
+    "ja": "ブランドと顧客の直接の接点"
+  },
+  "상품 및 콘텐츠 공동 제안": {
+    "en": "Joint product and content proposals",
+    "zh": "联合产品与内容提案",
+    "ja": "商品・コンテンツの共同提案"
+  },
+  "에이엠인터내셔널 주소 지도": {
+    "en": "AM INTERNATIONAL address map",
+    "zh": "AM INTERNATIONAL 地址地图",
+    "ja": "AM INTERNATIONAL 所在地マップ"
+  },
+  "오드벨 마스크 제품 이미지": {
+    "en": "O'DEBELL mask product image",
+    "zh": "O'DEBELL 面膜产品图",
+    "ja": "O'DEBELL マスク製品画像"
+  },
+  "오드벨 산양유 단백질 앰플": {
+    "en": "O'DEBELL Goat Milk Protein Ampoule",
+    "zh": "O'DEBELL 山羊乳蛋白精华液",
+    "ja": "O'DEBELL ヤギ乳プロテインアンプル"
+  },
+  "오드벨 콜라겐 마스크 연출": {
+    "en": "O'DEBELL collagen mask styling",
+    "zh": "O'DEBELL 胶原蛋白面膜场景",
+    "ja": "O'DEBELL コラーゲンマスクのイメージ"
+  },
+  "제품 콘텐츠 이미지 갤러리": {
+    "en": "Product content image gallery",
+    "zh": "产品内容图片库",
+    "ja": "製品コンテンツ画像ギャラリー"
+  },
+  "제품과 시장을 연결합니다.": {
+    "en": "We connect products and markets.",
+    "zh": "连接产品与市场。",
+    "ja": "製品と市場をつなぎます。"
+  },
+  "제품에 대한 궁금한 점부터": {
+    "en": "From questions about products",
+    "zh": "从产品相关疑问开始",
+    "ja": "製品についてのご質問から"
+  },
+  "타깃 고객, 브랜드 가치와": {
+    "en": "Target customers, brand value and",
+    "zh": "目标客户、品牌价值与",
+    "ja": "ターゲット顧客、ブランド価値と"
+  },
+  "판매 파트너와 제품 공급,": {
+    "en": "Sales partners and product supply,",
+    "zh": "销售合作商与产品供应、",
+    "ja": "販売パートナーや製品供給、"
+  },
+  "해외 유통 · 글로벌 사업": {
+    "en": "Overseas distribution · global business",
+    "zh": "海外流通 · 全球业务",
+    "ja": "海外流通・グローバル事業"
+  },
+  "O'DEBELL 브랜드 보기": {
+    "en": "View O'DEBELL brand",
+    "zh": "查看 O'DEBELL 品牌",
+    "ja": "O'DEBELL ブランドを見る"
+  },
+  "기존 브랜드 경험과 연결되는": {
+    "en": "Connected to existing brand experiences",
+    "zh": "与现有品牌体验相衔接",
+    "ja": "既存のブランド体験とつながる"
+  },
+  "새로운 가능성을 모색합니다.": {
+    "en": "We explore new possibilities.",
+    "zh": "探索新的可能性。",
+    "ja": "新たな可能性を探ります。"
+  },
+  "시장 포지셔닝을 정립합니다.": {
+    "en": "Establish market positioning.",
+    "zh": "确立市场定位。",
+    "ja": "市場ポジショニングを確立します。"
+  },
+  "오드벨 스킨케어 제품 라인업": {
+    "en": "O'DEBELL skincare lineup",
+    "zh": "O'DEBELL 护肤产品系列",
+    "ja": "O'DEBELL スキンケア製品ラインアップ"
+  },
+  "오드벨 화이트닝 톤업 선크림": {
+    "en": "O'DEBELL Whitening Tone-up Sun Cream",
+    "zh": "O'DEBELL 亮肤调色防晒霜",
+    "ja": "O'DEBELL ホワイトニングトーンアップサンクリーム"
+  },
+  "일관된 방향으로 구성합니다.": {
+    "en": "Align in a consistent direction.",
+    "zh": "保持一致的方向。",
+    "ja": "一貫した方向に構成します。"
+  },
+  "제품과 시장의 특성을 고려해": {
+    "en": "Considering product and market characteristics",
+    "zh": "考虑产品与市场特点",
+    "ja": "製品と市場の特性を考慮し"
+  },
+  "콘텐츠 및 판매 파트너 연계": {
+    "en": "Content and sales partner integration",
+    "zh": "内容与销售合作商联动",
+    "ja": "コンテンツ・販売パートナー連携"
+  },
+  "판매 채널별 운영 방안 검토": {
+    "en": "Review operations by sales channel",
+    "zh": "评估各销售渠道运营方案",
+    "ja": "販売チャネル別の運営方法の検討"
+  },
+  "현지 시장과 판매 채널 검토": {
+    "en": "Review local markets and sales channels",
+    "zh": "评估本地市场与销售渠道",
+    "ja": "現地市場・販売チャネルの検討"
+  },
+  "O'DEBELL · 토너 패드": {
+    "en": "O'DEBELL · Toner pad",
+    "zh": "O'DEBELL · 爽肤棉片",
+    "ja": "O'DEBELL · トナーパッド"
+  },
+  "고객 반응과 시장 변화에 맞춰": {
+    "en": "In response to customer feedback and market changes",
+    "zh": "根据客户反馈与市场变化",
+    "ja": "顧客の反応と市場の変化に合わせて"
+  },
+  "고객 반응과 채널 특성에 맞춰": {
+    "en": "In response to customer feedback and channel characteristics",
+    "zh": "根据客户反馈与渠道特点",
+    "ja": "顧客の反応とチャネルの特性に合わせて"
+  },
+  "더 넓은 시장으로 연결합니다.": {
+    "en": "and connect it to broader markets.",
+    "zh": "并连接更广阔的市场。",
+    "ja": "より広い市場へつなぎます。"
+  },
+  "더블컷 에스 제품 연출 이미지": {
+    "en": "DOUBLE CUT S product styling image",
+    "zh": "DOUBLE CUT S 产品场景图",
+    "ja": "ダブルカット S の製品イメージ画像"
+  },
+  "매일의 피부를 위한 스킨케어.": {
+    "en": "Skincare for everyday skin needs.",
+    "zh": "为每日肌肤而设的护理。",
+    "ja": "毎日の肌のためのスキンケア。"
+  },
+  "시장에서 출발하는 브랜드 개발": {
+    "en": "Brand development starting with the market",
+    "zh": "从市场出发的品牌开发",
+    "ja": "市場から始めるブランド開発"
+  },
+  "오드벨 네롤리 카밍 토너 패드": {
+    "en": "O'DEBELL Neroli Calming Toner Pad",
+    "zh": "O'DEBELL 橙花舒缓爽肤棉片",
+    "ja": "O'DEBELL ネロリカーミングトナーパッド"
+  },
+  "오드벨 리페어 크림 제품 연출": {
+    "en": "O'DEBELL Repair Cream product styling",
+    "zh": "O'DEBELL 修护面霜产品场景",
+    "ja": "O'DEBELL リペアクリーム製品イメージ"
+  },
+  "오드벨 피토 뮤신 리페어 크림": {
+    "en": "O'DEBELL Phyto Mucin Repair Cream",
+    "zh": "O'DEBELL 植物黏蛋白修护面霜",
+    "ja": "O'DEBELL フィトムチンリペアクリーム"
+  },
+  "제품 8개, 좌우로 이동 가능": {
+    "en": "10 products, scroll horizontally",
+    "zh": "10款产品，可横向滑动",
+    "ja": "10製品、横スクロール可能"
+  },
+  "네롤리 카밍 토너 패드 클로즈업": {
+    "en": "Neroli Calming Toner Pad close-up",
+    "zh": "橙花舒缓爽肤棉片特写",
+    "ja": "ネロリカーミングトナーパッドのクローズアップ"
+  },
+  "데일리해빗 올리브오일 제품 연출": {
+    "en": "daily.habit. olive oil product styling",
+    "zh": "daily.habit. 橄榄油产品场景",
+    "ja": "daily.habit. オリーブオイル製品イメージ"
+  },
+  "시장 환경과 소비자 니즈를 살펴": {
+    "en": "Review market conditions and consumer needs",
+    "zh": "了解市场环境及消费者需求",
+    "ja": "市場環境と消費者ニーズを確認し"
+  },
+  "시장과 제품 수요를 파악합니다.": {
+    "en": "Identify market and product demand.",
+    "zh": "了解市场与产品需求。",
+    "ja": "市場・製品の需要を把握します。"
+  },
+  "온·오프라인 판매 채널 및 입점": {
+    "en": "Online/offline sales channels and retail placement",
+    "zh": "线上线下销售渠道及入驻",
+    "ja": "オンライン・オフラインの販売チャネルと出店"
+  },
+  "제품 공급 가능성을 검토합니다.": {
+    "en": "Review product supply possibilities.",
+    "zh": "评估产品供应可能性。",
+    "ja": "製品供給の可能性を検討します。"
+  },
+  "제품 현지화 및 표시 조건 협의": {
+    "en": "Discuss product localization and labeling requirements",
+    "zh": "协商产品本地化与标签条件",
+    "ja": "製品ローカライズ・表示条件の協議"
+  },
+  "제품의 가치를 고객의 경험으로.": {
+    "en": "Turn product value into customer experience.",
+    "zh": "将产品价值转化为客户体验。",
+    "ja": "製品の価値を顧客体験へ。"
+  },
+  "현지 시장을 이해하는 사업 확장": {
+    "en": "Business expansion grounded in local market understanding",
+    "zh": "基于本地市场理解的业务拓展",
+    "ja": "現地市場を理解する事業拡大"
+  },
+  "화이트닝 톤업 선크림 단독 연출": {
+    "en": "Whitening Tone-up Sun Cream packshot",
+    "zh": "亮肤调色防晒霜单品场景",
+    "ja": "ホワイトニングトーンアップサンクリーム単品イメージ"
+  },
+  "화이트닝 톤업 선크림 제품 연출": {
+    "en": "Whitening Tone-up Sun Cream styling",
+    "zh": "亮肤调色防晒霜产品场景",
+    "ja": "ホワイトニングトーンアップサンクリーム製品イメージ"
+  },
+  "희망하는 제휴 분야와 관심 제품": {
+    "en": "Desired partnership areas and products of interest",
+    "zh": "希望合作领域与感兴趣的产品",
+    "ja": "希望する提携分野・関心のある製品"
+  },
+  "네롤리 카밍 토너 패드 제품 연출": {
+    "en": "Neroli Calming Toner Pad product styling",
+    "zh": "橙花舒缓爽肤棉片产品场景",
+    "ja": "ネロリカーミングトナーパッド製品イメージ"
+  },
+  "더블컷 에스 제품 연출 상세 보기": {
+    "en": "View DOUBLE CUT S styling",
+    "zh": "查看 DOUBLE CUT S 产品场景详情",
+    "ja": "ダブルカット S の製品イメージ詳細"
+  },
+  "데일리해빗 더블컷 에스 제품 연출": {
+    "en": "daily.habit. DOUBLE CUT S product styling",
+    "zh": "daily.habit. DOUBLE CUT S 产品场景",
+    "ja": "daily.habit. ダブルカット S 製品イメージ"
+  },
+  "매일의 건강 습관을 더 간편하게.": {
+    "en": "Make everyday wellness habits simpler.",
+    "zh": "让每日健康习惯更简单。",
+    "ja": "毎日の健康習慣をもっと手軽に。"
+  },
+  "문의 목적과 내용을 작성해주세요.": {
+    "en": "Please describe your inquiry.",
+    "zh": "请填写咨询目的及内容。",
+    "ja": "お問い合わせの目的と内容をご記入ください。"
+  },
+  "시장의 가능성을 브랜드의 가치로.": {
+    "en": "Turn market potential into brand value.",
+    "zh": "将市场潜力转化为品牌价值。",
+    "ja": "市場の可能性をブランドの価値へ。"
+  },
+  "제안서 기준 HACCP 인증 제조": {
+    "en": "HACCP-certified manufacturing, per supplied proposal",
+    "zh": "根据提案资料，采用HACCP认证制造",
+    "ja": "提案書上、HACCP認証製造"
+  },
+  "제안서 기준 HACCP 인증 표시": {
+    "en": "HACCP certification indicated in supplied proposal",
+    "zh": "提案资料标示HACCP认证",
+    "ja": "提案書に基づくHACCP認証表示"
+  },
+  "콘텐츠와 판매 환경을 연결합니다.": {
+    "en": "Connect content and sales environments.",
+    "zh": "连接内容与销售环境。",
+    "ja": "コンテンツと販売環境をつなぎます。"
+  },
+  "패키지, 비주얼, 브랜드 메시지를": {
+    "en": "Packaging, visuals and brand messaging",
+    "zh": "包装、视觉与品牌信息",
+    "ja": "パッケージ、ビジュアル、ブランドメッセージを"
+  },
+  "함께할 사업의 방향을 알려주세요.": {
+    "en": "Tell us your business direction.",
+    "zh": "请告诉我们希望合作的业务方向。",
+    "ja": "共に取り組む事業の方向性をお聞かせください。"
+  },
+  "해외 수입·유통 및 판매 파트너십": {
+    "en": "International import, distribution and sales partnerships",
+    "zh": "海外进口、流通及销售合作",
+    "ja": "海外輸入・流通・販売パートナーシップ"
+  },
+  "해외 시장에 맞는 브랜드와 제품의": {
+    "en": "For brands and products suited to overseas markets",
+    "zh": "面向海外市场的品牌与产品",
+    "ja": "海外市場に合ったブランドと製品の"
+  },
+  "화이트닝 톤업 선크림 패키지 연출": {
+    "en": "Whitening Tone-up Sun Cream packaging",
+    "zh": "亮肤调色防晒霜包装场景",
+    "ja": "ホワイトニングトーンアップサンクリームのパッケージイメージ"
+  },
+  "daily.habit. 브랜드 보기": {
+    "en": "View daily.habit. brand",
+    "zh": "查看 daily.habit. 品牌",
+    "ja": "daily.habit. ブランドを見る"
+  },
+  "검색 조건에 맞는 제품이 없습니다.": {
+    "en": "No products match your search.",
+    "zh": "没有符合搜索条件的产品。",
+    "ja": "検索条件に一致する製品がありません。"
+  },
+  "기업 및 유통 사업자의 요구에 맞는": {
+    "en": "Tailored to corporate and distribution businesses",
+    "zh": "符合企业与流通运营商需求的",
+    "ja": "企業・流通事業者の要望に合った"
+  },
+  "네롤리 카밍 토너 패드 패키지 연출": {
+    "en": "Neroli Calming Toner Pad packaging",
+    "zh": "橙花舒缓爽肤棉片包装场景",
+    "ja": "ネロリカーミングトナーパッドのパッケージイメージ"
+  },
+  "브랜드와 고객이 만나는 판매 환경.": {
+    "en": "Sales environments where brands meet customers.",
+    "zh": "品牌与客户相遇的销售环境。",
+    "ja": "ブランドと顧客が出会う販売環境。"
+  },
+  "에이엠인터내셔널은 어떤 기업인가요?": {
+    "en": "What kind of company is AM INTERNATIONAL?",
+    "zh": "AM INTERNATIONAL 是一家怎样的企业？",
+    "ja": "AM INTERNATIONAL はどのような企業ですか？"
+  },
+  "오드벨 글로우 스킨핏 콜라겐 마스크": {
+    "en": "O'DEBELL Glow Skinfit Collagen Mask",
+    "zh": "O'DEBELL 焕亮贴肤胶原蛋白面膜",
+    "ja": "O'DEBELL グロウスキンフィットコラーゲンマスク"
+  },
+  "오드벨의 제품은 어떤 것이 있나요?": {
+    "en": "What products does O'DEBELL offer?",
+    "zh": "O'DEBELL 有哪些产品？",
+    "ja": "O'DEBELL にはどのような製品がありますか？"
+  },
+  "일관된 브랜드 경험을 만들어갑니다.": {
+    "en": "Create a consistent brand experience.",
+    "zh": "打造一致的品牌体验。",
+    "ja": "一貫したブランド体験をつくります。"
+  },
+  "제안 시 함께 알려주시면 좋습니다.": {
+    "en": "Please include these in your proposal.",
+    "zh": "建议在提案中一并告知。",
+    "ja": "ご提案時に併せてお知らせください。"
+  },
+  "콜라겐 마스크 물결 연출 상세 보기": {
+    "en": "View collagen mask water styling",
+    "zh": "查看胶原蛋白面膜水波场景详情",
+    "ja": "コラーゲンマスクの水面イメージ詳細"
+  },
+  "톤업을 고려한 제품으로 소개합니다.": {
+    "en": "Presented as a tone-up product.",
+    "zh": "以调色亮肤产品进行介绍。",
+    "ja": "トーンアップを考慮した製品としてご紹介します。"
+  },
+  "피츠 알파 CD 3500 스틱 연출": {
+    "en": "FITS ALPHA CD 3500 stick styling",
+    "zh": "FITS ALPHA CD 3500 条装场景",
+    "ja": "FITS ALPHA CD 3500 スティックイメージ"
+  },
+  "피츠 알파 CD 3500 제품 연출": {
+    "en": "FITS ALPHA CD 3500 product styling",
+    "zh": "FITS ALPHA CD 3500 产品场景",
+    "ja": "FITS ALPHA CD 3500 製品イメージ"
+  },
+  "daily.habit. · 더블 관리": {
+    "en": "daily.habit. · Dual care",
+    "zh": "daily.habit. · 双重管理",
+    "ja": "daily.habit. · ダブルケア"
+  },
+  "daily.habit. · 식사 루틴": {
+    "en": "daily.habit. · Meal routine",
+    "zh": "daily.habit. · 饮食习惯",
+    "ja": "daily.habit. · 食事ルーティン"
+  },
+  "daily.habit. · 오일 루틴": {
+    "en": "daily.habit. · Oil routine",
+    "zh": "daily.habit. · 每日油品",
+    "ja": "daily.habit. · オイルルーティン"
+  },
+  "데일리해빗 피츠 알파 CD 제품 연출": {
+    "en": "daily.habit. FITS ALPHA CD product styling",
+    "zh": "daily.habit. FITS ALPHA CD 产品场景",
+    "ja": "daily.habit. FITS ALPHA CD 製品イメージ"
+  },
+  "매일의 피부를 위한 스킨케어 브랜드.": {
+    "en": "A skincare brand for everyday skin needs.",
+    "zh": "为每日肌肤而设的护肤品牌。",
+    "ja": "毎日の肌のためのスキンケアブランド。"
+  },
+  "산양유 단백질 앰플 컬렉션 상세 보기": {
+    "en": "View Goat Milk Protein Ampoule collection",
+    "zh": "查看山羊乳蛋白精华液系列详情",
+    "ja": "ヤギ乳プロテインアンプル コレクション詳細"
+  },
+  "피츠 알파 CD 3500 연출 이미지": {
+    "en": "FITS ALPHA CD 3500 styling image",
+    "zh": "FITS ALPHA CD 3500 场景图",
+    "ja": "FITS ALPHA CD 3500 イメージ画像"
+  },
+  "국내 브랜드의 가치를 새로운 시장으로.": {
+    "en": "Bring the value of Korean brands to new markets.",
+    "zh": "将韩国品牌的价值带入新市场。",
+    "ja": "韓国ブランドの価値を新たな市場へ。"
+  },
+  "난소화성말토덱스트린 400mg / 1포": {
+    "en": "Resistant maltodextrin 400 mg / stick",
+    "zh": "抗性麦芽糊精400mg／条",
+    "ja": "難消化性マルトデキストリン400mg／1包"
+  },
+  "데일리해빗 올리브오일 제품 연출 이미지": {
+    "en": "daily.habit. olive oil styling image",
+    "zh": "daily.habit. 橄榄油场景图",
+    "ja": "daily.habit. オリーブオイルのイメージ画像"
+  },
+  "데일리해빗의 제품은 어떤 것이 있나요?": {
+    "en": "What products does daily.habit. offer?",
+    "zh": "daily.habit. 有哪些产品？",
+    "ja": "daily.habit. にはどのような製品がありますか？"
+  },
+  "브랜드 연출 이미지, 좌우로 이동 가능": {
+    "en": "Brand styling images, scroll horizontally",
+    "zh": "品牌场景图，可横向滑动",
+    "ja": "ブランドイメージ、横スクロール可能"
+  },
+  "소개 방식 및 협력 조건을 협의합니다.": {
+    "en": "Discuss presentation and collaboration terms.",
+    "zh": "协商介绍方式与合作条件。",
+    "ja": "紹介方法と協力条件を協議します。"
+  },
+  "식생활과 체형 관리에 관심 있는 소비자": {
+    "en": "Consumers interested in diet and body management",
+    "zh": "关注饮食与体型管理的消费者",
+    "ja": "食生活や体型管理に関心のある消費者"
+  },
+  "오드벨 제품 이미지, 가로로 이동 가능": {
+    "en": "O'DEBELL product images, scroll horizontally",
+    "zh": "O'DEBELL 产品图，可横向滑动",
+    "ja": "O'DEBELL 製品画像、横スクロール可能"
+  },
+  "적합한 온라인 판매 채널을 검토합니다.": {
+    "en": "Review suitable online sales channels.",
+    "zh": "评估合适的线上销售渠道。",
+    "ja": "適切なオンライン販売チャネルを検討します。"
+  },
+  "제품 구성과 브랜드 경험을 설계합니다.": {
+    "en": "Design product composition and brand experiences.",
+    "zh": "规划产品组合与品牌体验。",
+    "ja": "製品構成とブランド体験を設計します。"
+  },
+  "제품의 특성과 고객 관심을 파악합니다.": {
+    "en": "Understand product characteristics and customer interests.",
+    "zh": "了解产品特点与客户兴趣。",
+    "ja": "製品の特性と顧客の関心を把握します。"
+  },
+  "좋은 제품과 브랜드가 고객에게 선택되고": {
+    "en": "Quality products and brands are chosen by customers",
+    "zh": "让优质产品与品牌获得客户青睐",
+    "ja": "良い製品とブランドが顧客に選ばれ"
+  },
+  "콘텐츠 채널을 통해 고객과 소통합니다.": {
+    "en": "Communicate with customers through content channels.",
+    "zh": "通过内容渠道与客户沟通。",
+    "ja": "コンテンツチャネルを通じて顧客とコミュニケーションを取ります。"
+  },
+  "피토 뮤신 리페어 크림 연출 상세 보기": {
+    "en": "View Phyto Mucin Repair Cream styling",
+    "zh": "查看植物黏蛋白修护面霜场景详情",
+    "ja": "フィトムチンリペアクリームのイメージ詳細"
+  },
+  "매일의 건강 습관을 위한 웰니스 브랜드.": {
+    "en": "A wellness brand for everyday healthy habits.",
+    "zh": "为每日健康习惯而设的健康生活品牌。",
+    "ja": "毎日の健康習慣のためのウェルネスブランド。"
+  },
+  "브랜드의 방향부터 판매와 시장 확장까지.": {
+    "en": "From brand direction to sales and market expansion.",
+    "zh": "从品牌方向到销售及市场拓展。",
+    "ja": "ブランドの方向性から販売・市場拡大まで。"
+  },
+  "신규 판매처 및 고객 접점을 발굴합니다.": {
+    "en": "Identify new sales channels and customer touchpoints.",
+    "zh": "发掘新的销售渠道与客户接点。",
+    "ja": "新たな販売先と顧客接点を発掘します。"
+  },
+  "알파시클로덱스트린 3,500mg / 1포": {
+    "en": "Alpha-cyclodextrin 3,500 mg / stick",
+    "zh": "α-环糊精3,500mg／条",
+    "ja": "α-シクロデキストリン3,500mg／1包"
+  },
+  "에이엠인터내셔널 오시는 길을 안내합니다.": {
+    "en": "Find directions to AM INTERNATIONAL.",
+    "zh": "查看前往 AM INTERNATIONAL 的路线。",
+    "ja": "AM INTERNATIONAL へのアクセスをご案内します。"
+  },
+  "일상적인 선케어에 톤업을 더하는 선크림.": {
+    "en": "Sun cream that adds tone-up to daily sun care.",
+    "zh": "为日常防晒增加亮肤效果的防晒霜。",
+    "ja": "毎日のサンケアにトーンアップを取り入れるサンクリーム。"
+  },
+  "제품 비주얼과 핵심 메시지를 구성합니다.": {
+    "en": "Develop product visuals and key messages.",
+    "zh": "构建产品视觉与核心信息。",
+    "ja": "製品ビジュアルとキーメッセージを構成します。"
+  },
+  "제품 콘셉트와 차별화 방향을 검토합니다.": {
+    "en": "Review product concepts and differentiation.",
+    "zh": "评估产品理念及差异化方向。",
+    "ja": "製品コンセプトと差別化の方向性を検討します。"
+  },
+  "제품별 역할과 카테고리의 연결성을 고려해": {
+    "en": "Considering each product's role and category connections",
+    "zh": "考虑各产品的作用及类别关联",
+    "ja": "製品ごとの役割とカテゴリーのつながりを考慮し"
+  },
+  "고객과의 소통을 구매 경험으로 연결합니다.": {
+    "en": "Connect customer communication to the purchase experience.",
+    "zh": "将客户沟通连接至购买体验。",
+    "ja": "顧客とのコミュニケーションを購入体験へつなぎます。"
+  },
+  "네롤리 카밍 토너 패드 클로즈업 상세 보기": {
+    "en": "View Neroli Calming Toner Pad close-up",
+    "zh": "查看橙花舒缓爽肤棉片特写详情",
+    "ja": "ネロリカーミングトナーパッドのクローズアップ詳細"
+  },
+  "데일리해빗 올리브오일 제품 연출 상세 보기": {
+    "en": "View daily.habit. olive oil styling",
+    "zh": "查看 daily.habit. 橄榄油产品场景详情",
+    "ja": "daily.habit. オリーブオイル製品イメージ詳細"
+  },
+  "동일한 브랜드 가치를 전달하도록 운영하며,": {
+    "en": "Deliver consistent brand value",
+    "zh": "持续传递一致的品牌价值，",
+    "ja": "一貫したブランド価値を届けるよう運営し、"
+  },
+  "브랜드의 가치와 제품 콘셉트를 설정합니다.": {
+    "en": "Define brand value and product concepts.",
+    "zh": "确定品牌价值与产品理念。",
+    "ja": "ブランド価値と製品コンセプトを設定します。"
+  },
+  "제품 및 커뮤니케이션의 방향을 개선합니다.": {
+    "en": "Improve product and communication direction.",
+    "zh": "优化产品及沟通方向。",
+    "ja": "製品とコミュニケーションの方向性を改善します。"
+  },
+  "판매 채널, 대상 시장 및 예상 협력 범위": {
+    "en": "Sales channels, target markets and expected scope of cooperation",
+    "zh": "销售渠道、目标市场及预期合作范围",
+    "ja": "販売チャネル、対象市場、想定協力範囲"
+  },
+  "피츠 알파 CD 3500 제품 연출 이미지": {
+    "en": "FITS ALPHA CD 3500 product styling image",
+    "zh": "FITS ALPHA CD 3500 产品场景图",
+    "ja": "FITS ALPHA CD 3500 製品イメージ画像"
+  },
+  "화이트닝 톤업 선크림 단독 연출 상세 보기": {
+    "en": "View Whitening Tone-up Sun Cream packshot",
+    "zh": "查看亮肤调色防晒霜单品详情",
+    "ja": "ホワイトニングトーンアップサンクリームの単品イメージ詳細"
+  },
+  "화이트닝 톤업 선크림 제품 연출 상세 보기": {
+    "en": "View Whitening Tone-up Sun Cream styling",
+    "zh": "查看亮肤调色防晒霜场景详情",
+    "ja": "ホワイトニングトーンアップサンクリーム製品イメージ詳細"
+  },
+  "네롤리 카밍 토너 패드 제품 연출 상세 보기": {
+    "en": "View Neroli Calming Toner Pad styling",
+    "zh": "查看橙花舒缓爽肤棉片场景详情",
+    "ja": "ネロリカーミングトナーパッド製品イメージ詳細"
+  },
+  "일상적인 피부 관리에 더하는 콜라겐 마스크.": {
+    "en": "A collagen mask to add to everyday skincare.",
+    "zh": "融入日常肌肤护理的胶原蛋白面膜。",
+    "ja": "毎日のスキンケアに加えるコラーゲンマスク。"
+  },
+  "제품 소개 및 직접 판매 환경을 운영합니다.": {
+    "en": "Operate product presentation and direct sales environments.",
+    "zh": "运营产品介绍及直接销售环境。",
+    "ja": "製品紹介と直接販売環境を運営します。"
+  },
+  "제품 정보 및 판매 운영 방향을 개선합니다.": {
+    "en": "Improve product information and sales operations.",
+    "zh": "优化产品信息与销售运营方向。",
+    "ja": "製品情報と販売運営の方向性を改善します。"
+  },
+  "지속적으로 성장할 수 있는 구조를 만듭니다.": {
+    "en": "Build a structure for sustainable growth.",
+    "zh": "构建可持续增长的体系。",
+    "ja": "継続的に成長できる仕組みをつくります。"
+  },
+  "화이트닝 톤업 선크림 패키지 연출 상세 보기": {
+    "en": "View Whitening Tone-up Sun Cream packaging",
+    "zh": "查看亮肤调色防晒霜包装详情",
+    "ja": "ホワイトニングトーンアップサンクリームのパッケージ詳細"
+  },
+  "고객 반응을 바탕으로 개선 방향을 검토합니다.": {
+    "en": "Review improvements based on customer feedback.",
+    "zh": "根据客户反馈评估改进方向。",
+    "ja": "顧客の反応を基に改善の方向性を検討します。"
+  },
+  "네롤리 카밍 토너 패드 패키지 연출 상세 보기": {
+    "en": "View Neroli Calming Toner Pad packaging",
+    "zh": "查看橙花舒缓爽肤棉片包装详情",
+    "ja": "ネロリカーミングトナーパッドのパッケージ詳細"
+  },
+  "신규 제품 및 카테고리의 가능성을 검토합니다.": {
+    "en": "Review opportunities for new products and categories.",
+    "zh": "评估新产品与品类的可能性。",
+    "ja": "新製品・カテゴリーの可能性を検討します。"
+  },
+  "최종 제품 표시 정보 및 유통 조건 별도 안내": {
+    "en": "Final product labeling and distribution terms provided separately",
+    "zh": "最终产品标签及流通条件另行提供",
+    "ja": "最終製品表示・流通条件は別途ご案内"
+  },
+  "피츠 알파 CD 3500 스틱 연출 상세 보기": {
+    "en": "View FITS ALPHA CD 3500 stick styling",
+    "zh": "查看 FITS ALPHA CD 3500 条装详情",
+    "ja": "FITS ALPHA CD 3500 スティックイメージ詳細"
+  },
+  "피츠 알파 CD 3500 제품 연출 상세 보기": {
+    "en": "View FITS ALPHA CD 3500 product styling",
+    "zh": "查看 FITS ALPHA CD 3500 产品场景详情",
+    "ja": "FITS ALPHA CD 3500 製品イメージ詳細"
+  },
+  "고객이 제품을 만날 수 있는 접점을 넓혀갑니다.": {
+    "en": "Expand the touchpoints where customers discover products.",
+    "zh": "拓宽客户接触产品的渠道。",
+    "ja": "顧客が製品に出会う接点を広げます。"
+  },
+  "공식몰 및 공동구매 등 판매 환경을 연결합니다.": {
+    "en": "Connect sales environments including official stores and group purchasing.",
+    "zh": "连接官方商城、团购等销售环境。",
+    "ja": "公式ストアや共同購入などの販売環境をつなぎます。"
+  },
+  "기초 스킨케어 단계에 보습을 더하는 앰플입니다.": {
+    "en": "An ampoule that adds moisture during basic skincare.",
+    "zh": "为基础护肤步骤增添水分的精华液。",
+    "ja": "基本のスキンケアにうるおいを加えるアンプルです。"
+  },
+  "기초 케어 이후 보습을 더하는 크림 제품입니다.": {
+    "en": "A cream that adds moisture after basic skincare.",
+    "zh": "用于基础护理后加强保湿的面霜。",
+    "ja": "基本ケア後に保湿を加えるクリーム製品です。"
+  },
+  "데일리해빗과 오드벨 브랜드 및 제품 포트폴리오.": {
+    "en": "A portfolio of daily.habit., O'DEBELL and ASKRÁ products.",
+    "zh": "daily.habit.、O'DEBELL 与 ASKRÁ 产品组合。",
+    "ja": "daily.habit.、O'DEBELL、ASKRÁ の製品ポートフォリオ。"
+  },
+  "세안 후 피부 결을 정돈하는 데일리 토너 패드.": {
+    "en": "Daily toner pads for skin texture care after cleansing.",
+    "zh": "洁面后整理肌肤纹理的日常爽肤棉片。",
+    "ja": "洗顔後の肌のキメを整えるデイリートナーパッド。"
+  },
+  "에이엠인터내셔널이 운영하는 브랜드는 무엇인가요?": {
+    "en": "Which brands does AM INTERNATIONAL operate?",
+    "zh": "AM INTERNATIONAL 运营哪些品牌？",
+    "ja": "AM INTERNATIONAL が運営するブランドは何ですか？"
+  },
+  "엑스트라버진 올리브오일 식물성 캡슐 연출 이미지": {
+    "en": "Extra Virgin Olive Oil Plant-Based Capsules styling image",
+    "zh": "特级初榨橄榄油植物胶囊场景图",
+    "ja": "エキストラバージンオリーブオイル植物性カプセルのイメージ画像"
+  },
+  "오드벨 산양유 단백질 앰플 제품 및 유통 문의.": {
+    "en": "O'DEBELL Goat Milk Protein Ampoule product and distribution inquiries.",
+    "zh": "O'DEBELL 山羊乳蛋白精华液产品与流通咨询。",
+    "ja": "O'DEBELL ヤギ乳プロテインアンプルの製品・流通のお問い合わせ。"
+  },
+  "일상의 건강한 습관과 피부를 위한 데일리 케어.": {
+    "en": "Daily care for healthy habits and skin.",
+    "zh": "为健康生活习惯与肌肤而设的日常护理。",
+    "ja": "健康習慣と肌のためのデイリーケア。"
+  },
+  "일상적인 피부 관리에 활용하는 크림 타입입니다.": {
+    "en": "A cream format for everyday skincare.",
+    "zh": "适用于日常肌肤护理的面霜型产品。",
+    "ja": "毎日のスキンケアに活用するクリームタイプです。"
+  },
+  "제품 및 유통 조건은 문의를 통해 안내드립니다.": {
+    "en": "Product and distribution terms are available upon inquiry.",
+    "zh": "产品与流通条件可通过咨询了解。",
+    "ja": "製品・流通条件はお問い合わせにてご案内します。"
+  },
+  "제품의 특성을 이해하기 쉬운 콘텐츠로 전달하고,": {
+    "en": "Communicate product characteristics through accessible content,",
+    "zh": "以易于理解的内容传达产品特点，",
+    "ja": "製品の特性を分かりやすいコンテンツで伝え、"
+  },
+  "해외 유통이나 브랜드 협업도 문의할 수 있나요?": {
+    "en": "Can I inquire about international distribution or brand collaboration?",
+    "zh": "可以咨询海外流通或品牌合作吗？",
+    "ja": "海外流通やブランド協業についても問い合わせできますか？"
+  },
+  "현지 파트너와 새로운 사업 가능성을 모색합니다.": {
+    "en": "Explore new business opportunities with local partners.",
+    "zh": "与本地合作伙伴探索新商机。",
+    "ja": "現地パートナーと新たな事業の可能性を探ります。"
+  },
+  "기초 스킨케어를 촉촉하게 마무리하는 데일리 크림.": {
+    "en": "Daily cream for a moisturizing finish to basic skincare.",
+    "zh": "为基础护肤提供保湿收尾的日常面霜。",
+    "ja": "基本のスキンケアをしっとり仕上げるデイリークリーム。"
+  },
+  "오드벨 화이트닝 톤업 선크림 제품 및 유통 문의.": {
+    "en": "O'DEBELL Whitening Tone-up Sun Cream product and distribution inquiries.",
+    "zh": "O'DEBELL 亮肤调色防晒霜产品与流通咨询。",
+    "ja": "O'DEBELL ホワイトニングトーンアップサンクリームの製品・流通のお問い合わせ。"
+  },
+  "패드 형태로 일상적인 사용 편의성을 고려했습니다.": {
+    "en": "The pad format is designed for convenient daily use.",
+    "zh": "棉片形态兼顾日常使用的便利性。",
+    "ja": "パッド形状で日常の使いやすさを考慮しています。"
+  },
+  "피부 상태에 맞춘 일상의 관리 루틴을 제안합니다.": {
+    "en": "We suggest a daily care routine suited to your skin condition.",
+    "zh": "推荐适合肌肤状态的日常护理习惯。",
+    "ja": "肌の状態に合わせた毎日のケアルーティンを提案します。"
+  },
+  "데일리해빗과 오드벨의 제품을 브랜드별로 확인하세요.": {
+    "en": "Explore daily.habit., O'DEBELL and ASKRÁ products by brand.",
+    "zh": "按品牌查看 daily.habit.、O'DEBELL 与 ASKRÁ 产品。",
+    "ja": "daily.habit.、O'DEBELL、ASKRÁ の製品をブランド別にご覧ください。"
+  },
+  "브랜드 협업, 유통 및 사업 제안까지 문의해주세요.": {
+    "en": "Contact us about brand collaboration, distribution and business proposals.",
+    "zh": "欢迎咨询品牌合作、流通及商务提案。",
+    "ja": "ブランド協業、流通、事業提案までお問い合わせください。"
+  },
+  "새로운 브랜드 및 제품의 가능성을 함께 검토합니다.": {
+    "en": "Explore possibilities for new brands and products together.",
+    "zh": "共同探索新品牌及产品的可能性。",
+    "ja": "新たなブランド・製品の可能性を共に検討します。"
+  },
+  "오드벨 네롤리 카밍 토너 패드 제품 및 유통 문의.": {
+    "en": "O'DEBELL Neroli Calming Toner Pad product and distribution inquiries.",
+    "zh": "O'DEBELL 橙花舒缓爽肤棉片产品与流通咨询。",
+    "ja": "O'DEBELL ネロリカーミングトナーパッドの製品・流通のお問い合わせ。"
+  },
+  "오드벨 피토 뮤신 리페어 크림 제품 및 유통 문의.": {
+    "en": "O'DEBELL Phyto Mucin Repair Cream product and distribution inquiries.",
+    "zh": "O'DEBELL 植物黏蛋白修护面霜产品与流通咨询。",
+    "ja": "O'DEBELL フィトムチンリペアクリームの製品・流通のお問い合わせ。"
+  },
+  "일상의 기초 스킨케어에 추가하는 마스크 제품입니다.": {
+    "en": "A mask product to add to your basic daily skincare.",
+    "zh": "为日常基础护肤增添的面膜产品。",
+    "ja": "毎日の基本スキンケアに加えるマスク製品です。"
+  },
+  "제품 입점·공동구매·유통 제휴는 어떻게 문의하나요?": {
+    "en": "How do I inquire about retail placement, group purchasing or distribution partnerships?",
+    "zh": "如何咨询入驻、团购、流通合作？",
+    "ja": "製品の出店・共同購入・流通提携はどう問い合わせますか？"
+  },
+  "제품과 브랜드의 특성에 맞는 판매 채널을 구성하고,": {
+    "en": "Develop sales channels suited to product and brand characteristics,",
+    "zh": "构建符合产品与品牌特点的销售渠道，",
+    "ja": "製品とブランドの特性に合った販売チャネルを構成し、"
+  },
+  "필수 항목을 입력한 뒤 제휴 제안을 접수해 주세요.": {
+    "en": "Complete the required fields to submit your partnership proposal.",
+    "zh": "填写必填项后提交合作提案。",
+    "ja": "必須項目を入力して提携提案を送信してください。"
+  },
+  "낮 시간 피부 관리 루틴에 더하는 선케어 제품입니다.": {
+    "en": "A sun care product for daytime skincare routines.",
+    "zh": "融入日间肌肤护理的防晒产品。",
+    "ja": "日中のスキンケアルーティンに加えるサンケア製品です。"
+  },
+  "데일리해빗과 오드벨의 제품별 특성과 고객 경험에 맞춰": {
+    "en": "Based on the product characteristics and customer experiences of daily.habit. and O'DEBELL,",
+    "zh": "结合 daily.habit. 与 O'DEBELL 各产品特点及客户体验，",
+    "ja": "daily.habit. と O'DEBELL の製品特性・顧客体験に合わせて"
+  },
+  "마스크를 활용한 별도의 피부 관리 시간을 제안합니다.": {
+    "en": "We suggest dedicated skincare time with a mask.",
+    "zh": "推荐利用面膜安排专属肌肤护理时间。",
+    "ja": "マスクを活用した特別なスキンケア時間を提案します。"
+  },
+  "엑스트라버진 올리브오일 식물성 캡슐 제품 연출 이미지": {
+    "en": "Extra Virgin Olive Oil Plant-Based Capsules product styling image",
+    "zh": "特级初榨橄榄油植物胶囊产品场景图",
+    "ja": "エキストラバージンオリーブオイル植物性カプセル製品イメージ画像"
+  },
+  "각 채널에 적합한 제품 정보와 판매 경험을 구성합니다.": {
+    "en": "Develop product information and sales experiences suited to each channel.",
+    "zh": "构建适合各渠道的产品信息与销售体验。",
+    "ja": "各チャネルに適した製品情報・販売体験を構成します。"
+  },
+  "단품 또는 스킨케어 라인업을 함께 제안할 수 있습니다.": {
+    "en": "Products can be offered individually or as a skincare lineup.",
+    "zh": "可单品或以护肤系列进行提案。",
+    "ja": "単品またはスキンケアラインアップとして提案できます。"
+  },
+  "데일리해빗 일본 시장 제안은 현지화, 제품별 포지셔닝,": {
+    "en": "The daily.habit. Japan market proposal focuses on localization, product positioning,",
+    "zh": "daily.habit. 日本市场提案以本地化、各产品定位，",
+    "ja": "daily.habit. の日本市場提案はローカライズ、製品別ポジショニング、"
+  },
+  "매일의 스킨케어에 촉촉함을 더하는 산양유 단백질 앰플.": {
+    "en": "Goat Milk Protein Ampoule for daily skincare moisture.",
+    "zh": "为每日护肤增添水分的山羊乳蛋白精华液。",
+    "ja": "毎日のスキンケアにうるおいを加えるヤギ乳プロテインアンプル。"
+  },
+  "수입·판매 및 유통 파트너와의 협업 기회를 모색합니다.": {
+    "en": "Explore collaboration with import, sales and distribution partners.",
+    "zh": "探索与进口、销售及流通伙伴的合作机会。",
+    "ja": "輸入・販売・流通パートナーとの協業機会を探ります。"
+  },
+  "일상의 피부 관리 루틴에 맞춘 크림 제품을 제안합니다.": {
+    "en": "We offer creams suited to everyday skincare routines.",
+    "zh": "提供适合日常护肤习惯的面霜产品。",
+    "ja": "毎日のスキンケアルーティンに合ったクリーム製品を提案します。"
+  },
+  "파트너와 함께 지속 가능한 성장의 기회를 만들어갑니다.": {
+    "en": "Create opportunities for sustainable growth with partners.",
+    "zh": "与合作伙伴共同创造可持续增长的机会。",
+    "ja": "パートナーと持続可能な成長の機会をつくります。"
+  },
+  "AM INTERNATIONAL 로고 사이니지 연출 이미지": {
+    "en": "AM INTERNATIONAL logo signage styling",
+    "zh": "AM INTERNATIONAL 标志招牌场景",
+    "ja": "AM INTERNATIONAL ロゴサインのイメージ"
+  },
+  "기초 제품과 함께 스킨케어 라인업을 구성할 수 있습니다.": {
+    "en": "Build a skincare lineup with basic skincare products.",
+    "zh": "可搭配基础产品构建护肤系列。",
+    "ja": "基本製品と合わせてスキンケアラインアップを構成できます。"
+  },
+  "오드벨 글로우 스킨핏 콜라겐 마스크 제품 및 유통 문의.": {
+    "en": "O'DEBELL Glow Skinfit Collagen Mask product and distribution inquiries.",
+    "zh": "O'DEBELL 焕亮贴肤胶原蛋白面膜产品与流通咨询。",
+    "ja": "O'DEBELL グロウスキンフィットコラーゲンマスクの製品・流通のお問い合わせ。"
+  },
+  "온라인 테스트 판매를 중심으로 준비하는 사업 방향입니다.": {
+    "en": "and online test sales as key business directions.",
+    "zh": "及线上测试销售为主要业务方向。",
+    "ja": "オンラインでのテスト販売を中心に準備しています。"
+  },
+  "글로우 스킨핏 콜라겐 마스크는 매일의 기초 케어와는 별도로": {
+    "en": "Glow Skinfit Collagen Mask is a separate step from daily basic care",
+    "zh": "焕亮贴肤胶原蛋白面膜独立于每日基础护理，",
+    "ja": "グロウスキンフィットコラーゲンマスクは毎日の基本ケアとは別に"
+  },
+  "사업의 목적과 협력 방향에 맞는 제휴 분야를 선택해주세요.": {
+    "en": "Please select the partnership area that suits your business objectives.",
+    "zh": "请选择适合业务目标与合作方向的合作领域。",
+    "ja": "事業目的と協力の方向性に合う提携分野を選択してください。"
+  },
+  "오드벨 앰플, 크림과 함께 라인업으로 소개할 수 있습니다.": {
+    "en": "Can be introduced as a lineup with O'DEBELL ampoules and creams.",
+    "zh": "可与 O'DEBELL 精华液、面霜组成系列介绍。",
+    "ja": "O'DEBELL のアンプル・クリームとラインアップでご紹介できます。"
+  },
+  "제품 공급, 국내외 입점 및 유통 파트너십을 제안해주세요.": {
+    "en": "Propose product supply, retail placement and domestic or international distribution partnerships.",
+    "zh": "欢迎提出产品供应、国内外入驻及流通合作。",
+    "ja": "製品供給、国内外の出店・流通パートナーシップをご提案ください。"
+  },
+  "제품, 브랜드 협업 및 사업 제휴 관련 문의를 안내합니다.": {
+    "en": "Inquiries about products, brand collaboration and business partnerships.",
+    "zh": "提供产品、品牌合作与商务合作咨询。",
+    "ja": "製品、ブランド協業・事業提携に関するお問い合わせをご案内します。"
+  },
+  "제품별 특성과 활용 상황에 맞는 핵심 메시지를 구성합니다.": {
+    "en": "Develop key messages for each product's characteristics and use cases.",
+    "zh": "根据各产品特点与使用场景构建核心信息。",
+    "ja": "製品の特性・利用シーンに合ったキーメッセージを構成します。"
+  },
+  "고객 반응과 시장 변화에 맞춰 브랜드의 방향을 고도화합니다.": {
+    "en": "Advance brand direction in response to customer feedback and market changes.",
+    "zh": "根据客户反馈与市场变化优化品牌方向。",
+    "ja": "顧客の反応と市場の変化に合わせてブランドの方向性を高度化します。"
+  },
+  "기업 소개 | 에이엠인터내셔널 AM INTERNATIONAL": {
+    "en": "About Us | AM INTERNATIONAL",
+    "zh": "公司介绍 | AM INTERNATIONAL",
+    "ja": "会社紹介 | AM INTERNATIONAL"
+  },
+  "더블컷 에스 | 데일리해빗 · AM INTERNATIONAL": {
+    "en": "DOUBLE CUT S | daily.habit. · AM INTERNATIONAL",
+    "zh": "DOUBLE CUT S | daily.habit. · AM INTERNATIONAL",
+    "ja": "ダブルカット S | daily.habit. · AM INTERNATIONAL"
+  },
+  "브랜드의 메시지가 실제 구매 경험으로 이어지도록 운영합니다.": {
+    "en": "Operate so that brand messages lead to actual purchase experiences.",
+    "zh": "让品牌信息转化为实际购买体验。",
+    "ja": "ブランドメッセージが実際の購入体験につながるよう運営します。"
+  },
+  "사업 소개 | 에이엠인터내셔널 AM INTERNATIONAL": {
+    "en": "Business | AM INTERNATIONAL",
+    "zh": "业务介绍 | AM INTERNATIONAL",
+    "ja": "事業紹介 | AM INTERNATIONAL"
+  },
+  "사업 제휴 | 에이엠인터내셔널 AM INTERNATIONAL": {
+    "en": "Partnership | AM INTERNATIONAL",
+    "zh": "商务合作 | AM INTERNATIONAL",
+    "ja": "事業提携 | AM INTERNATIONAL"
+  },
+  "세안 후 기초 케어를 시작할 때 사용하는 패드형 제품입니다.": {
+    "en": "A pad-format product used to begin basic skincare after cleansing.",
+    "zh": "洁面后开始基础护理时使用的棉片型产品。",
+    "ja": "洗顔後、基本ケアを始める際に使用するパッド型製品です。"
+  },
+  "알파시클로덱스트린 3,500mg을 한 포에 담은 제품입니다.": {
+    "en": "Each stick contains 3,500 mg of alpha-cyclodextrin.",
+    "zh": "每条含3,500mg α-环糊精。",
+    "ja": "α-シクロデキストリン3,500mgを1包に配合した製品です。"
+  },
+  "언어, 패키지 표시 및 제품 커뮤니케이션 방향을 검토합니다.": {
+    "en": "Review language, package labeling and product communication.",
+    "zh": "评估语言、包装标示与产品沟通方向。",
+    "ja": "言語・パッケージ表示・製品コミュニケーションの方向性を検討します。"
+  },
+  "오시는 길 | 에이엠인터내셔널 AM INTERNATIONAL": {
+    "en": "Directions | AM INTERNATIONAL",
+    "zh": "来访路线 | AM INTERNATIONAL",
+    "ja": "アクセス | AM INTERNATIONAL"
+  },
+  "제품 이미지와 시각 콘텐츠를 통해 제품의 특징을 전달합니다.": {
+    "en": "Convey product features through imagery and visual content.",
+    "zh": "通过产品图片及视觉内容传达产品特点。",
+    "ja": "製品画像とビジュアルコンテンツで製品の特徴を伝えます。"
+  },
+  "판매 파트너와 콘텐츠 기획 및 제품 소개 방향을 협의합니다.": {
+    "en": "Discuss content planning and product presentation with sales partners.",
+    "zh": "与销售合作商协商内容策划及产品介绍方向。",
+    "ja": "販売パートナーとコンテンツ企画・製品紹介の方向性を協議します。"
+  },
+  "고객의 관심과 라이프스타일에 맞는 제품을 선별하고 소개합니다.": {
+    "en": "Curate and introduce products that suit customers' interests and lifestyles.",
+    "zh": "精选并介绍符合客户兴趣与生活方式的产品。",
+    "ja": "顧客の関心とライフスタイルに合った製品を選び、ご紹介します。"
+  },
+  "글로벌 사업 | 에이엠인터내셔널 AM INTERNATIONAL": {
+    "en": "Global Business | AM INTERNATIONAL",
+    "zh": "全球业务 | AM INTERNATIONAL",
+    "ja": "グローバル事業 | AM INTERNATIONAL"
+  },
+  "운영 브랜드 | 에이엠인터내셔널 AM INTERNATIONAL": {
+    "en": "Our Brands | AM INTERNATIONAL",
+    "zh": "运营品牌 | AM INTERNATIONAL",
+    "ja": "運営ブランド | AM INTERNATIONAL"
+  },
+  "제조업, 도매 및 소매업 · 화장품 제조업, 상품 종합 도매업": {
+    "en": "Manufacturing, wholesale and retail · Cosmetics manufacturing, general merchandise wholesale",
+    "zh": "制造业、批发及零售业 · 化妆品制造、综合商品批发",
+    "ja": "製造業、卸売・小売業 · 化粧品製造、総合商品卸売"
+  },
+  "토너 패드와 앰플 등 오드벨 제품과 함께 구성할 수 있습니다.": {
+    "en": "Can be combined with O'DEBELL toner pads, ampoules and other products.",
+    "zh": "可搭配 O'DEBELL 爽肤棉片、精华液等产品。",
+    "ja": "O'DEBELL のトナーパッドやアンプルなどと組み合わせることができます。"
+  },
+  "고객 반응을 살펴 제품 정보와 콘텐츠, 구매 경험을 개선합니다.": {
+    "en": "Improve product information, content and purchase experiences based on customer feedback.",
+    "zh": "结合客户反馈优化产品信息、内容及购买体验。",
+    "ja": "顧客の反応を踏まえ、製品情報・コンテンツ・購入体験を改善します。"
+  },
+  "국가별 소비 환경과 고객 특성, 판매 채널의 구조를 검토합니다.": {
+    "en": "Review consumer environments, customer characteristics and sales channel structures by country.",
+    "zh": "评估各国消费环境、客户特点及销售渠道结构。",
+    "ja": "国別の消費環境・顧客特性・販売チャネルの構造を検討します。"
+  },
+  "국내 브랜드 운영 경험을 바탕으로 해외 시장의 특성을 이해하고,": {
+    "en": "Understand overseas markets using domestic brand management experience,",
+    "zh": "基于国内品牌运营经验了解海外市场特点，",
+    "ja": "国内でのブランド運営経験を基に海外市場の特性を理解し、"
+  },
+  "다양한 피부 관리의 순간에 맞춰 편안한 사용 경험을 제안합니다.": {
+    "en": "We offer a comfortable experience for various moments of skincare.",
+    "zh": "为不同护肤时刻带来舒适的使用体验。",
+    "ja": "さまざまなスキンケアシーンに合わせ、快適な使用体験を提案します。"
+  },
+  "산양유 단백질 앰플 | 오드벨 · AM INTERNATIONAL": {
+    "en": "Goat Milk Protein Ampoule | O'DEBELL · AM INTERNATIONAL",
+    "zh": "山羊乳蛋白精华液 | O'DEBELL · AM INTERNATIONAL",
+    "ja": "ヤギ乳プロテインアンプル | O'DEBELL · AM INTERNATIONAL"
+  },
+  "앰플, 크림 등 기초 제품과 함께 라인업을 구성할 수 있습니다.": {
+    "en": "Can be combined with ampoules, creams and other basic products to form a lineup.",
+    "zh": "可搭配精华液、面霜等基础产品构成系列。",
+    "ja": "アンプル、クリームなどの基本製品とラインアップを構成できます。"
+  },
+  "앰플을 중심으로 크림 등 다른 기초 제품을 함께 구성할 수 있어": {
+    "en": "An ampoule can be combined with creams and other basic products,",
+    "zh": "以精华液为核心可搭配面霜等其他基础产品，",
+    "ja": "アンプルを中心にクリームなどの基本製品を組み合わせられるため"
+  },
+  "정확한 차단 지수와 사용 방법은 공식 제품 표시를 확인해주세요.": {
+    "en": "Please check the official product label for exact SPF and directions.",
+    "zh": "具体防晒指数及使用方法请查看官方产品标签。",
+    "ja": "正確な紫外線防止指数と使用方法は公式製品表示をご確認ください。"
+  },
+  "제품 기획부터 브랜드 아이덴티티, 콘텐츠, 판매 전략까지 연결해": {
+    "en": "Connect product planning, brand identity, content and sales strategy",
+    "zh": "连接产品策划、品牌识别、内容及销售战略，",
+    "ja": "製品企画からブランドアイデンティティ、コンテンツ、販売戦略までつなぎ"
+  },
+  "제품의 성격과 고객의 구매 경험에 맞는 판매 채널을 구성합니다.": {
+    "en": "Develop sales channels aligned with products and customer purchase experiences.",
+    "zh": "构建匹配产品性质与客户购买体验的销售渠道。",
+    "ja": "製品の性格と顧客の購入体験に合う販売チャネルを構成します。"
+  },
+  "콘텐츠 커머스 | 에이엠인터내셔널 AM INTERNATIONAL": {
+    "en": "Content Commerce | AM INTERNATIONAL",
+    "zh": "内容电商 | AM INTERNATIONAL",
+    "ja": "コンテンツコマース | AM INTERNATIONAL"
+  },
+  "콘텐츠와 판매 채널을 연결하며 브랜드별 운영 환경을 구축합니다.": {
+    "en": "Connect content with sales channels and build brand-specific operating environments.",
+    "zh": "连接内容与销售渠道，构建各品牌运营环境。",
+    "ja": "コンテンツと販売チャネルをつなぎ、ブランド別の運営環境を構築します。"
+  },
+  "토너 패드 또는 크림과 함께 일상의 케어를 구성할 수 있습니다.": {
+    "en": "Build daily care with toner pads or creams.",
+    "zh": "可搭配爽肤棉片或面霜构建日常护理。",
+    "ja": "トナーパッドやクリームと合わせて毎日のケアを構成できます。"
+  },
+  "판매 및 유통 | 에이엠인터내셔널 AM INTERNATIONAL": {
+    "en": "Sales & Distribution | AM INTERNATIONAL",
+    "zh": "销售与流通 | AM INTERNATIONAL",
+    "ja": "販売・流通 | AM INTERNATIONAL"
+  },
+  "현지 온라인 판매 채널과 초기 진출 방식의 가능성을 살펴봅니다.": {
+    "en": "Explore local online sales channels and initial market entry possibilities.",
+    "zh": "探索本地线上销售渠道及初期市场进入方式。",
+    "ja": "現地オンライン販売チャネルと初期進出方法の可能性を検討します。"
+  },
+  "현지 파트너와의 협력 및 판매에 필요한 조건을 함께 논의합니다.": {
+    "en": "Discuss local partnerships and conditions needed for sales.",
+    "zh": "共同讨论本地伙伴协作及销售所需条件。",
+    "ja": "現地パートナーとの協力や販売に必要な条件を協議します。"
+  },
+  "제품 소개, 온라인 판매 환경 및 파트너 협력 방향을 구성합니다.": {
+    "en": "Develop product presentation, online sales environments and partner collaboration.",
+    "zh": "构建产品介绍、线上销售环境及伙伴合作方向。",
+    "ja": "製品紹介・オンライン販売環境・パートナー協力の方向性を構成します。"
+  },
+  "제품 소개, 콘텐츠 커머스 및 공동구매 분야의 협업을 기다립니다.": {
+    "en": "We welcome collaboration in product presentation, content commerce and group purchasing.",
+    "zh": "欢迎产品介绍、内容电商及团购领域的合作。",
+    "ja": "製品紹介、コンテンツコマース、共同購入分野の協業をお待ちしています。"
+  },
+  "제품과 고객, 시장의 수요를 살펴보고 새로운 가능성을 발굴합니다.": {
+    "en": "Review product, customer and market demand to identify new possibilities.",
+    "zh": "了解产品、客户与市场需求，发掘新机遇。",
+    "ja": "製品・顧客・市場の需要を確認し、新たな可能性を発掘します。"
+  },
+  "제품의 특성과 브랜드의 분위기를 전달하는 실제 제품 비주얼입니다.": {
+    "en": "Actual product visuals conveying product characteristics and brand mood.",
+    "zh": "传达产品特点与品牌氛围的实际产品视觉。",
+    "ja": "製品特性とブランドの雰囲気を伝える実際の製品ビジュアルです。"
+  },
+  "화이트닝 톤업 선크림 | 오드벨 · AM INTERNATIONAL": {
+    "en": "Whitening Tone-up Sun Cream | O'DEBELL · AM INTERNATIONAL",
+    "zh": "亮肤调色防晒霜 | O'DEBELL · AM INTERNATIONAL",
+    "ja": "ホワイトニングトーンアップサンクリーム | O'DEBELL · AM INTERNATIONAL"
+  },
+  "네롤리 카밍 토너 패드 | 오드벨 · AM INTERNATIONAL": {
+    "en": "Neroli Calming Toner Pad | O'DEBELL · AM INTERNATIONAL",
+    "zh": "橙花舒缓爽肤棉片 | O'DEBELL · AM INTERNATIONAL",
+    "ja": "ネロリカーミングトナーパッド | O'DEBELL · AM INTERNATIONAL"
+  },
+  "이후 앰플과 크림으로 이어지는 오드벨의 스킨케어 루틴을 제안합니다.": {
+    "en": "Follow with ampoule and cream in the O'DEBELL skincare routine.",
+    "zh": "随后搭配精华液与面霜完成 O'DEBELL 护肤程序。",
+    "ja": "その後アンプル・クリームへと続く O'DEBELL のスキンケアルーティンを提案します。"
+  },
+  "제품 구성과 브랜드의 방향을 정립해 일관된 고객 경험을 설계합니다.": {
+    "en": "Define product composition and brand direction to design a consistent customer experience.",
+    "zh": "明确产品组合与品牌方向，设计一致的客户体验。",
+    "ja": "製品構成・ブランドの方向性を定め、一貫した顧客体験を設計します。"
+  },
+  "제품별 세부 표시사항 및 유통 조건은 제휴 문의를 통해 안내합니다.": {
+    "en": "Specific product labeling and distribution terms are available through partnership inquiries.",
+    "zh": "具体产品标签及流通条件可通过合作咨询了解。",
+    "ja": "製品別の詳細表示・流通条件は提携のお問い合わせにてご案内します。"
+  },
+  "피부 관리를 위한 시간을 마련할 때 선택할 수 있는 마스크팩입니다.": {
+    "en": "A face mask for moments dedicated to skincare.",
+    "zh": "适合专属肌肤护理时间的面膜。",
+    "ja": "肌のケア時間を設けるときに選べるフェイスマスクです。"
+  },
+  "피토 뮤신 리페어 크림 | 오드벨 · AM INTERNATIONAL": {
+    "en": "Phyto Mucin Repair Cream | O'DEBELL · AM INTERNATIONAL",
+    "zh": "植物黏蛋白修护面霜 | O'DEBELL · AM INTERNATIONAL",
+    "ja": "フィトムチンリペアクリーム | O'DEBELL · AM INTERNATIONAL"
+  },
+  "현지 고객의 생활 방식에 맞는 제품 구성과 소개 방향을 검토합니다.": {
+    "en": "Review product composition and presentation to suit local customer lifestyles.",
+    "zh": "评估适合本地客户生活方式的产品组合与介绍方向。",
+    "ja": "現地顧客のライフスタイルに合う製品構成・紹介方向を検討します。"
+  },
+  "현지 수입·판매 사업자 및 유통 파트너와의 협업 기회를 발굴합니다.": {
+    "en": "Identify collaboration opportunities with local importers, sellers and distribution partners.",
+    "zh": "发掘与本地进口商、销售商及流通伙伴的合作机会。",
+    "ja": "現地の輸入・販売事業者、流通パートナーとの協業機会を発掘します。"
+  },
+  "브랜드 소식과 제품 정보, 활용 콘텐츠를 바탕으로 고객과 소통합니다.": {
+    "en": "Communicate with customers through brand news, product information and usage content.",
+    "zh": "通过品牌动态、产品信息与使用内容和客户沟通。",
+    "ja": "ブランドニュース、製品情報、活用コンテンツを通じて顧客とコミュニケーションを取ります。"
+  },
+  "서로 다른 일상의 가치를 담은 에이엠인터내셔널의 브랜드를 소개합니다.": {
+    "en": "Introducing AM INTERNATIONAL brands that embody different everyday values.",
+    "zh": "介绍 AM INTERNATIONAL 蕴含不同日常价值的品牌。",
+    "ja": "異なる日常の価値を持つ AM INTERNATIONAL のブランドをご紹介します。"
+  },
+  "압착 올리브유 100%를 식물성 캡슐에 담은 데일리 오일 제품입니다.": {
+    "en": "A daily oil product with 100% pressed olive oil in plant-based capsules.",
+    "zh": "将100%压榨橄榄油装入植物胶囊的日常油品。",
+    "ja": "圧搾オリーブ油100%を植物性カプセルに入れたデイリーオイル製品です。"
+  },
+  "에이엠인터내셔널은 브랜드와 제품의 가능성을 넓혀갈 파트너를 찾습니다.": {
+    "en": "AM INTERNATIONAL seeks partners to expand brand and product opportunities.",
+    "zh": "AM INTERNATIONAL 寻找共同拓展品牌与产品潜力的伙伴。",
+    "ja": "AM INTERNATIONAL はブランド・製品の可能性を広げるパートナーを探しています。"
+  },
+  "제품 콘셉트와 패키지, 비주얼 콘텐츠, 판매 채널에 이르는 각 요소가": {
+    "en": "Each element from product concept and packaging to visual content and sales channels",
+    "zh": "从产品理念、包装到视觉内容与销售渠道的各个要素，",
+    "ja": "製品コンセプト、パッケージ、ビジュアルコンテンツ、販売チャネルに至る各要素が"
+  },
+  "간편한 제품 구성과 일상적인 사용 경험을 중심으로 브랜드를 운영합니다.": {
+    "en": "Manage brands around convenient product formats and everyday use experiences.",
+    "zh": "围绕便捷产品构成与日常使用体验运营品牌。",
+    "ja": "手軽な製品構成と日常の使用体験を中心にブランドを運営します。"
+  },
+  "검증된 제품과 채널을 바탕으로 국내외 시장 확장의 가능성을 모색합니다.": {
+    "en": "Explore domestic and international expansion based on established products and channels.",
+    "zh": "基于已验证的产品与渠道探索国内外市场拓展机会。",
+    "ja": "実績のある製品・チャネルを基に国内外の市場拡大を模索します。"
+  },
+  "네롤리 카밍 토너 패드는 스킨케어의 시작을 위한 패드 형태 제품입니다.": {
+    "en": "Neroli Calming Toner Pad is a pad-format product for the start of skincare.",
+    "zh": "橙花舒缓爽肤棉片是用于护肤初始阶段的棉片型产品。",
+    "ja": "ネロリカーミングトナーパッドはスキンケアの始めに使うパッド型製品です。"
+  },
+  "브랜드 개발 및 운영 | 에이엠인터내셔널 AM INTERNATIONAL": {
+    "en": "Brand Development & Management | AM INTERNATIONAL",
+    "zh": "品牌开发与运营 | AM INTERNATIONAL",
+    "ja": "ブランド開発・運営 | AM INTERNATIONAL"
+  },
+  "오일을 병으로 휴대하는 대신 간편하게 챙길 수 있는 형태로 제안합니다.": {
+    "en": "A convenient alternative to carrying olive oil in a bottle.",
+    "zh": "作为携带瓶装橄榄油之外的便捷选择。",
+    "ja": "ボトルで持ち歩く代わりに手軽に取り入れられるオイル形状を提案します。"
+  },
+  "해외 수입·유통, 브랜드 현지화 및 시장 진출 관련 제안을 기다립니다.": {
+    "en": "We welcome proposals for overseas import and distribution, brand localization and market entry.",
+    "zh": "欢迎海外进口流通、品牌本地化及市场进入相关提案。",
+    "ja": "海外輸入・流通、ブランドローカライズ、市場進出に関するご提案をお待ちしています。"
+  },
+  "희망 제휴 분야, 판매 채널, 대상 시장 등 제안 내용을 작성해주세요.": {
+    "en": "Describe the desired partnership area, sales channels, target market and proposal.",
+    "zh": "请填写希望合作领域、销售渠道、目标市场等提案内容。",
+    "ja": "希望する提携分野、販売チャネル、対象市場などの提案内容をご記入ください。"
+  },
+  "글로우 스킨핏 콜라겐 마스크 | 오드벨 · AM INTERNATIONAL": {
+    "en": "Glow Skinfit Collagen Mask | O'DEBELL · AM INTERNATIONAL",
+    "zh": "焕亮贴肤胶原蛋白面膜 | O'DEBELL · AM INTERNATIONAL",
+    "ja": "グロウスキンフィットコラーゲンマスク | O'DEBELL · AM INTERNATIONAL"
+  },
+  "서로 다른 고객의 생활 방식과 제품 경험을 중심으로 브랜드를 운영합니다.": {
+    "en": "Manage brands around different customer lifestyles and product experiences.",
+    "zh": "围绕不同客户的生活方式与产品体验运营品牌。",
+    "ja": "異なる顧客のライフスタイルと製品体験を中心にブランドを運営します。"
+  },
+  "오드벨 O'DEBELL | 에이엠인터내셔널 AM INTERNATIONAL": {
+    "en": "O'DEBELL | AM INTERNATIONAL",
+    "zh": "O'DEBELL | AM INTERNATIONAL",
+    "ja": "O'DEBELL | AM INTERNATIONAL"
+  },
+  "피츠 알파 CD 3500 | 데일리해빗 · AM INTERNATIONAL": {
+    "en": "FITS ALPHA CD 3500 | daily.habit. · AM INTERNATIONAL",
+    "zh": "FITS ALPHA CD 3500 | daily.habit. · AM INTERNATIONAL",
+    "ja": "FITS ALPHA CD 3500 | daily.habit. · AM INTERNATIONAL"
+  },
+  "에이엠인터내셔널 제품 유통, 입점, 브랜드 협업 및 해외 사업 제휴 안내.": {
+    "en": "AM INTERNATIONAL product distribution, retail placement, brand collaboration and international partnership information.",
+    "zh": "AM INTERNATIONAL 产品流通、入驻、品牌合作及海外商务合作指南。",
+    "ja": "AM INTERNATIONAL の製品流通・出店・ブランド協業・海外事業提携のご案内。"
+  },
+  "온라인몰부터 오프라인 판매처까지 채널의 특성을 고려한 협력을 제안해주세요.": {
+    "en": "Propose collaboration that considers channel characteristics from online stores to offline outlets.",
+    "zh": "欢迎结合线上商城至线下销售渠道特点提出合作。",
+    "ja": "オンラインストアからオフライン販売先まで、チャネルの特性を考慮したご提案をお寄せください。"
+  },
+  "제품 기획과 브랜드 운영, 콘텐츠 커머스, 국내외 판매 채널을 연결합니다.": {
+    "en": "Connect product planning, brand management, content commerce and domestic and international sales channels.",
+    "zh": "连接产品策划、品牌运营、内容电商与国内外销售渠道。",
+    "ja": "製品企画・ブランド運営・コンテンツコマース・国内外販売チャネルをつなぎます。"
+  },
+  "제품 문의 · 협업 문의 | 에이엠인터내셔널 AM INTERNATIONAL": {
+    "en": "Product & Partnership Inquiries | AM INTERNATIONAL",
+    "zh": "产品咨询与合作咨询 | AM INTERNATIONAL",
+    "ja": "製品・協業のお問い合わせ | AM INTERNATIONAL"
+  },
+  "피토 뮤신 리페어 크림은 피부에 보습감을 더하는 오드벨의 크림 제품입니다.": {
+    "en": "Phyto Mucin Repair Cream is an O'DEBELL cream that adds moisture to skin.",
+    "zh": "植物黏蛋白修护面霜是为肌肤增添保湿感的 O'DEBELL 面霜。",
+    "ja": "フィトムチンリペアクリームは肌にうるおいを加える O'DEBELL のクリーム製品です。"
+  },
+  "화이트닝 톤업 선크림은 낮 시간의 스킨케어를 마무리하는 선케어 제품입니다.": {
+    "en": "Whitening Tone-up Sun Cream is a sun care product for the final step of daytime skincare.",
+    "zh": "亮肤调色防晒霜是日间护肤最后步骤使用的防晒产品。",
+    "ja": "ホワイトニングトーンアップサンクリームは日中のスキンケアの仕上げに使うサンケア製品です。"
+  },
+  "국내 시장에서 쌓은 운영 경험을 바탕으로 새로운 시장의 가능성도 모색합니다.": {
+    "en": "We also explore new markets based on experience in the domestic market.",
+    "zh": "基于韩国市场运营经验探索新市场机会。",
+    "ja": "国内市場で培った運営経験を基に新たな市場の可能性も探ります。"
+  },
+  "시장과 고객에 맞는 제품을 발굴하고 브랜드의 방향과 포트폴리오를 설계합니다.": {
+    "en": "Discover products suited to markets and customers and design brand direction and portfolios.",
+    "zh": "发掘符合市场及客户需求的产品，规划品牌方向与组合。",
+    "ja": "市場と顧客に合う製品を発掘し、ブランドの方向性とポートフォリオを設計します。"
+  },
+  "에이엠인터내셔널 AM INTERNATIONAL | 브랜드 · 커머스 · 유통": {
+    "en": "AM INTERNATIONAL | Brands · Commerce · Distribution",
+    "zh": "AM INTERNATIONAL | 品牌 · 电商 · 流通",
+    "ja": "AM INTERNATIONAL | ブランド・コマース・流通"
+  },
+  "초기 반응 및 파트너 협의를 바탕으로 단계적 채널 확장 가능성을 검토합니다.": {
+    "en": "Review phased channel expansion based on initial feedback and partner discussions.",
+    "zh": "结合初期反馈与伙伴协商，评估分阶段渠道拓展机会。",
+    "ja": "初期反応とパートナー協議を基に段階的なチャネル拡大の可能性を検討します。"
+  },
+  "콘텐츠 커머스와 다양한 판매 채널을 통해 제품의 가치를 고객에게 전달합니다.": {
+    "en": "Deliver product value to customers through content commerce and diverse sales channels.",
+    "zh": "通过内容电商及多元销售渠道向客户传达产品价值。",
+    "ja": "コンテンツコマースと多様な販売チャネルで製品の価値を顧客に届けます。"
+  },
+  "공동구매, 콘텐츠 제작, 브랜드 간 협업 등 구체적인 사업 제안을 기다립니다.": {
+    "en": "We welcome specific proposals for group purchasing, content production and inter-brand collaboration.",
+    "zh": "欢迎团购、内容制作及跨品牌合作的具体提案。",
+    "ja": "共同購入、コンテンツ制作、ブランド間協業など具体的な事業提案をお待ちしています。"
+  },
+  "브랜드 개발, 콘텐츠 커머스, 판매 및 유통, 글로벌 사업 방향을 소개합니다.": {
+    "en": "Explore brand development, content commerce, sales and distribution and global business directions.",
+    "zh": "介绍品牌开发、内容电商、销售流通及全球业务方向。",
+    "ja": "ブランド開発、コンテンツコマース、販売・流通、グローバル事業の方向性をご紹介します。"
+  },
+  "제품에 대한 이해를 고객이 선택할 수 있는 콘텐츠와 구매 경험으로 연결합니다.": {
+    "en": "Turn product understanding into content and purchase experiences that customers can choose.",
+    "zh": "将产品理解转化为客户可选择的内容与购买体验。",
+    "ja": "製品理解を顧客が選べるコンテンツと購入体験へつなぎます。"
+  },
+  "제품의 특성과 판매 환경에 맞는 국내외 유통 및 입점 방안을 함께 검토합니다.": {
+    "en": "Review domestic and international distribution and retail options suited to products and sales environments.",
+    "zh": "共同评估符合产品特点与销售环境的国内外流通及入驻方案。",
+    "ja": "製品特性・販売環境に合う国内外の流通・出店方法を共に検討します。"
+  },
+  "토너를 패드에 담은 형태로 구성되어 기초 케어의 첫 단계에서 활용할 수 있으며,": {
+    "en": "Toner is infused into pads for use at the first stage of basic care,",
+    "zh": "将爽肤水融入棉片，可用于基础护理的第一步，",
+    "ja": "トナーをパッドに含ませた形状で、基本ケアの最初のステップに活用でき、"
+  },
+  "자사몰과 온라인 판매, 공동구매 등 브랜드별 특성에 맞는 판매 환경을 운영합니다.": {
+    "en": "Operate sales environments suited to brands, including official stores, online sales and group purchasing.",
+    "zh": "运营符合品牌特点的官方商城、线上销售及团购等销售环境。",
+    "ja": "公式ストア、オンライン販売、共同購入など、ブランドの特性に合う販売環境を運営します。"
+  },
+  "데일리해빗 daily.habit. | 에이엠인터내셔널 AM INTERNATIONAL": {
+    "en": "daily.habit. | AM INTERNATIONAL",
+    "zh": "daily.habit. | AM INTERNATIONAL",
+    "ja": "daily.habit. | AM INTERNATIONAL"
+  },
+  "브랜드가 지닌 가치와 제품의 특성을 바탕으로 새로운 고객 접점을 함께 만들어갑니다.": {
+    "en": "Create new customer touchpoints based on brand value and product characteristics.",
+    "zh": "基于品牌价值与产品特点共同创造新的客户接点。",
+    "ja": "ブランド価値・製品特性を基に新たな顧客接点を共につくります。"
+  },
+  "엑스트라버진 올리브오일 식물성 캡슐 | 데일리해빗 · AM INTERNATIONAL": {
+    "en": "Extra Virgin Olive Oil Plant-Based Capsules | daily.habit. · AM INTERNATIONAL",
+    "zh": "特级初榨橄榄油植物胶囊 | daily.habit. · AM INTERNATIONAL",
+    "ja": "エキストラバージンオリーブオイル植物性カプセル | daily.habit. · AM INTERNATIONAL"
+  },
+  "제품 이미지, SNS 콘텐츠, 제품 정보와 공동구매 등 다양한 고객 접점을 연결하여": {
+    "en": "Connect diverse customer touchpoints including product images, social media, product information and group purchasing",
+    "zh": "连接产品图片、社交媒体内容、产品信息与团购等多种客户接点，",
+    "ja": "製品画像、SNSコンテンツ、製品情報、共同購入など多様な顧客接点をつなぎ"
+  },
+  "현지 고객이 제품을 이해하기 쉬운 브랜드 메시지와 제품 정보의 구성 방향을 살피고,": {
+    "en": "Review brand messages and product information that local customers can readily understand,",
+    "zh": "评估便于本地客户理解的品牌信息及产品信息构成方向，",
+    "ja": "現地顧客が製品を理解しやすいブランドメッセージ・製品情報の構成方向を検討し、"
+  },
+  "국내에서 축적한 브랜드 운영 경험을 바탕으로 해외 시장의 새로운 가능성을 모색합니다.": {
+    "en": "Explore new possibilities in overseas markets based on domestic brand management experience.",
+    "zh": "基于在韩国积累的品牌运营经验探索海外市场的新机会。",
+    "ja": "国内で培ったブランド運営経験を基に海外市場の新たな可能性を探ります。"
+  },
+  "데일리 스틱과 올리브오일 캡슐 등 일상에 자연스럽게 더할 수 있는 제품을 소개합니다.": {
+    "en": "Introducing products that fit naturally into everyday life, such as daily sticks and olive oil capsules.",
+    "zh": "介绍便于融入日常生活的条装及橄榄油胶囊等产品。",
+    "ja": "デイリースティックやオリーブオイルカプセルなど、日常に自然に取り入れられる製品をご紹介します。"
+  },
+  "산양유 단백질 앰플은 세안 후 시작하는 기초 스킨케어에서 수분감을 더하는 제품입니다.": {
+    "en": "Goat Milk Protein Ampoule adds moisture to basic skincare beginning after cleansing.",
+    "zh": "山羊乳蛋白精华液为洁面后的基础护肤增添水分。",
+    "ja": "ヤギ乳プロテインアンプルは洗顔後の基本スキンケアでうるおいを加える製品です。"
+  },
+  "시장의 수요와 고객의 일상에 대한 이해를 바탕으로 제품과 브랜드의 방향을 설계합니다.": {
+    "en": "Design product and brand direction based on market demand and an understanding of everyday customer needs.",
+    "zh": "基于市场需求与对客户日常生活的理解设计产品及品牌方向。",
+    "ja": "市場の需要と顧客の日常への理解を基に製品・ブランドの方向性を設計します。"
+  },
+  "식생활과 체형 관리에 관심 있는 소비자의 일상에 맞춘 더블 관리 콘셉트의 제품입니다.": {
+    "en": "A dual-care concept product for consumers interested in eating habits and body management.",
+    "zh": "面向关注饮食习惯与体型管理消费者的双重管理理念产品。",
+    "ja": "食生活・体型管理に関心のある消費者の日常に合わせたダブルケアコンセプト製品です。"
+  },
+  "앰플이나 토너 패드 등 기초 제품으로 시작한 케어의 마무리 단계에 활용할 수 있으며,": {
+    "en": "Use at the final step of care that begins with basic products such as ampoules or toner pads,",
+    "zh": "可用于精华液、爽肤棉片等基础护理后的收尾步骤，",
+    "ja": "アンプルやトナーパッドなどの基本製品で始めたケアの仕上げに活用でき、"
+  },
+  "제품별 역할과 브랜드 포지셔닝을 정리하여 서로 연결되는 제품 포트폴리오를 구성합니다.": {
+    "en": "Define each product's role and brand positioning to build a connected product portfolio.",
+    "zh": "明确各产品角色与品牌定位，构建相互关联的产品组合。",
+    "ja": "製品別の役割とブランドポジショニングを整理し、つながりのある製品ポートフォリオを構成します。"
+  },
+  "앰플, 토너 패드, 마스크, 선크림, 크림으로 일상에 맞는 스킨케어 루틴을 제안합니다.": {
+    "en": "We offer ampoules, toner pads, masks, sun creams and creams for daily skincare routines.",
+    "zh": "通过精华液、爽肤棉片、面膜、防晒霜与面霜提供日常护肤程序。",
+    "ja": "アンプル、トナーパッド、マスク、サンクリーム、クリームで日常に合ったスキンケアルーティンを提案します。"
+  },
+  "좋은 제품을 발견하고, 고객에게 전달하며, 일상 속에서 선택되는 브랜드를 만들어갑니다.": {
+    "en": "We discover quality products, deliver them to customers and build brands chosen in everyday life.",
+    "zh": "发现优质产品，传递给客户，打造日常生活中被选择的品牌。",
+    "ja": "良い製品を見つけ、顧客に届け、日常で選ばれるブランドをつくります。"
+  },
+  "브랜드의 가능성을 발견하고 시장에서 지속적으로 성장할 수 있는 사업 구조를 만들어갑니다.": {
+    "en": "Discover brand potential and create business structures for sustainable market growth.",
+    "zh": "发掘品牌潜力，构建可在市场中持续增长的业务体系。",
+    "ja": "ブランドの可能性を見つけ、市場で継続的に成長する事業構造をつくります。"
+  },
+  "제품 카탈로그 | 데일리해빗 · 오드벨 | 에이엠인터내셔널 AM INTERNATIONAL": {
+    "en": "Product Catalog | daily.habit. · O'DEBELL · ASKRÁ | AM INTERNATIONAL",
+    "zh": "产品目录 | daily.habit. · O'DEBELL · ASKRÁ | AM INTERNATIONAL",
+    "ja": "製品カタログ | daily.habit. · O'DEBELL · ASKRÁ | AM INTERNATIONAL"
+  },
+  "좋은 제품이 고객에게 선택받기 위해서는 제품의 특성과 가치가 명확하게 전달되어야 합니다.": {
+    "en": "For quality products to be chosen by customers, their characteristics and value must be conveyed clearly.",
+    "zh": "要让优质产品获得客户青睐，必须清楚传达产品特点与价值。",
+    "ja": "良い製品が顧客に選ばれるには、製品の特性と価値が明確に伝わることが重要です。"
+  },
+  "고객의 관심과 일상에 맞는 제품을 선별하고, 제품에 대한 이해를 돕는 콘텐츠를 기획합니다.": {
+    "en": "Curate products that match customer interests and daily life and plan content that aids product understanding.",
+    "zh": "精选符合客户兴趣与日常生活的产品，策划帮助理解产品的内容。",
+    "ja": "顧客の関心と日常に合う製品を選び、製品理解を深めるコンテンツを企画します。"
+  },
+  "제품의 특성을 이해하기 쉬운 콘텐츠로 전달하고, 고객과의 소통을 구매 경험으로 연결합니다.": {
+    "en": "Convey product characteristics through clear content and connect customer communication to purchase experiences.",
+    "zh": "通过易于理解的内容传达产品特点，将客户沟通连接至购买体验。",
+    "ja": "製品の特性を分かりやすいコンテンツで伝え、顧客とのコミュニケーションを購入体験へつなぎます。"
+  },
+  "국가별 고객의 생활 방식, 소비 환경과 유통 구조를 고려해 제품의 시장 적합성을 검토합니다.": {
+    "en": "Review product-market fit considering local lifestyles, consumer environments and distribution structures.",
+    "zh": "考虑各国客户生活方式、消费环境及流通结构，评估产品市场适配性。",
+    "ja": "国別の顧客のライフスタイル、消費環境、流通構造を考慮し市場適合性を検討します。"
+  },
+  "브랜드마다 고유한 가치와 경쟁력을 갖출 수 있도록 제품 포트폴리오와 고객 경험을 구성합니다.": {
+    "en": "Build product portfolios and customer experiences so each brand has distinctive value and competitiveness.",
+    "zh": "构建产品组合与客户体验，使各品牌拥有独特价值与竞争力。",
+    "ja": "ブランドごとに独自の価値と競争力を持てるよう、製品ポートフォリオと顧客体験を構成します。"
+  },
+  "해외 시장의 고객 특성과 유통 환경을 고려하여 제품의 새로운 시장 진출 가능성을 검토합니다.": {
+    "en": "Assess new market entry opportunities considering overseas customers and distribution environments.",
+    "zh": "结合海外市场客户特点与流通环境评估产品进入新市场的机会。",
+    "ja": "海外市場の顧客特性・流通環境を考慮し、製品の新市場進出の可能性を検討します。"
+  },
+  "데일리해빗 웰니스 제품 3종과 오드벨 스킨케어 제품 5종의 제품 정보 및 유통 문의를 확인하세요.": {
+    "en": "Explore three daily.habit. wellness products, five O'DEBELL skincare products and two ASKRÁ olive oils.",
+    "zh": "查看3款 daily.habit. 健康生活产品、5款 O'DEBELL 护肤产品及2款 ASKRÁ 橄榄油的信息。",
+    "ja": "daily.habit. のウェルネス製品3種、O'DEBELL のスキンケア製品5種、ASKRÁ のオリーブオイル2種をご覧ください。"
+  },
+  "주식회사 에이엠인터내셔널 주소 및 위치 안내. 서울특별시 강남구 선릉로 704, 10층 640호.": {
+    "en": "AM International Co., Ltd. address and directions: Room 640, 10F, 704 Seolleung-ro, Gangnam-gu, Seoul, Korea.",
+    "zh": "AM International 公司地址及位置：韩国首尔特别市江南区宣陵路704号10层640室。",
+    "ja": "AM International Co., Ltd. の住所・アクセス：韓国ソウル特別市江南区宣陵路704、10階640号。"
+  },
+  "데일리해빗은 바쁜 일상 속에서도 자신만의 웰니스 루틴을 이어갈 수 있도록 간편한 제품을 제안합니다.": {
+    "en": "daily.habit. offers convenient products to maintain your own wellness routine even in busy everyday life.",
+    "zh": "daily.habit. 提供便捷产品，让人即使在忙碌日常中也能坚持个人健康生活习惯。",
+    "ja": "daily.habit. は忙しい日常でも自分らしいウェルネスルーティンを続けられる手軽な製品を提案します。"
+  },
+  "소비자의 생활 방식과 시장의 변화를 살피고, 고객이 필요로 하는 제품과 브랜드의 방향을 기획합니다.": {
+    "en": "Observe consumer lifestyles and market changes to plan products and brands customers need.",
+    "zh": "洞察消费者生活方式及市场变化，策划满足客户需求的产品与品牌方向。",
+    "ja": "消費者のライフスタイルと市場の変化を踏まえ、顧客が必要とする製品・ブランドの方向性を企画します。"
+  },
+  "에이엠인터내셔널 제품, 브랜드 협업, 공동구매, 입점 및 유통, 해외 사업 관련 문의를 접수합니다.": {
+    "en": "AM INTERNATIONAL accepts inquiries about products, brand collaboration, group purchasing, retail placement, distribution and international business.",
+    "zh": "AM INTERNATIONAL 接受产品、品牌合作、团购、入驻流通及海外业务咨询。",
+    "ja": "AM INTERNATIONAL は製品、ブランド協業、共同購入、出店・流通、海外事業に関するお問い合わせを受け付けます。"
+  },
+  "오드벨의 앰플과 크림으로 구성된 일상 루틴에 마스크 제품을 더해 다양한 스킨케어 경험을 제안합니다.": {
+    "en": "Add masks to the daily routine of O'DEBELL ampoules and creams for varied skincare experiences.",
+    "zh": "在 O'DEBELL 精华液与面霜组成的日常程序中加入面膜，提供多样护肤体验。",
+    "ja": "O'DEBELL のアンプル・クリームの日常ルーティンにマスクを加え、多様なスキンケア体験を提案します。"
+  },
+  "제품 기획부터 브랜드 아이덴티티, 콘텐츠, 판매 전략까지 연결해 일관된 브랜드 경험을 만들어갑니다.": {
+    "en": "Connect product planning, brand identity, content and sales strategies to create consistent brand experiences.",
+    "zh": "连接产品策划、品牌识别、内容与销售战略，打造一致的品牌体验。",
+    "ja": "製品企画からブランドアイデンティティ、コンテンツ、販売戦略までつなぎ、一貫したブランド体験をつくります。"
+  },
+  "제품과 브랜드의 특성에 맞는 판매 채널을 구성하고, 고객이 제품을 만날 수 있는 접점을 넓혀갑니다.": {
+    "en": "Build sales channels suited to product and brand characteristics and expand opportunities for customers to discover products.",
+    "zh": "构建符合产品与品牌特点的销售渠道，拓宽客户接触产品的机会。",
+    "ja": "製品・ブランドの特性に合う販売チャネルを構成し、顧客が製品に出会う接点を広げます。"
+  },
+  "국내 시장에서 축적한 브랜드 개발과 커머스 운영 경험을 기반으로 해외 시장 진출 가능성을 발굴합니다.": {
+    "en": "Identify overseas market entry opportunities based on domestic brand development and commerce experience.",
+    "zh": "基于在韩国积累的品牌开发与电商运营经验探索海外市场机会。",
+    "ja": "国内市場で培ったブランド開発・コマース運営経験を基に海外市場進出の可能性を発掘します。"
+  },
+  "국내외 유통, 입점, 공동구매, 브랜드 협업 등 서로의 강점을 연결하는 다양한 사업 제안을 기다립니다.": {
+    "en": "We welcome diverse proposals that connect strengths through domestic and international distribution, retail, group purchasing and brand collaboration.",
+    "zh": "欢迎通过国内外流通、入驻、团购、品牌合作连接彼此优势的多元商务提案。",
+    "ja": "国内外流通、出店、共同購入、ブランド協業など互いの強みをつなぐ多様な事業提案をお待ちしています。"
+  },
+  "데일리해빗 더블컷 에스의 제품 소개 및 제품·유통 문의. 두 가지 관리 니즈를 하나의 데일리 루틴으로.": {
+    "en": "daily.habit. DOUBLE CUT S product overview and distribution inquiries. Two care needs in one daily routine.",
+    "zh": "daily.habit. DOUBLE CUT S 产品介绍及流通咨询。将两种管理需求融入日常习惯。",
+    "ja": "daily.habit. ダブルカット S の製品紹介・流通のお問い合わせ。2つの管理ニーズを1つのデイリールーティンに。"
+  },
+  "데일리해빗은 바쁜 생활 속에서도 자신만의 웰니스 루틴을 만들 수 있도록 일상에 친숙한 제품을 소개합니다.": {
+    "en": "daily.habit. introduces everyday products that allow people to build their own wellness routines even in busy lives.",
+    "zh": "daily.habit. 介绍亲近日常的产品，让人即使在忙碌生活中也能构建自己的健康生活习惯。",
+    "ja": "daily.habit. は忙しい日常でも自分らしいウェルネスルーティンをつくれる身近な製品をご紹介します。"
+  },
+  "브랜드와 제품에 적합한 판매 환경을 구축하고, 온라인 커머스와 유통 채널을 통해 고객과의 접점을 넓힙니다.": {
+    "en": "Build sales environments suited to brands and products and expand customer touchpoints through online commerce and distribution channels.",
+    "zh": "构建适合品牌与产品的销售环境，通过线上电商及流通渠道拓展客户接点。",
+    "ja": "ブランド・製品に適した販売環境を構築し、オンラインコマースと流通チャネルで顧客接点を広げます。"
+  },
+  "웰니스 브랜드 데일리해빗(daily.habit.)과 스킨케어 브랜드 오드벨(O'DEBELL)을 운영합니다.": {
+    "en": "We operate the wellness brand daily.habit. and the skincare brand O'DEBELL.",
+    "zh": "运营健康生活品牌 daily.habit. 及护肤品牌 O'DEBELL。",
+    "ja": "ウェルネスブランド daily.habit. とスキンケアブランド O'DEBELL を運営しています。"
+  },
+  "국내 브랜드 운영 경험을 기반으로 해외 시장의 특성과 유통 조건을 검토하고 새로운 사업 가능성을 모색합니다.": {
+    "en": "Review overseas market characteristics and distribution conditions based on domestic brand management experience and explore new business opportunities.",
+    "zh": "基于国内品牌运营经验评估海外市场特点与流通条件，探索新商机。",
+    "ja": "国内ブランド運営経験を基に海外市場の特性・流通条件を検討し、新たな事業の可能性を探ります。"
+  },
+  "주식회사 에이엠인터내셔널의 기업 소개와 사업 방향, 브랜드 개발 및 운영, 회사 정보와 연락처를 확인하세요.": {
+    "en": "Learn about AM International Co., Ltd., its business direction, brand development and management, corporate information and contacts.",
+    "zh": "了解 AM International 公司的企业介绍、业务方向、品牌开发运营、公司信息及联系方式。",
+    "ja": "AM International Co., Ltd. の企業紹介、事業方向、ブランド開発・運営、会社情報と連絡先をご確認ください。"
+  },
+  "기초 보습 제품 이후 사용하는 단계로, 제품명에서 제안하는 톤업과 자외선 차단 제품의 역할을 함께 소개합니다.": {
+    "en": "Used after basic moisturizing products, this step introduces the tone-up and UV protection roles indicated by its product name.",
+    "zh": "在基础保湿产品后使用，体现产品名称所示的亮肤调色及紫外线防护作用。",
+    "ja": "基本の保湿製品の後に使用するステップで、製品名が示すトーンアップと紫外線対策の役割を紹介します。"
+  },
+  "에이엠인터내셔널은 제품 기획부터 브랜드 개발, 콘텐츠, 판매 및 유통까지 연결하는 브랜드 비즈니스 기업입니다.": {
+    "en": "AM INTERNATIONAL connects product planning, brand development, content, sales and distribution.",
+    "zh": "AM INTERNATIONAL 是连接产品策划、品牌开发、内容、销售与流通的品牌业务企业。",
+    "ja": "AM INTERNATIONAL は製品企画からブランド開発、コンテンツ、販売・流通までつなぐブランドビジネス企業です。"
+  },
+  "휴대하기 편한 개별 스틱 형태로 일상과 여행 등 다양한 생활 상황에 자연스럽게 활용할 수 있도록 구성했습니다.": {
+    "en": "Individual, portable sticks are designed to fit easily into daily life, travel and other situations.",
+    "zh": "便携的独立条装设计，可自然融入日常、旅行等多种场景。",
+    "ja": "携帯しやすい個包装スティックで、日常や旅行などさまざまな生活シーンに取り入れられるよう構成しました。"
+  },
+  "국내 브랜드 운영 경험을 바탕으로 해외 시장의 특성을 이해하고, 현지 파트너와 새로운 사업 가능성을 모색합니다.": {
+    "en": "Understand overseas markets based on domestic brand experience and explore business opportunities with local partners.",
+    "zh": "基于国内品牌运营经验了解海外市场特点，并与本地伙伴探索新商机。",
+    "ja": "国内ブランド運営経験を基に海外市場を理解し、現地パートナーと新たな事業の可能性を探ります。"
+  },
+  "데일리해빗 피츠 알파 CD 3500의 제품 소개 및 제품·유통 문의. 식사와 함께 간편하게 챙기는 데일리 스틱.": {
+    "en": "daily.habit. FITS ALPHA CD 3500 product and distribution inquiries. An easy daily stick to take with meals.",
+    "zh": "daily.habit. FITS ALPHA CD 3500 产品介绍及流通咨询。随餐轻松享用的日常条装产品。",
+    "ja": "daily.habit. FITS ALPHA CD 3500 の製品紹介・流通のお問い合わせ。食事と一緒に手軽に取り入れるデイリースティック。"
+  },
+  "시장과 고객의 요구를 분석해 제품의 방향을 설정하고, 브랜드의 가치가 일관되게 전달되는 운영 구조를 설계합니다.": {
+    "en": "Analyze market and customer needs, define product direction and design an operating structure that consistently conveys brand value.",
+    "zh": "分析市场与客户需求，确定产品方向，设计持续传达品牌价值的运营体系。",
+    "ja": "市場・顧客の要望を分析して製品方向を設定し、ブランド価値を一貫して伝える運営構造を設計します。"
+  },
+  "식사와 함께 챙기는 데일리 스틱, 엑스트라버진 올리브오일 식물성 캡슐, 더블컷 에스로 구성된 라인업을 만나보세요.": {
+    "en": "Explore a lineup of daily meal sticks, Extra Virgin Olive Oil Plant-Based Capsules and DOUBLE CUT S.",
+    "zh": "了解随餐条装产品、特级初榨橄榄油植物胶囊及 DOUBLE CUT S 系列。",
+    "ja": "食事と一緒に取り入れるデイリースティック、エキストラバージンオリーブオイル植物性カプセル、ダブルカット S のラインアップをご覧ください。"
+  },
+  "제휴 문의 페이지에서 회사와 관심 제품, 판매 채널, 대상 시장 및 희망 협력 범위를 작성해 제안할 수 있습니다.": {
+    "en": "Submit proposals with company information, products of interest, sales channels, target markets and intended scope via the partnership page.",
+    "zh": "可通过合作咨询页面填写公司、感兴趣的产品、销售渠道、目标市场及希望合作范围并提交提案。",
+    "ja": "提携お問い合わせページで会社・関心製品・販売チャネル・対象市場・希望協力範囲を入力してご提案ください。"
+  },
+  "제안하시는 협력 분야와 제품, 판매 채널 등 주요 내용을 남겨주시면 구체적인 협의를 위한 정보를 공유할 수 있습니다.": {
+    "en": "Provide key details such as your proposed collaboration, products and sales channels so we can share information for further discussions.",
+    "zh": "请留下合作领域、产品、销售渠道等主要内容，以便共享具体协商所需信息。",
+    "ja": "提携分野・製品・販売チャネルなど主な内容をご記入いただければ、具体的な協議に必要な情報を共有できます。"
+  },
+  "데일리해빗 엑스트라버진 올리브오일 식물성 캡슐의 제품 소개 및 제품·유통 문의. 좋은 오일을 하루 한 캡슐의 습관으로.": {
+    "en": "daily.habit. Extra Virgin Olive Oil Plant-Based Capsules product overview and distribution inquiries. Make quality oil a one-capsule-a-day habit.",
+    "zh": "daily.habit. 特级初榨橄榄油植物胶囊产品介绍及流通咨询。让优质橄榄油融入每日一粒的习惯。",
+    "ja": "daily.habit. エキストラバージンオリーブオイル植物性カプセルの製品紹介・流通のお問い合わせ。良質なオイルを毎日1粒の習慣に。"
+  },
+  "앰플부터 토너 패드, 콜라겐 마스크, 선크림, 크림까지 일상적인 스킨케어 루틴을 구성하는 다섯 가지 제품을 소개합니다.": {
+    "en": "Explore five everyday skincare products: ampoule, toner pads, collagen mask, sun cream and cream.",
+    "zh": "介绍组成日常护肤程序的五款产品：精华液、爽肤棉片、胶原蛋白面膜、防晒霜及面霜。",
+    "ja": "アンプル、トナーパッド、コラーゲンマスク、サンクリーム、クリームの5つのデイリースキンケア製品をご紹介します。"
+  },
+  "브랜드별 제품 구성과 고객 특성을 고려하여 자사몰, 온라인 커머스, 공동구매 및 B2B 유통의 연결 가능성을 검토합니다.": {
+    "en": "Review connections between official stores, online commerce, group purchasing and B2B distribution based on brand product ranges and customer characteristics.",
+    "zh": "考虑各品牌产品构成与客户特点，评估官方商城、线上电商、团购及B2B流通的联动机会。",
+    "ja": "ブランド別製品構成と顧客特性を考慮し、公式ストア、オンラインコマース、共同購入、B2B流通の連携可能性を検討します。"
+  },
+  "제품의 특성과 고객의 관심사를 연결하는 콘텐츠를 기획하고, 제품에 대한 이해가 실제 구매 경험으로 이어지도록 운영합니다.": {
+    "en": "Plan content that connects product characteristics with customer interests and operate so product understanding leads to actual purchase experiences.",
+    "zh": "策划连接产品特点与客户兴趣的内容，并让产品理解转化为实际购买体验。",
+    "ja": "製品の特性と顧客の関心をつなぐコンテンツを企画し、製品理解が実際の購入体験につながるよう運営します。"
+  },
+  "해외 유통 및 브랜드·사업 제휴 문의를 접수합니다. 구체적인 협력 가능 여부와 조건은 제안 내용을 검토한 뒤 협의합니다.": {
+    "en": "We accept inquiries about overseas distribution and brand or business partnerships. Feasibility and terms are discussed after reviewing proposals.",
+    "zh": "接受海外流通及品牌商务合作咨询。具体合作可行性及条件将在审核提案后协商。",
+    "ja": "海外流通・ブランド・事業提携のお問い合わせを受け付けます。具体的な協力可否・条件は提案内容の確認後に協議します。"
+  },
+  "제품 공급, 입점, 판매 협력 등 유통 파트너와의 협의를 통해 브랜드의 시장 접근성을 높이고 새로운 판매 기회를 발굴합니다.": {
+    "en": "Improve brand market access and discover new sales opportunities by discussing supply, retail placement and sales collaboration with distribution partners.",
+    "zh": "通过与流通合作伙伴协商产品供应、入驻及销售合作，提高品牌市场可及性并发掘新销售机会。",
+    "ja": "製品供給、出店、販売協力など流通パートナーとの協議を通じ、ブランドの市場アクセスを高め、新たな販売機会を発掘します。"
+  },
+  ". 문의 처리 및 후속 대응에 필요한 기간 동안 보관 후 삭제합니다. 동의를 거부할 수 있으나 온라인 문의 접수가 제한됩니다.": {
+    "en": ". Data is retained only as needed to process and follow up on inquiries, then deleted. You may decline consent, but online submissions will be restricted.",
+    "zh": "。信息仅在处理咨询及后续响应所需期间保留，之后删除。您可拒绝同意，但在线咨询提交将受限。",
+    "ja": "。お問い合わせ対応・後続対応に必要な期間のみ保存し、その後削除します。同意を拒否できますが、オンライン受付は制限されます。"
+  },
+  "에이엠인터내셔널은 데일리해빗과 오드벨을 소개하며 브랜드 개발, 콘텐츠 커머스, 국내외 판매 및 유통, 사업 제휴를 연결합니다.": {
+    "en": "AM INTERNATIONAL presents daily.habit., O'DEBELL and ASKRÁ products and connects brand development, content commerce, domestic and international sales, distribution and partnerships.",
+    "zh": "AM INTERNATIONAL 介绍 daily.habit.、O'DEBELL 与 ASKRÁ 产品，连接品牌开发、内容电商、国内外销售流通及商务合作。",
+    "ja": "AM INTERNATIONAL は daily.habit.、O'DEBELL、ASKRÁ の製品を紹介し、ブランド開発、コンテンツコマース、国内外販売・流通、事業提携をつなぎます。"
+  },
+  "문의 확인 및 회신을 위해 아래 정보를 수집합니다. 필수: 담당자명, 이메일, 문의 내용 및 문의 유형. 선택: 회사명, 연락처": {
+    "en": "We collect the following information to review and respond to inquiries. Required: contact name, email, message and inquiry type. Optional: company name, contact number",
+    "zh": "为确认及回复咨询，收集以下信息。必填：联系人姓名、邮箱、咨询内容及类型。选填：公司名称、联系方式",
+    "ja": "お問い合わせの確認・返信のため以下の情報を収集します。必須：担当者名、メール、内容、種別。任意：会社名、連絡先"
+  },
+  "브랜드가 지닌 고유한 가치를 고객에게 전달하고, 제품 특성에 맞는 판매 채널과 파트너십을 통해 지속적인 성장 기반을 만들어갑니다.": {
+    "en": "We convey distinctive brand value to customers and build foundations for continuous growth through suitable sales channels and partnerships.",
+    "zh": "向客户传达品牌独特价值，并通过适合产品特点的销售渠道及合作构建持续成长基础。",
+    "ja": "ブランド固有の価値を顧客に届け、製品特性に合う販売チャネル・パートナーシップを通じ継続的な成長基盤をつくります。"
+  },
+  "피츠 알파 CD 3500, 엑스트라버진 올리브오일 식물성 캡슐, 더블컷 에스 등 현재 홈페이지에서 소개하는 3종의 제품이 있습니다.": {
+    "en": "Three products are currently presented: FITS ALPHA CD 3500, Extra Virgin Olive Oil Plant-Based Capsules and DOUBLE CUT S.",
+    "zh": "目前网站介绍3款产品：FITS ALPHA CD 3500、特级初榨橄榄油植物胶囊及 DOUBLE CUT S。",
+    "ja": "FITS ALPHA CD 3500、エキストラバージンオリーブオイル植物性カプセル、ダブルカット S の3製品をご紹介しています。"
+  },
+  "산양유 단백질 앰플, 네롤리 카밍 토너 패드, 글로우 스킨핏 콜라겐 마스크, 화이트닝 톤업 선크림, 피토 뮤신 리페어 크림을 소개합니다.": {
+    "en": "We present Goat Milk Protein Ampoule, Neroli Calming Toner Pad, Glow Skinfit Collagen Mask, Whitening Tone-up Sun Cream and Phyto Mucin Repair Cream.",
+    "zh": "介绍山羊乳蛋白精华液、橙花舒缓爽肤棉片、焕亮贴肤胶原蛋白面膜、亮肤调色防晒霜及植物黏蛋白修护面霜。",
+    "ja": "ヤギ乳プロテインアンプル、ネロリカーミングトナーパッド、グロウスキンフィットコラーゲンマスク、ホワイトニングトーンアップサンクリーム、フィトムチンリペアクリームをご紹介しています。"
+  },
+  "오드벨의 스킨케어 제품 라인업을 소개합니다. 산양유 단백질 앰플, 토너 패드, 콜라겐 마스크, 톤업 선크림, 리페어 크림 및 제품 문의.": {
+    "en": "Explore O'DEBELL skincare: Goat Milk Protein Ampoule, toner pads, collagen masks, tone-up sun cream and repair cream, and inquire about products.",
+    "zh": "了解 O'DEBELL 护肤系列：山羊乳蛋白精华液、爽肤棉片、胶原蛋白面膜、调色防晒霜、修护面霜及产品咨询。",
+    "ja": "O'DEBELL のスキンケアラインアップをご紹介します。ヤギ乳プロテインアンプル、トナーパッド、コラーゲンマスク、トーンアップサンクリーム、リペアクリームと製品のお問い合わせ。"
+  },
+  "데일리해빗의 웰니스 제품 라인업을 소개합니다. 피츠 알파 CD 3500, 엑스트라버진 올리브오일 식물성 캡슐, 더블컷 에스 및 제품 문의.": {
+    "en": "Explore daily.habit. wellness: FITS ALPHA CD 3500, Extra Virgin Olive Oil Plant-Based Capsules, DOUBLE CUT S and product inquiries.",
+    "zh": "了解 daily.habit. 健康生活系列：FITS ALPHA CD 3500、特级初榨橄榄油植物胶囊、DOUBLE CUT S 及产品咨询。",
+    "ja": "daily.habit. のウェルネスラインアップをご紹介します。FITS ALPHA CD 3500、エキストラバージンオリーブオイル植物性カプセル、ダブルカット S と製品のお問い合わせ。"
+  },
+  "에이엠인터내셔널은 시장과 고객의 니즈를 바탕으로 제품의 가능성을 발굴하고, 브랜드 기획부터 콘텐츠 커머스, 판매 및 유통까지 연결하는 기업입니다.": {
+    "en": "AM INTERNATIONAL discovers product potential based on market and customer needs and connects brand planning, content commerce, sales and distribution.",
+    "zh": "AM INTERNATIONAL 基于市场与客户需求发掘产品潜力，连接品牌策划、内容电商、销售及流通。",
+    "ja": "AM INTERNATIONAL は市場・顧客ニーズを基に製品の可能性を発掘し、ブランド企画からコンテンツコマース、販売・流通までつなぐ企業です。"
+  },
+  "데일리해빗과 오드벨을 중심으로 웰니스와 스킨케어 제품을 소개하며, 국내 시장에서 축적한 브랜드 운영 경험을 토대로 새로운 시장의 가능성을 모색합니다.": {
+    "en": "We present wellness and skincare products centered on daily.habit. and O'DEBELL, exploring new markets based on domestic brand management experience.",
+    "zh": "以 daily.habit. 与 O'DEBELL 为核心介绍健康生活及护肤产品，基于国内品牌运营经验探索新市场。",
+    "ja": "daily.habit. と O'DEBELL を中心にウェルネス・スキンケア製品を紹介し、国内ブランド運営経験を基に新市場の可能性を探ります。"
+  },
+  "제품 발굴, 브랜드 개발 및 운영, 콘텐츠 커머스, 판매·유통을 연결하는 기업입니다. 국내 브랜드 운영 경험을 바탕으로 해외 시장과의 협력 가능성도 모색합니다.": {
+    "en": "Our company connects product discovery, brand development and management, content commerce, sales and distribution. We explore overseas market cooperation based on domestic brand experience.",
+    "zh": "本公司连接产品发掘、品牌开发运营、内容电商及销售流通，并基于国内品牌运营经验探索海外市场合作。",
+    "ja": "製品発掘、ブランド開発・運営、コンテンツコマース、販売・流通をつなぐ企業です。国内ブランド運営経験を基に海外市場との協力可能性も探ります。"
+  },
+  "문의 확인 및 회신을 위해 아래 정보를 수집합니다. 필수: 담당자명, 이메일, 문의 내용 및 문의 유형. 선택: 회사명, 연락처. 문의 처리 및 후속 대응에 필요한 기간 동안 보관 후 삭제합니다. 동의를 거부할 수 있으나 온라인 문의 접수가 제한됩니다.": {
+    "en": "We collect the following information to review and respond to inquiries. Required: contact name, email, message and inquiry type. Optional: company name and contact number. Data is retained only as necessary for inquiry processing and follow-up, then deleted. You may decline consent, but online submissions will be restricted.",
+    "zh": "为确认及回复咨询，收集以下信息。必填：联系人姓名、邮箱、咨询内容及类型。选填：公司名称、联系方式。信息仅在咨询处理及后续响应所需期间保留，之后删除。您可拒绝同意，但在线咨询提交将受限。",
+    "ja": "お問い合わせ確認・返信のため以下の情報を収集します。必須：担当者名、メール、内容、種別。任意：会社名、連絡先。対応と後続対応に必要な期間のみ保存し、その後削除します。同意を拒否できますが、オンライン受付は制限されます。"
+  },
+  "강남구": {
+    "en": "Gangnam-gu",
+    "zh": "江南区",
+    "ja": "江南区"
+  },
+  "데일리해빗 daily.habit.": {
+    "en": "daily.habit.",
+    "zh": "daily.habit.",
+    "ja": "daily.habit."
+  },
+  "브랜드 개발 및 운영, 콘텐츠 커머스, 판매·유통, 국내외 사업 제휴를 연결하며 데일리해빗과 오드벨을 운영하는 기업입니다.": {
+    "en": "A company operating daily.habit. and O'DEBELL and connecting brand development, content commerce, sales, distribution and international partnerships.",
+    "zh": "运营 daily.habit. 与 O'DEBELL，连接品牌开发、内容电商、销售流通及国内外商务合作。",
+    "ja": "daily.habit. と O'DEBELL を運営し、ブランド開発、コンテンツコマース、販売・流通、国内外の事業提携をつなぐ企業です。"
+  },
+  "서울특별시": {
+    "en": "Seoul",
+    "zh": "首尔特别市",
+    "ja": "ソウル特別市"
+  },
+  "선릉로 704, 10층 640호": {
+    "en": "704 Seolleung-ro, 10F Room 640",
+    "zh": "宣陵路704号10层640室",
+    "ja": "宣陵路704、10階640号"
+  },
+  "에이엠인터내셔널": {
+    "en": "AM INTERNATIONAL",
+    "zh": "AM INTERNATIONAL",
+    "ja": "AM INTERNATIONAL"
+  },
+  "오드벨 O'DEBELL": {
+    "en": "O'DEBELL",
+    "zh": "O'DEBELL",
+    "ja": "O'DEBELL"
+  },
+  "일상적인 스킨케어 루틴을 위한 브랜드.": {
+    "en": "A brand for everyday skincare routines.",
+    "zh": "为日常护肤习惯而设的品牌。",
+    "ja": "日常のスキンケアルーティンのためのブランド。"
+  },
+  "일상적인 웰니스 루틴을 위한 브랜드.": {
+    "en": "A brand for everyday wellness routines.",
+    "zh": "为日常健康生活习惯而设的品牌。",
+    "ja": "日常のウェルネスルーティンのためのブランド。"
+  },
+  "제품 문의 · 협업 문의": {
+    "en": "Product & partnership inquiries",
+    "zh": "产品咨询 · 合作咨询",
+    "ja": "製品・協業のお問い合わせ"
+  },
+  "홈": {
+    "en": "Home",
+    "zh": "首页",
+    "ja": "ホーム"
+  },
+  "메뉴 닫기": {
+    "en": "Close menu",
+    "zh": "关闭菜单",
+    "ja": "メニューを閉じる"
+  },
+  "이메일 주소를 복사했습니다.": {
+    "en": "Email address copied.",
+    "zh": "已复制电子邮件地址。",
+    "ja": "メールアドレスをコピーしました。"
+  },
+  "복사할 이메일: ": {
+    "en": "Email to copy: ",
+    "zh": "可复制的邮箱：",
+    "ja": "コピーするメール："
+  },
+  "협업 문의 작성": {
+    "en": "Write a partnership inquiry",
+    "zh": "填写合作咨询",
+    "ja": "協業のお問い合わせを作成"
+  },
+  "희망 협업 분야, 판매 채널, 대상 시장 등 제안 내용을 작성해주세요.": {
+    "en": "Please describe the desired collaboration, sales channels and target markets.",
+    "zh": "请填写希望合作领域、销售渠道、目标市场等提案内容。",
+    "ja": "希望する協業分野・販売チャネル・対象市場などをご記入ください。"
+  },
+  "문의 유형: ": {
+    "en": "Inquiry type: ",
+    "zh": "咨询类型：",
+    "ja": "お問い合わせ種別："
+  },
+  "문의 제품: ": {
+    "en": "Product: ",
+    "zh": "咨询产品：",
+    "ja": "お問い合わせ製品："
+  },
+  "선택 안 함": {
+    "en": "Not selected",
+    "zh": "未选择",
+    "ja": "未選択"
+  },
+  "회사명 / 브랜드: ": {
+    "en": "Company / brand: ",
+    "zh": "公司／品牌：",
+    "ja": "会社名／ブランド："
+  },
+  "담당자명: ": {
+    "en": "Contact name: ",
+    "zh": "联系人：",
+    "ja": "ご担当者名："
+  },
+  "이메일: ": {
+    "en": "Email: ",
+    "zh": "电子邮件：",
+    "ja": "メール："
+  },
+  "연락처: ": {
+    "en": "Contact number: ",
+    "zh": "联系方式：",
+    "ja": "電話番号："
+  },
+  "문의 내용": {
+    "en": "Message",
+    "zh": "咨询内容",
+    "ja": "お問い合わせ内容"
+  },
+  "문의 접수 중입니다.": {
+    "en": "Submitting your inquiry…",
+    "zh": "正在提交咨询…",
+    "ja": "お問い合わせを送信中です。"
+  },
+  "문의가 접수되었습니다. 확인 후 연락드리겠습니다.": {
+    "en": "Your inquiry has been received. We'll be in touch after review.",
+    "zh": "咨询已受理，我们将在确认后与您联系。",
+    "ja": "お問い合わせを受け付けました。確認後にご連絡します。"
+  },
+  "현재 온라인 문의를 접수할 수 없습니다. 입력 내용은 유지됩니다. 잠시 후 다시 시도하거나 이메일로 문의해주세요.": {
+    "en": "Online inquiries are unavailable right now. Your entries are retained. Try again later or contact us by email.",
+    "zh": "当前无法受理在线咨询，已保留填写内容。请稍后重试或发送电子邮件。",
+    "ja": "現在オンライン受付ができません。入力内容は保持されています。再度お試しいただくかメールでお問い合わせください。"
+  },
+  "문의를 접수하지 못했습니다. 입력 내용은 유지됩니다. 다시 시도하거나 문의 내용 복사 기능을 이용해주세요.": {
+    "en": "We could not submit your inquiry. Your entries are retained. Try again or copy your inquiry.",
+    "zh": "未能提交咨询，已保留填写内容。请重试或复制咨询内容。",
+    "ja": "お問い合わせを受け付けられませんでした。入力内容は保持されています。再度お試しいただくか、内容をコピーしてください。"
+  },
+  "받는 사람: ": {
+    "en": "To: ",
+    "zh": "收件人：",
+    "ja": "宛先："
+  },
+  "제목: ": {
+    "en": "Subject: ",
+    "zh": "主题：",
+    "ja": "件名："
+  },
+  "문의 내용을 복사했습니다. 이메일에 붙여넣어 발송해주세요.": {
+    "en": "Inquiry copied. Paste it into an email and send it to us.",
+    "zh": "已复制咨询内容，请粘贴至电子邮件并发送。",
+    "ja": "お問い合わせ内容をコピーしました。メールに貼り付けて送信してください。"
+  },
+  "자동 복사에 실패했습니다. 작성한 내용을 직접 복사해주세요.": {
+    "en": "Automatic copying failed. Please copy your message manually.",
+    "zh": "自动复制失败，请手动复制已填写内容。",
+    "ja": "自動コピーに失敗しました。入力内容を手動でコピーしてください。"
+  },
+  "이미지를 불러올 수 없습니다.": {
+    "en": "Image unavailable.",
+    "zh": "无法加载图片。",
+    "ja": "画像を読み込めません。"
+  },
+  "다크 모드로 변경": {
+    "en": "Switch to dark mode",
+    "zh": "切换深色模式",
+    "ja": "ダークモードに切り替える"
+  },
+  "선택": {
+    "en": "Select",
+    "zh": "选择",
+    "ja": "選択"
+  },
+  "자동 재생 정지": {
+    "en": "Pause autoplay",
+    "zh": "暂停自动播放",
+    "ja": "自動再生を停止"
+  },
+  "배너 자동 재생 시작": {
+    "en": "Start banner autoplay",
+    "zh": "开始横幅自动播放",
+    "ja": "バナーの自動再生を開始"
+  },
+  "입력하신 개인정보는 문의 확인 및 회신을 위해 저장됩니다.": {
+    "en": "Your personal information is stored to review and respond to your inquiry.",
+    "zh": "您填写的个人信息将用于确认及回复咨询。",
+    "ja": "入力された個人情報はお問い合わせの確認・返信のために保存されます。"
+  },
+  "문의 확인·회신을 위한 개인정보 수집 및 이용에 동의합니다.": {
+    "en": "I agree to the collection and use of personal information for inquiry review and response.",
+    "zh": "我同意为确认及回复咨询收集并使用个人信息。",
+    "ja": "お問い合わせ確認・返信のための個人情報の収集・利用に同意します。"
+  },
+  "제품 10개": {
+    "en": "10 products",
+    "zh": "10款产品",
+    "ja": "10製品"
+  },
+  "제품 10개, 좌우로 이동 가능": {
+    "en": "10 products, scroll horizontally",
+    "zh": "10款产品，可横向滑动",
+    "ja": "10製品、横スクロール可能"
+  },
+  "제품 카탈로그 | 데일리해빗 · 오드벨 · 아스크라 | 에이엠인터내셔널 AM INTERNATIONAL": {
+    "en": "Product Catalog | daily.habit. · O'DEBELL · ASKRÁ | AM INTERNATIONAL",
+    "zh": "产品目录 | daily.habit. · O'DEBELL · ASKRÁ | AM INTERNATIONAL",
+    "ja": "製品カタログ | daily.habit. · O'DEBELL · ASKRÁ | AM INTERNATIONAL"
+  },
+  "데일리해빗 웰니스 제품 3종, 오드벨 스킨케어 제품 5종, 아스크라 올리브오일 2종의 제품 정보 및 유통 문의를 확인하세요.": {
+    "en": "Explore three daily.habit. wellness products, five O'DEBELL skincare products and two ASKRÁ olive oils.",
+    "zh": "查看3款 daily.habit. 健康生活产品、5款 O'DEBELL 护肤产品及2款 ASKRÁ 橄榄油的信息。",
+    "ja": "daily.habit. のウェルネス製品3種、O'DEBELL のスキンケア製品5種、ASKRÁ のオリーブオイル2種をご覧ください。"
+  },
+  "데일리해빗, 오드벨 및 아스크라의 제품을 브랜드별로 확인하세요.": {
+    "en": "Explore products from daily.habit., O'DEBELL and ASKRÁ by brand.",
+    "zh": "按品牌查看 daily.habit.、O'DEBELL 与 ASKRÁ 产品。",
+    "ja": "daily.habit.、O'DEBELL、ASKRÁ の製品をブランド別にご覧ください。"
+  },
+  "데일리해빗과 오드벨 브랜드 및 아스크라 제품 포트폴리오.": {
+    "en": "A portfolio of daily.habit., O'DEBELL and ASKRÁ products.",
+    "zh": "daily.habit.、O'DEBELL 与 ASKRÁ 产品组合。",
+    "ja": "daily.habit.、O'DEBELL、ASKRÁ の製品ポートフォリオ。"
+  },
+  "아스크라 유기농 엑스트라버진 올리브오일": {
+    "en": "ASKRÁ Organic Extra Virgin Olive Oil",
+    "zh": "ASKRÁ 有机特级初榨橄榄油",
+    "ja": "ASKRÁ 有機エキストラバージンオリーブオイル"
+  },
+  "아스크라 얼리하비스트 엑스트라버진 올리브오일": {
+    "en": "ASKRÁ Early Harvest Extra Virgin Olive Oil",
+    "zh": "ASKRÁ 早采特级初榨橄榄油",
+    "ja": "ASKRÁ 早摘みエキストラバージンオリーブオイル"
+  },
+  "그리스산 유기농 엑스트라버진 올리브오일 500ml.": {
+    "en": "Organic extra virgin olive oil from Greece, 500 ml.",
+    "zh": "希腊有机特级初榨橄榄油，500毫升。",
+    "ja": "ギリシャ産の有機エキストラバージンオリーブオイル、500ml。"
+  },
+  "이른 수확 올리브로 완성한 엑스트라버진 올리브오일 500ml.": {
+    "en": "Early harvest extra virgin olive oil, 500 ml.",
+    "zh": "以早采橄榄果制成的特级初榨橄榄油，500毫升。",
+    "ja": "早摘みオリーブで仕上げたエキストラバージンオリーブオイル、500ml。"
+  },
+  "유기농 메가리티키 올리브로 완성한 그리스산 올리브오일.": {
+    "en": "Greek olive oil made with organic Megaritiki olives.",
+    "zh": "以有机 Megaritiki 橄榄果制成的希腊橄榄油。",
+    "ja": "有機メガリティキ種のオリーブを使用したギリシャ産オリーブオイル。"
+  },
+  "단일 품종 메가리티키 올리브를 사용한 유기농 엑스트라버진 올리브오일입니다. 일상의 식탁과 다양한 요리에 곁들일 수 있는 500ml 병 타입으로 소개합니다.": {
+    "en": "An organic extra virgin olive oil made from the single Megaritiki olive variety. Presented in a 500 ml bottle for everyday meals and a variety of dishes.",
+    "zh": "采用 Megaritiki 单一品种橄榄果制成的有机特级初榨橄榄油。500毫升瓶装，适合日常餐桌及多种料理。",
+    "ja": "メガリティキ単一品種のオリーブを使用した有機エキストラバージンオリーブオイルです。毎日の食卓やさまざまな料理に取り入れられる500mlボトルでご紹介します。"
+  },
+  "이른 수확 올리브의 깊고 신선한 풍미.": {
+    "en": "Deep, fresh flavor of early-harvest olives.",
+    "zh": "早采橄榄果鲜明而醇厚的风味。",
+    "ja": "早摘みオリーブの深くフレッシュな風味。"
+  },
+  "그리스산 이른 수확 올리브로 완성한 엑스트라버진 올리브오일입니다. 신선한 풍미를 일상 식탁과 다양한 요리에 더할 수 있는 500ml 병 타입입니다.": {
+    "en": "An extra virgin olive oil crafted from early-harvest olives in Greece. The 500 ml bottle brings fresh flavor to everyday meals and a variety of dishes.",
+    "zh": "采用希腊早采橄榄果制成的特级初榨橄榄油。500毫升瓶装，可为日常餐桌及多种料理增添清新风味。",
+    "ja": "ギリシャ産の早摘みオリーブを使用したエキストラバージンオリーブオイルです。毎日の食卓やさまざまな料理に新鮮な風味を添える500mlボトルです。"
+  },
+  "그리스": {
+    "en": "Greece",
+    "zh": "希腊",
+    "ja": "ギリシャ"
+  },
+  "원산지": {
+    "en": "Country of origin",
+    "zh": "原产地",
+    "ja": "原産国"
+  },
+  "엑스트라버진 올리브오일": {
+    "en": "Extra Virgin Olive Oil",
+    "zh": "特级初榨橄榄油",
+    "ja": "エキストラバージンオリーブオイル"
+  },
+  "유기농 엑스트라버진 올리브오일": {
+    "en": "Organic Extra Virgin Olive Oil",
+    "zh": "有机特级初榨橄榄油",
+    "ja": "有機エキストラバージンオリーブオイル"
+  },
+  "이른 수확": {
+    "en": "Early harvest",
+    "zh": "早采",
+    "ja": "早摘み"
+  },
+  "수확 방식": {
+    "en": "Harvest",
+    "zh": "采收方式",
+    "ja": "収穫方式"
+  },
+  "500ml 병 타입": {
+    "en": "500 ml bottle",
+    "zh": "500毫升瓶装",
+    "ja": "500mlボトル"
+  },
+  "제품 이미지 준비 중": {
+    "en": "Product imagery coming soon",
+    "zh": "产品图片准备中",
+    "ja": "製品画像準備中"
+  },
+  "올리브오일": {
+    "en": "Olive oil",
+    "zh": "橄榄油",
+    "ja": "オリーブオイル"
+  },
+  "언어 선택": {
+    "en": "Choose language",
+    "zh": "选择语言",
+    "ja": "言語選択"
+  },
+  "제품 상세 보기": {
+    "en": "View product",
+    "zh": "查看产品详情",
+    "ja": "製品詳細を見る"
+  },
+  "제품의 최신 표시사항과 인증 정보, 공급 조건은 제품 문의를 통해 확인하실 수 있습니다.": {
+    "en": "Please inquire for current labeling, certification and supply terms.",
+    "zh": "最新产品标签、认证信息及供应条件请通过产品咨询确认。",
+    "ja": "最新の製品表示、認証情報、供給条件は製品のお問い合わせでご確認いただけます。"
+  },
+  "아스크라": {
+    "en": "ASKRÁ",
+    "zh": "ASKRÁ",
+    "ja": "ASKRÁ"
+  },
+  "BUSINESS": {
+    "en": "BUSINESS",
+    "zh": "业务",
+    "ja": "事業"
+  },
+  "PARTNERSHIP": {
+    "en": "PARTNERSHIP",
+    "zh": "商务合作",
+    "ja": "事業提携"
+  },
+  "ABOUT US": {
+    "en": "ABOUT US",
+    "zh": "公司介绍",
+    "ja": "会社紹介"
+  },
+  "BRANDS": {
+    "en": "BRANDS",
+    "zh": "品牌",
+    "ja": "ブランド"
+  },
+  "PRODUCTS": {
+    "en": "PRODUCTS",
+    "zh": "产品",
+    "ja": "製品"
+  },
+  "CONTACT": {
+    "en": "CONTACT",
+    "zh": "联系我们",
+    "ja": "お問い合わせ"
+  },
+  "BRANDS & PRODUCTS": {
+    "en": "BRANDS & PRODUCTS",
+    "zh": "品牌与产品",
+    "ja": "ブランド・製品"
+  },
+  "COMPANY & CONTACT": {
+    "en": "COMPANY & CONTACT",
+    "zh": "公司与联系",
+    "ja": "会社・お問い合わせ"
+  },
+  "Brand Development": {
+    "en": "Brand Development",
+    "zh": "品牌开发",
+    "ja": "ブランド開発"
+  },
+  "Content Commerce": {
+    "en": "Content Commerce",
+    "zh": "内容电商",
+    "ja": "コンテンツコマース"
+  },
+  "Sales & Distribution": {
+    "en": "Sales & Distribution",
+    "zh": "销售与流通",
+    "ja": "販売・流通"
+  },
+  "Global Business": {
+    "en": "Global Business",
+    "zh": "全球业务",
+    "ja": "グローバル事業"
+  },
+  "PRODUCT INFORMATION": {
+    "en": "PRODUCT INFORMATION",
+    "zh": "产品信息",
+    "ja": "製品情報"
+  },
+  "MORE PRODUCTS": {
+    "en": "MORE PRODUCTS",
+    "zh": "更多产品",
+    "ja": "その他の製品"
+  },
+  "Products": {
+    "en": "Products",
+    "zh": "产品",
+    "ja": "製品"
+  },
+  "Discover": {
+    "en": "Discover",
+    "zh": "发掘",
+    "ja": "発掘"
+  },
+  "Define": {
+    "en": "Define",
+    "zh": "定位",
+    "ja": "定義"
+  },
+  "Our Brands.": {
+    "en": "Our Brands.",
+    "zh": "我们的品牌",
+    "ja": "私たちのブランド"
+  },
+  "Product": {
+    "en": "Product",
+    "zh": "产品",
+    "ja": "製品"
+  },
+  "Content": {
+    "en": "Content",
+    "zh": "内容",
+    "ja": "コンテンツ"
+  },
+  "Connect": {
+    "en": "Connect",
+    "zh": "连接",
+    "ja": "連携"
+  },
+  "Commerce": {
+    "en": "Commerce",
+    "zh": "电商",
+    "ja": "コマース"
+  },
+  "Develop": {
+    "en": "Develop",
+    "zh": "开发",
+    "ja": "開発"
+  },
+  "Launch": {
+    "en": "Launch",
+    "zh": "发布",
+    "ja": "展開"
+  },
+  "Grow": {
+    "en": "Grow",
+    "zh": "增长",
+    "ja": "成長"
+  },
+  "Gallery": {
+    "en": "Gallery",
+    "zh": "图片库",
+    "ja": "ギャラリー"
+  },
+  "Online": {
+    "en": "Online",
+    "zh": "线上",
+    "ja": "オンライン"
+  },
+  "Group Buy": {
+    "en": "Group Buy",
+    "zh": "团购",
+    "ja": "共同購入"
+  },
+  "BUSINESS CONTACT": {
+    "en": "BUSINESS CONTACT",
+    "zh": "商务联系",
+    "ja": "事業のお問い合わせ"
+  },
+  "Building brands.": {
+    "en": "Building brands.",
+    "zh": "打造品牌。",
+    "ja": "ブランドを育てる。"
+  },
+  "Connecting markets.": {
+    "en": "Connecting markets.",
+    "zh": "连接市场。",
+    "ja": "市場をつなぐ。"
+  },
+  "ABOUT AM INTERNATIONAL": {
+    "en": "ABOUT AM INTERNATIONAL",
+    "zh": "关于 AM INTERNATIONAL",
+    "ja": "AM INTERNATIONAL について"
+  },
+  "What we do.": {
+    "en": "What we do.",
+    "zh": "我们的业务",
+    "ja": "私たちの事業"
+  },
+  "Our brands.": {
+    "en": "Our brands.",
+    "zh": "我们的品牌",
+    "ja": "私たちのブランド"
+  },
+  "Featured products.": {
+    "en": "Featured products.",
+    "zh": "精选产品",
+    "ja": "注目の製品"
+  },
+  "GLOBAL BUSINESS": {
+    "en": "GLOBAL BUSINESS",
+    "zh": "全球业务",
+    "ja": "グローバル事業"
+  },
+  "From Korea": {
+    "en": "From Korea",
+    "zh": "从韩国",
+    "ja": "韓国から"
+  },
+  "to new markets.": {
+    "en": "to new markets.",
+    "zh": "迈向新市场。",
+    "ja": "新たな市場へ。"
+  },
+  "OUR APPROACH": {
+    "en": "OUR APPROACH",
+    "zh": "我们的方式",
+    "ja": "私たちのアプローチ"
+  },
+  "From brand to market.": {
+    "en": "From brand to market.",
+    "zh": "从品牌到市场。",
+    "ja": "ブランドから市場へ。"
+  },
+  "Operate": {
+    "en": "Operate",
+    "zh": "运营",
+    "ja": "運営"
+  },
+  "Expand": {
+    "en": "Expand",
+    "zh": "拓展",
+    "ja": "拡大"
+  },
+  "COMPANY PROFILE": {
+    "en": "COMPANY PROFILE",
+    "zh": "企业概况",
+    "ja": "会社概要"
+  },
+  "FAQ": {
+    "en": "FAQ",
+    "zh": "常见问题",
+    "ja": "よくある質問"
+  },
+  "아스크라 유기농 엑스트라버진 올리브오일 | ASKRÁ · AM INTERNATIONAL": {
+    "en": "ASKRÁ Organic Extra Virgin Olive Oil | ASKRÁ · AM INTERNATIONAL",
+    "zh": "ASKRÁ 有机特级初榨橄榄油 | ASKRÁ · AM INTERNATIONAL",
+    "ja": "ASKRÁ 有機エキストラバージンオリーブオイル | ASKRÁ · AM INTERNATIONAL"
+  },
+  "그리스산 유기농 엑스트라버진 올리브오일 500ml. 제품 및 유통 문의.": {
+    "en": "Organic extra virgin olive oil from Greece, 500 ml. Product & distribution inquiries.",
+    "zh": "希腊有机特级初榨橄榄油，500毫升。 产品与流通咨询.",
+    "ja": "ギリシャ産の有機エキストラバージンオリーブオイル、500ml。 製品・流通のお問い合わせ."
+  },
+  "아스크라 유기농 엑스트라버진 올리브오일 ORGANIC EXTRA VIRGIN OLIVE OIL ASKRA ASKRÁ 500ml": {
+    "en": "ASKRÁ Organic Extra Virgin Olive Oil ORGANIC EXTRA VIRGIN OLIVE OIL ASKRA ASKRÁ 500ml",
+    "zh": "ASKRÁ 有机特级初榨橄榄油 ORGANIC EXTRA VIRGIN OLIVE OIL ASKRA ASKRÁ 500ml",
+    "ja": "ASKRÁ 有機エキストラバージンオリーブオイル ORGANIC EXTRA VIRGIN OLIVE OIL ASKRA ASKRÁ 500ml"
+  },
+  "아스크라 얼리하비스트 엑스트라버진 올리브오일 | ASKRÁ · AM INTERNATIONAL": {
+    "en": "ASKRÁ Early Harvest Extra Virgin Olive Oil | ASKRÁ · AM INTERNATIONAL",
+    "zh": "ASKRÁ 早采特级初榨橄榄油 | ASKRÁ · AM INTERNATIONAL",
+    "ja": "ASKRÁ 早摘みエキストラバージンオリーブオイル | ASKRÁ · AM INTERNATIONAL"
+  },
+  "이른 수확 올리브로 완성한 엑스트라버진 올리브오일 500ml. 제품 및 유통 문의.": {
+    "en": "Early harvest extra virgin olive oil, 500 ml. Product & distribution inquiries.",
+    "zh": "以早采橄榄果制成的特级初榨橄榄油，500毫升。 产品与流通咨询.",
+    "ja": "早摘みオリーブで仕上げたエキストラバージンオリーブオイル、500ml。 製品・流通のお問い合わせ."
+  },
+  "아스크라 얼리하비스트 엑스트라버진 올리브오일 EARLY HARVEST EXTRA VIRGIN OLIVE OIL ASKRA ASKRÁ 500ml": {
+    "en": "ASKRÁ Early Harvest Extra Virgin Olive Oil EARLY HARVEST EXTRA VIRGIN OLIVE OIL ASKRA ASKRÁ 500ml",
+    "zh": "ASKRÁ 早采特级初榨橄榄油 EARLY HARVEST EXTRA VIRGIN OLIVE OIL ASKRA ASKRÁ 500ml",
+    "ja": "ASKRÁ 早摘みエキストラバージンオリーブオイル EARLY HARVEST EXTRA VIRGIN OLIVE OIL ASKRA ASKRÁ 500ml"
+  },
+  "ASKRÁ · 올리브오일": {
+    "en": "ASKRÁ · Olive oil",
+    "zh": "ASKRÁ · 橄榄油",
+    "ja": "ASKRÁ · オリーブオイル"
+  },
+  "ORGANIC EXTRA VIRGIN OLIVE OIL": {
+    "en": "ORGANIC EXTRA VIRGIN OLIVE OIL",
+    "zh": "有机特级初榨橄榄油",
+    "ja": "有機エキストラバージンオリーブオイル"
+  },
+  "EARLY HARVEST EXTRA VIRGIN OLIVE OIL": {
+    "en": "EARLY HARVEST EXTRA VIRGIN OLIVE OIL",
+    "zh": "早采特级初榨橄榄油",
+    "ja": "早摘みエキストラバージンオリーブオイル"
+  },
+  "에이엠인터내셔널은 데일리해빗, 오드벨 및 아스크라 제품을 소개하며 브랜드 개발, 콘텐츠 커머스, 국내외 판매 및 유통, 사업 제휴를 연결합니다.": {
+    "en": "AM INTERNATIONAL presents daily.habit., O'DEBELL and ASKRÁ products and connects brand development, content commerce, domestic and international sales, distribution and partnerships.",
+    "zh": "AM INTERNATIONAL 介绍 daily.habit.、O'DEBELL 与 ASKRÁ 产品，连接品牌开发、内容电商、国内外销售流通及商务合作。",
+    "ja": "AM INTERNATIONAL は daily.habit.、O'DEBELL、ASKRÁ の製品を紹介し、ブランド開発、コンテンツコマース、国内外販売・流通、事業提携をつなぎます。"
+  }
+}
