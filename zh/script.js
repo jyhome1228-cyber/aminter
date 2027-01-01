@@ -1,5 +1,20 @@
 (() => {
   'use strict';
+  // GitHub Pages serves the same document at both URLs. Canonicalize the
+  // public entry before counting a visit, preserving campaign and form links.
+  const entry = new URL(location.href);
+  if (['http:', 'https:'].includes(entry.protocol) &&
+      ['aminternational.co.kr', 'www.aminternational.co.kr'].includes(entry.hostname) && !entry.port) {
+    entry.protocol = 'https:';
+    entry.hostname = 'aminternational.co.kr';
+    if (/^\/(?:en\/|ja\/|zh\/)?index\.html$/.test(entry.pathname)) {
+      entry.pathname = entry.pathname.slice(0, -'index.html'.length);
+    }
+    if (entry.href !== location.href) {
+      location.replace(entry.href);
+      return;
+    }
+  }
   const nav = document.getElementById('navigation');
   const toggle = document.querySelector('.menu-toggle');
   if (nav && toggle) {
@@ -374,4 +389,3 @@ document.querySelectorAll('img[src^="https://"]').forEach(img => {
   ui.append(trigger,list);field.append(ui);native.hidden=true;if(label)label.setAttribute('for',trigger.id);sync();
  }
 })();
-
