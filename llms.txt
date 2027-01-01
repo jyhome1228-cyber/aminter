@@ -20,20 +20,21 @@
 - [사업 제휴 및 유통 문의](https://aminternational.co.kr/proposal.html)
 - [제품 문의](https://aminternational.co.kr/contact.html)
 - [오시는 길](https://aminternational.co.kr/location.html)
+- [제품·브랜드·사업 정보 RSS](https://aminternational.co.kr/rss.xml)
 
 ## Brands and products
 - [daily.habit.](https://aminternational.co.kr/brand-daily-habit.html): wellness brand.
-  - [FITS ALPHA CD 3500](https://aminternational.co.kr/product-alpha.html)
-  - [Extra Virgin Olive Oil Plant-Based Capsules](https://aminternational.co.kr/product-olive.html)
-  - [DOUBLE CUT S](https://aminternational.co.kr/product-double.html)
+  - [피츠 알파 CD 3500 · FITS ALPHA CD 3500](https://aminternational.co.kr/product-alpha.html)
+  - [엑스트라버진 올리브오일 식물성 캡슐 · Extra Virgin Olive Oil Plant-Based Capsules](https://aminternational.co.kr/product-olive.html)
+  - [더블컷 에스 · DOUBLE CUT S](https://aminternational.co.kr/product-double.html)
 - [O'DEBELL](https://aminternational.co.kr/brand-odebell.html): skincare brand.
-  - [Goat Milk Protein Ampoule](https://aminternational.co.kr/product-odebell-goat.html)
-  - [Neroli Calming Toner Pad](https://aminternational.co.kr/product-odebell-toner.html)
-  - [Glow Skinfit Collagen Mask](https://aminternational.co.kr/product-odebell-mask.html)
-  - [Whitening Tone-up Sun Cream](https://aminternational.co.kr/product-odebell-sun.html)
-  - [Phyto Mucin Repair Cream](https://aminternational.co.kr/product-odebell-cream.html)
+  - [산양유 단백질 앰플 · Goat Milk Protein Ampoule](https://aminternational.co.kr/product-odebell-goat.html)
+  - [네롤리 카밍 토너 패드 · Neroli Calming Toner Pad](https://aminternational.co.kr/product-odebell-toner.html)
+  - [글로우 스킨핏 콜라겐 마스크 · Glow Skinfit Collagen Mask](https://aminternational.co.kr/product-odebell-mask.html)
+  - [화이트닝 톤업 선크림 · Whitening Tone-up Sun Cream](https://aminternational.co.kr/product-odebell-sun.html)
+  - [피토 뮤신 리페어 크림 · Phyto Mucin Repair Cream](https://aminternational.co.kr/product-odebell-cream.html)
 - ASKRÁ olive oils (500 ml):
-  - [유기농 엑스트라버진 올리브오일 / Organic Extra Virgin Olive Oil](https://aminternational.co.kr/product-askra-organic.html)
-  - [얼리하비스트 엑스트라버진 올리브오일 / Early Harvest Extra Virgin Olive Oil](https://aminternational.co.kr/product-askra-early-harvest.html)
+  - [아스크라 유기농 엑스트라버진 올리브오일 · 유기농 엑스트라버진 올리브오일 / Organic Extra Virgin Olive Oil](https://aminternational.co.kr/product-askra-organic.html)
+  - [아스크라 얼리하비스트 엑스트라버진 올리브오일 · 얼리하비스트 엑스트라버진 올리브오일 / Early Harvest Extra Virgin Olive Oil](https://aminternational.co.kr/product-askra-early-harvest.html)
 
 All public pages are available in Korean, English, Simplified Chinese and Japanese. Refer to the [XML sitemap](https://aminternational.co.kr/sitemap.xml) for canonical pages and language alternatives. Product information, labeling, availability and partnership terms are subject to confirmation through the official inquiry channels.

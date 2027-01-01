@@ -6,6 +6,7 @@ on:
     paths:
       - '**.html'
       - 'sitemap.xml'
+      - 'rss.xml'
       - 'robots.txt'
       - 'llms.txt'
       - 'e72cf4ae9e999c6a8f4f2ca20bafad7b.txt'
@@ -77,13 +78,24 @@ jobs:
                       raise RuntimeError("Unexpected sitemap URL: " + str(url))
               return urls
           
+          def page_file(url):
+              # Pages serves the home documents at /, /en/, /zh/ and /ja/.
+              path = urlsplit(url).path
+              if '..' in path.split('/'):
+                  raise RuntimeError('Invalid public URL: ' + url)
+              return (path + ('index.html' if path.endswith('/') else '')).lstrip('/')
+
           def validate(urls):
               check_file(KEY_FILE)
               check_file("sitemap.xml")
               check_file("robots.txt")
               check_file("llms.txt")
+              feed = ET.fromstring(check_file("rss.xml"))
+              links = [n.text for n in feed.findall("channel/item/link")]
+              if not links or not set(links).issubset(urls) or len(set(links)) != len(links):
+                  raise RuntimeError("Check canonical URLs in the RSS feed")
               for url in urls:
-                  path = urlsplit(url).path.lstrip("/") or "index.html"
+                  path = page_file(url)
                   data, headers = get(url)
                   html = data.decode("utf-8")
                   source = Path(path).read_bytes()
@@ -128,7 +140,7 @@ jobs:
               if changed.intersection({"sitemap.xml", "robots.txt", "llms.txt", KEY_FILE, ".github/workflows/seo-indexnow.yml"}):
                   selected = urls
               else:
-                  selected = [url for url in urls if (urlsplit(url).path.lstrip("/") or "index.html") in changed]
+                  selected = [url for url in urls if page_file(url) in changed]
           if not selected:
               print("No changed canonical URLs to submit.")
               raise SystemExit(0)

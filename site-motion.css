@@ -23,7 +23,7 @@ html.am-opening::after{z-index:2147483646;background:url("assets/am-internationa
 @keyframes am-splash-logo{0%{opacity:0;transform:translateY(5px) scale(.985);visibility:visible}30%,68%{opacity:1;transform:none;visibility:visible}100%{opacity:0;transform:translateY(-3px);visibility:hidden}}
 
 /* Cross-document native transitions; no link interception or loading delays. */
-@view-transition{navigation:auto}
+@media (prefers-reduced-motion:no-preference){@view-transition{navigation:auto}}
 html:not(.theme-reveal)::view-transition-old(root){animation:am-page-out .19s ease both;mix-blend-mode:normal}
 html:not(.theme-reveal)::view-transition-new(root){animation:am-page-in .36s cubic-bezier(.22,.65,.3,1) both;mix-blend-mode:normal}
 @keyframes am-page-out{to{opacity:0}}

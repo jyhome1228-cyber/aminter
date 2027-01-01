@@ -108,6 +108,13 @@ def language_control(doc,page,loc):
 def seo(doc,page,loc):
     head=doc.xpath('//head')[0]
     for e in head.xpath('./link[@rel="alternate"][@hreflang] | ./meta[@property="og:locale:alternate"]'):head.remove(e)
+    # Always link to the same clean home URL as the sitemap. After the initial
+    # Korean rewrite, a subsequent rebuild starts from href="/" as well.
+    for link in doc.xpath('//a[not(@data-locale) and (@href="index.html" or @href="/")]'):
+        link.set('href',route('index.html',loc))
+    if loc == 'ko':
+        head.append(html.Element('link', rel='alternate', type='application/rss+xml',
+                       title='AM INTERNATIONAL 제품과 사업 소식', href=SITE+'/rss.xml'))
     canonical=SITE+route(page,loc)
     for e in head.xpath('./link[@rel="canonical"]'):e.set('href',canonical)
     for e in head.xpath('./meta[@property="og:url"]'):e.set('content',canonical)
@@ -121,6 +128,8 @@ def seo(doc,page,loc):
     if not body.xpath('./script[contains(@src,"locale.js")]'):body.append(html.Element('script',src='/locale.js?v=20261228',defer='defer'))
 
 def localize(doc,page,loc):
+    for link in doc.xpath('//head/link[@type="application/rss+xml"]'):
+        link.getparent().remove(link)
     for e in doc.xpath('//*[contains(concat(" ",normalize-space(@class)," ")," lang-selector ")]'): e.getparent().remove(e)
     doc.getroot().set('lang',LOCALES[loc][0])
     if loc!='ko':
@@ -174,6 +183,27 @@ if __name__=='__main__':
                 SubElement(node,'{'+xn+'}link',{'rel':'alternate','hreflang':lang,'href':SITE+route(page,code)})
             SubElement(node,'{'+xn+'}link',{'rel':'alternate','hreflang':'x-default','href':SITE+route(page,'ko')})
     (ROOT/'sitemap.xml').write_bytes(b'<?xml version="1.0" encoding="UTF-8"?>\n'+tostring(urls,encoding='utf-8')+b'\n')
+    # The feed contains only public catalog, brand and service entries. Preserve
+    # their canonical identities, and never use a build date as a publication date.
+    feed=Element('rss',version='2.0')
+    channel=SubElement(feed,'channel')
+    for tag,value in [('title','에이엠인터내셔널 제품과 사업 정보'),('link',SITE+'/'),
+                      ('description','데일리해빗, 오드벨, 아스크라 제품 정보와 브랜드 개발 및 유통 제휴 안내'),
+                      ('language','ko-KR')]:
+        SubElement(channel,tag).text=value
+    products=html.parse(str(ROOT/'products.html'))
+    catalog=list(dict.fromkeys(products.xpath('//main//a[starts-with(@href,"product-")]/@href')))
+    if set(catalog)!={p for p in PAGES if p.startswith('product-')}:
+        raise ValueError('Public catalog and product pages disagree')
+    for page in catalog+[p for p in PAGES if p.startswith(('brand-','business-'))]:
+        doc=html.parse(str(ROOT/page))
+        entry=SubElement(channel,'item')
+        url=SITE+route(page,'ko')
+        SubElement(entry,'title').text=doc.xpath('string(//title)').split(' | ')[0]
+        SubElement(entry,'link').text=url
+        SubElement(entry,'guid',isPermaLink='true').text=url
+        SubElement(entry,'description').text=doc.xpath('string(//meta[@name="description"]/@content)')
+    (ROOT/'rss.xml').write_bytes(tostring(feed,encoding='utf-8',xml_declaration=True)+b'\n')
     if missing:
         print('Untranslated Korean strings:',len(missing))
         for s in sorted(missing):print(repr(s))

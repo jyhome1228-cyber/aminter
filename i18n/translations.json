@@ -2446,7 +2446,7 @@
   },
   "더블컷 에스 | 데일리해빗 · AM INTERNATIONAL": {
     "en": "DOUBLE CUT S | daily.habit. · AM INTERNATIONAL",
-    "zh": "DOUBLE CUT S | daily.habit. · AM INTERNATIONAL",
+    "zh": "DOUBLE CUT S 产品介绍 | daily.habit. · AM INTERNATIONAL",
     "ja": "ダブルカット S | daily.habit. · AM INTERNATIONAL"
   },
   "브랜드의 메시지가 실제 구매 경험으로 이어지도록 운영합니다.": {
@@ -2735,14 +2735,14 @@
     "ja": "異なる顧客のライフスタイルと製品体験を中心にブランドを運営します。"
   },
   "오드벨 O'DEBELL | 에이엠인터내셔널 AM INTERNATIONAL": {
-    "en": "O'DEBELL | AM INTERNATIONAL",
-    "zh": "O'DEBELL | AM INTERNATIONAL",
-    "ja": "O'DEBELL | AM INTERNATIONAL"
+    "en": "O'DEBELL Skincare | AM INTERNATIONAL",
+    "zh": "O'DEBELL 护肤产品 | AM INTERNATIONAL",
+    "ja": "O'DEBELL スキンケア | AM INTERNATIONAL"
   },
   "피츠 알파 CD 3500 | 데일리해빗 · AM INTERNATIONAL": {
-    "en": "FITS ALPHA CD 3500 | daily.habit. · AM INTERNATIONAL",
-    "zh": "FITS ALPHA CD 3500 | daily.habit. · AM INTERNATIONAL",
-    "ja": "FITS ALPHA CD 3500 | daily.habit. · AM INTERNATIONAL"
+    "en": "FITS ALPHA CD 3500 Sticks | daily.habit. · AM INTERNATIONAL",
+    "zh": "FITS ALPHA CD 3500 独立条装 | daily.habit. · AM INTERNATIONAL",
+    "ja": "FITS ALPHA CD 3500 スティック | daily.habit. · AM INTERNATIONAL"
   },
   "에이엠인터내셔널 제품 유통, 입점, 브랜드 협업 및 해외 사업 제휴 안내.": {
     "en": "AM INTERNATIONAL product distribution, retail placement, brand collaboration and international partnership information.",
@@ -2830,9 +2830,9 @@
     "ja": "公式ストア、オンライン販売、共同購入など、ブランドの特性に合う販売環境を運営します。"
   },
   "데일리해빗 daily.habit. | 에이엠인터내셔널 AM INTERNATIONAL": {
-    "en": "daily.habit. | AM INTERNATIONAL",
-    "zh": "daily.habit. | AM INTERNATIONAL",
-    "ja": "daily.habit. | AM INTERNATIONAL"
+    "en": "daily.habit. Wellness Products | AM INTERNATIONAL",
+    "zh": "daily.habit. 日常健康产品 | AM INTERNATIONAL",
+    "ja": "daily.habit. ウェルネス製品 | AM INTERNATIONAL"
   },
   "브랜드가 지닌 가치와 제품의 특성을 바탕으로 새로운 고객 접점을 함께 만들어갑니다.": {
     "en": "Create new customer touchpoints based on brand value and product characteristics.",
@@ -3481,8 +3481,8 @@
   },
   "아스크라": {
     "en": "ASKRÁ",
-    "zh": "ASKRÁ",
-    "ja": "ASKRÁ"
+    "ja": "ASKRÁ",
+    "zh": "ASKRÁ"
   },
   "BUSINESS": {
     "en": "BUSINESS",
@@ -3758,5 +3758,75 @@
     "en": "ASKRÁ Organic Extra Virgin Olive Oil — bottle and box",
     "zh": "ASKRÁ 有机特级初榨橄榄油 — 瓶装及外盒",
     "ja": "ASKRÁ 有機エキストラバージンオリーブオイル — ボトルと外箱"
+  },
+  "콘텐츠 커머스와 공동구매 협업 | 에이엠인터내셔널": {
+    "en": "Content Commerce and Group Buying | AM INTERNATIONAL",
+    "zh": "内容电商与团购合作 | AM INTERNATIONAL",
+    "ja": "コンテンツコマースと共同購入 | AM INTERNATIONAL"
+  },
+  "브랜드 유통과 B2B 제품 공급 | 에이엠인터내셔널": {
+    "en": "Brand Distribution and B2B Supply | AM INTERNATIONAL",
+    "zh": "品牌分销与企业供货 | AM INTERNATIONAL",
+    "ja": "ブランド流通と法人向け商品供給 | AM INTERNATIONAL"
+  },
+  "아스크라 유기농 엑스트라버진 올리브오일 500ml | 에이엠인터내셔널": {
+    "en": "ASKRÁ Organic Extra Virgin Olive Oil 500 ml | AM INTERNATIONAL",
+    "zh": "ASKRÁ 有机特级初榨橄榄油 500 毫升 | AM INTERNATIONAL",
+    "ja": "ASKRÁ 有機エキストラバージンオリーブオイル 500ml | AM INTERNATIONAL"
+  },
+  "아스크라 얼리하비스트 엑스트라버진 올리브오일 500ml | 에이엠인터내셔널": {
+    "en": "ASKRÁ Early Harvest Extra Virgin Olive Oil 500 ml | AM INTERNATIONAL",
+    "zh": "ASKRÁ 早收特级初榨橄榄油 500 毫升 | AM INTERNATIONAL",
+    "ja": "ASKRÁ 早摘みエキストラバージンオリーブオイル 500ml | AM INTERNATIONAL"
+  },
+  "에이엠인터내셔널은 제품 촬영과 SNS 콘텐츠 기획부터 공동구매 협업까지 진행합니다. 제품 소개 방식과 판매 파트너의 역할을 확인하세요.": {
+    "en": "AM INTERNATIONAL plans product photography, social media content and group buying campaigns. Learn how product presentations and seller partnerships work.",
+    "zh": "AM INTERNATIONAL 提供产品拍摄、社交媒体内容策划与团购合作。了解产品展示方式与销售伙伴的分工。",
+    "ja": "AM INTERNATIONALは商品撮影やSNSの企画から共同購入の連携まで手がけます。商品の紹介方法と販売パートナーの役割をご覧ください。"
+  },
+  "자사몰, 온라인 입점, 공동구매, B2B 공급을 검토하는 브랜드를 위한 에이엠인터내셔널의 유통 안내입니다. 제품과 판매 채널에 맞는 제휴 방식을 살펴보세요.": {
+    "en": "Explore distribution with AM INTERNATIONAL, from direct sales and online retail to group buying and B2B supply. Find a partnership suited to your products and channels.",
+    "zh": "了解 AM INTERNATIONAL 的品牌直营、线上入驻、团购及企业供货渠道，根据产品特点选择合作方式。",
+    "ja": "AM INTERNATIONALの自社EC、オンライン出店、共同購入、法人向け供給のご案内です。商品や販路に合う提携方法をご覧ください。"
+  },
+  "아스크라 유기농 엑스트라버진 올리브오일은 그리스산 메가리티키 단일 품종으로 만든 500ml 제품입니다. 병과 패키지 사진, 원산지, 유통 문의처를 확인하세요.": {
+    "en": "ASKRÁ Organic Extra Virgin Olive Oil is made in Greece from a single olive variety, Megaritiki. See the 500 ml bottle and packaging, origin and distribution contact.",
+    "zh": "ASKRÁ 有机特级初榨橄榄油采用希腊单一品种 Megaritiki 橄榄制成。查看 500 毫升瓶装产品、包装、原产地及经销咨询方式。",
+    "ja": "ASKRÁの有機エキストラバージンオリーブオイルはギリシャ産メガリティキの単一品種です。500mlボトルと箱の写真、原産地、流通に関するお問い合わせ先をご覧ください。"
+  },
+  "아스크라 얼리하비스트는 그리스에서 일찍 수확한 올리브로 만든 엑스트라버진 올리브오일입니다. 500ml 병 구성과 유기농 제품과의 차이, 공급 문의처를 확인하세요.": {
+    "en": "ASKRÁ Early Harvest is an extra virgin olive oil made from olives picked early in Greece. See the 500 ml bottle, compare it with the Organic oil and ask about supply.",
+    "zh": "ASKRÁ 早收特级初榨橄榄油采用在希腊提前采收的橄榄制成。查看 500 毫升瓶装规格、与有机款的区别及供货咨询方式。",
+    "ja": "ASKRÁの早摘みエキストラバージンオリーブオイルは、ギリシャで早期に収穫したオリーブを使っています。500mlボトルの仕様、有機タイプとの違い、供給のお問い合わせ先をご覧ください。"
+  },
+  "메가리티키 단일 품종이란 무엇인가요?": {
+    "en": "What does single-variety Megaritiki mean?",
+    "zh": "单一品种 Megaritiki 是什么意思？",
+    "ja": "メガリティキ単一品種とは何ですか？"
+  },
+  "메가리티키는 올리브 품종의 이름입니다. 아스크라 유기농은 여러 품종을 섞지 않고 이 품종의 유기농 올리브로 만듭니다. 그리스산 500ml 병 제품으로, 사진에서 병과 외부 패키지를 함께 확인할 수 있습니다.": {
+    "en": "Megaritiki is the name of an olive variety. ASKRÁ Organic uses only organically grown olives of this variety. The photos show the 500 ml bottle from Greece and its outer packaging.",
+    "zh": "Megaritiki 是一种橄榄的品种名称。ASKRÁ 有机款仅采用这一品种的有机橄榄制成。图片展示了这款希腊产橄榄油的 500 毫升瓶身和外包装。",
+    "ja": "メガリティキはオリーブの品種名です。ASKRÁの有機タイプは、この品種の有機オリーブのみを使用しています。ギリシャ産の500mlボトルと外箱を写真でご確認いただけます。"
+  },
+  "얼리하비스트와 유기농은 어떻게 다른가요?": {
+    "en": "How do Early Harvest and Organic differ?",
+    "zh": "早收款和有机款有什么区别？",
+    "ja": "早摘みタイプと有機タイプの違いは何ですか？"
+  },
+  "얼리하비스트는 수확 시기를 가리킵니다. 이 제품은 일찍 수확한 올리브를 사용합니다. 아스크라 유기농은 메가리티키 단일 품종의 유기농 올리브를 사용합니다. 두 제품 모두 그리스산 엑스트라버진 올리브오일로 한 병에 500ml입니다.": {
+    "en": "Early Harvest refers to when the olives are picked. This oil uses olives harvested early in the season. ASKRÁ Organic uses organically grown Megaritiki olives of a single variety. Both are extra virgin olive oils from Greece in 500 ml bottles.",
+    "zh": "早收指橄榄的采摘时间，这款油采用提早采收的橄榄。ASKRÁ 有机款则使用单一品种 Megaritiki 有机橄榄。两款均为希腊产特级初榨橄榄油，每瓶 500 毫升。",
+    "ja": "早摘みはオリーブの収穫時期を表し、この商品には収穫期の早い段階で摘んだ実を使います。ASKRÁの有機タイプにはメガリティキ単一品種の有機オリーブを使用しています。どちらもギリシャ産のエキストラバージンオリーブオイルで、1本500mlです。"
+  },
+  "에이엠인터내셔널은 웰니스 브랜드 데일리해빗과 스킨케어 브랜드 오드벨을 운영합니다. 브랜드 기획부터 콘텐츠 제작, 온라인 판매와 유통까지 함께합니다.": {
+    "en": "AM INTERNATIONAL operates daily.habit., a wellness brand, and O’DEBELL, a skincare brand. Our work spans brand planning, content production, online sales and distribution.",
+    "zh": "AM INTERNATIONAL 运营日常健康品牌 daily.habit. 和护肤品牌 O’DEBELL，业务涵盖品牌策划、内容制作、线上销售与分销。",
+    "ja": "AM INTERNATIONALはウェルネスブランドのdaily.habit.とスキンケアブランドのO’DEBELLを運営し、ブランド企画、コンテンツ制作、オンライン販売、流通を手がけています。"
+  },
+  "에이엠인터내셔널 AM INTERNATIONAL · Building brands. Connecting markets.": {
+    "en": "AM INTERNATIONAL · Building brands. Connecting markets.",
+    "zh": "AM INTERNATIONAL · Building brands. Connecting markets.",
+    "ja": "AM INTERNATIONAL · Building brands. Connecting markets."
   }
 }
